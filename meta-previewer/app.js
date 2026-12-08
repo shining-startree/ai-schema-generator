@@ -630,7 +630,7 @@
   }
 
   var EXAMPLE = {
-    title: 'Ultra-Soft Merino Wool Beanie — Warm Winter Hat for Hiking and Skiing, One Size',
+    title: 'Ultra-Soft Merino Wool Beanie — Warm Winter Hat for Hiking, Skiing and Everyday Wear',
     desc: '100% merino wool beanie, 48 g, one size fits 54–60 cm heads. Warm at -10°C and packs into a coat pocket. $29 with free shipping over $50.',
     brand: 'North Trail Goods',
     price: '29.00',

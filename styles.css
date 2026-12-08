@@ -395,6 +395,8 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 .footer-inner p { margin: 0; font-size: 0.83rem; color: var(--ink-2); }
 .footer-inner .fine { color: var(--muted); font-size: 0.78rem; }
 
+.split.split-preview { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr); }
+
 /* ---------------------------------------------------------- header nav (free tools) */
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .header-nav { display: flex; align-items: center; gap: 4px; }
@@ -487,7 +489,7 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 
 /* ---------------------------------------------------------- responsive */
 @media (max-width: 940px) {
-  .split { grid-template-columns: minmax(0, 1fr); }
+  .split, .split.split-preview { grid-template-columns: minmax(0, 1fr); }
   .output-card, .score-card { position: static; }
   .code { max-height: 52vh; }
   .cards3 { grid-template-columns: 1fr; }
