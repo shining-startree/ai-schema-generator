@@ -395,7 +395,7 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 .footer-inner p { margin: 0; font-size: 0.83rem; color: var(--ink-2); }
 .footer-inner .fine { color: var(--muted); font-size: 0.78rem; }
 
-.split.split-preview { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr); }
+.split.split-preview { grid-template-columns: minmax(0, 0.90fr) minmax(0, 1.22fr); }
 
 /* ---------------------------------------------------------- header nav (free tools) */
 .header-actions { display: flex; align-items: center; gap: 12px; }
@@ -409,7 +409,7 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 
 /* ---------------------------------------------------------- SERP preview */
 .preview-stack { display: flex; flex-direction: column; gap: 18px; }
-.preview-card { display: flex; flex-direction: column; gap: 12px; }
+.preview-card { display: flex; flex-direction: column; gap: 12px; padding: 16px; }
 .preview-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .preview-head h3 { margin: 0; font-size: 0.95rem; }
 .badge {
@@ -422,7 +422,7 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 .badge.is-bad { background: rgba(240, 119, 110, 0.16); color: var(--bad); }
 
 .serp {
-  background: #fff; color: #202124; border-radius: 12px; padding: 14px 16px;
+  background: #fff; color: #202124; border-radius: 12px; padding: 14px 12px;
   font-family: Arial, Helvetica, sans-serif;
   box-shadow: 0 6px 22px rgba(0, 0, 0, 0.28);
 }
