@@ -68,11 +68,13 @@
       return { cut: false, shown: text, rest: '', shownChars: total, totalChars: total, px: full, midWord: false, word: '', prefixOfWord: '' };
     }
 
+    /* Reserve the width of the ellipsis, so the rendered "…" still fits. */
+    var budget = Math.max(0, maxPx - widthOf('\u2026', font));
     var lo = 0;
     var hi = total;
     while (lo < hi) {
       var mid = Math.ceil((lo + hi) / 2);
-      if (widthOf(chars.slice(0, mid).join(''), font) <= maxPx) lo = mid;
+      if (widthOf(chars.slice(0, mid).join(''), font) <= budget) lo = mid;
       else hi = mid - 1;
     }
     var shownChars = Math.max(0, lo);
