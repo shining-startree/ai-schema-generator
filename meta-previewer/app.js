@@ -273,7 +273,6 @@
     }
 
     if (t) {
-      var tPx = Math.min(limT.px, Math.round(t.px));
       chip('<b>' + charLen(t.cut ? t.shown + '…' : t.shown) + '</b> of ' + t.totalChars + ' title chars', measure,
         t.cut ? 'is-warn' : 'is-good');
       chip('<b>' + (t.cut ? limT.px : Math.round(t.px)) + '</b> / ' + limT.px + ' px', measure,
@@ -400,7 +399,7 @@
         w: 15 - specPts,
         text: goodSpecs.length === 0
           ? 'Add 3 to 5 labelled specs, one per line (Material: 100% merino wool). They are the lines an AI answer copies.'
-          : 'Add ' + (5 - goodSpecs.length) + ' more labelled specs with a value, so a shopper can compare without leaving the result.'
+          : 'Add ' + (5 - goodSpecs.length) + ' more labelled spec' + (5 - goodSpecs.length === 1 ? '' : 's') + ' with a value, so a shopper can compare without leaving the result.'
       });
     }
 
@@ -415,13 +414,14 @@
     var fillerHits = FILLER.filter(function (w) { return low.indexOf(w) !== -1; });
     if (fillerHits.length >= 3) {
       gaps.push({ w: 10, text: 'The copy leans on filler (“' + fillerHits.slice(0, 3).join('”, “') + '”): replace it with a measured fact.' });
-    } else pts += 10;
+    } else if (tChars || dChars) {
+      pts += 10;
+    }
 
     /* 9. title survives the desktop cut */
     var tFit = t ? fitText(t, LIMIT.desktop.title.px, LIMIT.desktop.title.font) : null;
     if (tFit && !tFit.cut) pts += 5;
-    else if (tFit) gaps.push({ w: 5, text: 'The title is cut on desktop: the last ' + (tFit.totalChars - tFit.shownChars) + ' characters never appear in the result.' });
-    else gaps.push({ w: 5, text: 'The title is empty, so the result has no blue link of its own.' });
+    else if (tFit && tChars <= 60) gaps.push({ w: 5, text: 'The title is cut on desktop: the last ' + (tFit.totalChars - tFit.shownChars) + ' characters never appear in the result.' });
 
     pts = Math.max(0, Math.min(100, Math.round(pts)));
     gaps = gaps.filter(function (g) { return g.w > 0; }).sort(function (a, b) { return b.w - a.w; });
@@ -486,10 +486,16 @@
     paintPreview('mobile', data.title, data.desc, data.store, data.url);
 
     var a = analyze(data);
-    if (el.score) el.score.textContent = a.score;
-    if (el.ring) el.ring.style.setProperty('--p', a.score);
-    if (el.progress) el.progress.style.width = a.score + '%';
-    if (el.verdict) el.verdict.textContent = verdictFor(a.score);
+    var empty = !data.title && !data.desc;
+    var shown = empty ? 0 : a.score;
+    if (el.score) el.score.textContent = shown;
+    if (el.ring) el.ring.style.setProperty('--p', shown);
+    if (el.progress) el.progress.style.width = shown + '%';
+    if (el.verdict) {
+      el.verdict.textContent = empty
+        ? 'Add a title, a description and a few specs to see the score.'
+        : verdictFor(a.score);
+    }
 
     if (el.gaps) {
       el.gaps.textContent = '';
@@ -624,7 +630,7 @@
   }
 
   var EXAMPLE = {
-    title: 'Ultra-Soft Merino Beanie — Warm Winter Hat for Hiking, One Size',
+    title: 'Ultra-Soft Merino Wool Beanie — Warm Winter Hat for Hiking and Skiing, One Size',
     desc: '100% merino wool beanie, 48 g, one size fits 54–60 cm heads. Warm at -10°C and packs into a coat pocket. $29 with free shipping over $50.',
     brand: 'North Trail Goods',
     price: '29.00',
