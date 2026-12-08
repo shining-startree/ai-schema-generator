@@ -1,11 +1,14 @@
 # AI Search & JSON-LD Schema Generator
 
-A free, static, single-page tool by **Starlight SEO Lab** that turns product and FAQ details into
-Schema.org JSON-LD, and scores a page for AI search readiness.
+Two free, static tools by **Starlight SEO Lab** for online stores: a Schema.org JSON-LD generator
+with an AI search readiness check, and a Google / AI snippet and meta tag previewer.
 
-Live: **https://shining-startree.github.io/ai-schema-generator/**
+| Tool | Live URL | What it does |
+| --- | --- | --- |
+| AI Search & JSON-LD Schema Generator | https://shining-startree.github.io/ai-schema-generator/ | Product + Offer and FAQPage JSON-LD generators, plus a 10-point AI search readiness score. |
+| Google & AI Snippet Previewer | https://shining-startree.github.io/ai-schema-generator/meta-previewer/ | Google desktop and mobile result preview, pixel and character limits with mid-word cut detection, an AI answer readiness score for product copy, and copy-ready title and meta description tags. |
 
-## What it does
+## Schema generator
 
 | Tab | Output |
 | --- | --- |
@@ -13,21 +16,31 @@ Live: **https://shining-startree.github.io/ai-schema-generator/**
 | 2. FAQPage | A `FAQPage` object with `Question` / `Answer` pairs. Add and remove rows, duplicate and short-answer warnings, copy as script tag or raw JSON. |
 | 3. AI readiness check | Title and meta description length meters, structured data check, 10-point self-audit, 0-100 score with the cheapest fixes listed first. |
 
+## Snippet previewer
+
+Type a product title, meta description, brand, price and key specs. The page renders the desktop and
+mobile Google result from the values, measures where the title and description are cut, names the word
+being split when the cut lands mid-word, scores the copy for AI answer quotability, and emits the
+`<title>` and `<meta name="description">` tags (with optional Open Graph tags) ready to paste.
+
 ## Notes
 
 - No build step, no dependencies, no backend, no analytics, no fonts or scripts from third parties.
 - Nothing typed is uploaded. The last values are kept in `localStorage` in the reader's own browser.
-- `index.html` ships its own `SoftwareApplication` and `FAQPage` JSON-LD, Open Graph tags, `sitemap.xml` and `robots.txt`, and a generated `og-image.png`.
+- Both pages ship their own `SoftwareApplication` and `FAQPage` JSON-LD, Open Graph tags and canonical URL.
 
 ## Files
 
 ```
-index.html      markup, embedded JSON-LD, OG/meta tags
-styles.css      navy #0B1E3A / teal #20C7B8 design system, responsive
-app.js          generators, validation, copy, scoring, local persistence
-og-image.png    1200x630 social card
-sitemap.xml     single-URL sitemap
-robots.txt      open to search and AI crawlers
+index.html                  schema generator markup, embedded JSON-LD, OG/meta tags
+styles.css                  navy #0B1E3A / teal #20C7B8 design system, responsive (shared)
+app.js                      generator, validation, copy, scoring, local persistence
+meta-previewer/index.html   snippet previewer markup, embedded JSON-LD, OG/meta tags
+meta-previewer/app.js       pixel measurement, truncation diagnostics, AI score, code output
+meta-previewer/og-image.png 1200x630 social card for the previewer
+og-image.png                1200x630 social card for the generator
+sitemap.xml                 both tool URLs
+robots.txt                  open to search and AI crawlers
 ```
 
 ## Local preview
@@ -40,7 +53,7 @@ python3 -m http.server 8080
 
 ## Editing the URL
 
-The site URL appears in `index.html` (canonical, `og:url`, `og:image`, `twitter:image`,
+The site URL appears in both `index.html` files (canonical, `og:url`, `og:image`, `twitter:image`,
 `SoftwareApplication.url`), `sitemap.xml` and `robots.txt`. Change all of them together.
 
 ## A note on schema
@@ -48,6 +61,10 @@ The site URL appears in `index.html` (canonical, `og:url`, `og:image`, `twitter:
 Structured data must describe content that is actually visible on the page, and Google does not
 guarantee rich results or AI Overview inclusion from markup alone. Validate with the Rich Results
 Test and keep the markup in step with the page whenever a price or stock status changes.
+
+The previewer's pixel limits are working limits measured in Arial at the sizes Google uses for result
+titles and snippets; Google's own cut varies by device, language and query, and Google may rewrite a
+title or description entirely.
 
 ---
 

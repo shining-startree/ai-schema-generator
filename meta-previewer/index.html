@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Google &amp; AI Snippet Previewer | Starlight SEO Lab</title>
+<meta name="description" content="Preview your product title and meta description as Google shows them, see the exact cut-off point, and check whether AI answers can quote your specs. Free.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/meta-previewer/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="Google &amp; AI Snippet Previewer — free meta tag checker">
+<meta property="og:description" content="See exactly where Google cuts your product title and meta description, and whether ChatGPT or Perplexity has enough plain-text specs to quote your store. Free, browser-only.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/meta-previewer/">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/meta-previewer/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Google and AI Snippet Previewer by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google &amp; AI Snippet Previewer">
+<meta name="twitter:description" content="Preview your product title and meta description the way Google shows them, and score what an AI answer can quote. Free.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/meta-previewer/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M14 46h36M18 40V26M32 40V18M46 40V30' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css?v=4">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Google & AI Snippet Previewer",
+  "url": "https://shining-startree.github.io/ai-schema-generator/meta-previewer/",
+  "description": "A free browser-based previewer that shows a product title and meta description the way Google renders them on desktop and mobile, measures pixel and character overflow with mid-word cut detection, scores a page for AI answer quotability, and generates the title and meta description tags to paste.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "SEO tool",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Google desktop and mobile search result preview for product titles and meta descriptions",
+    "Pixel width measurement with character count and mid-word truncation detection",
+    "AI answer readiness score for product specs and lead sentences",
+    "One-click copy of the title tag and meta description, with optional Open Graph tags",
+    "No signup, no server, no data leaves the browser"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "url": "https://www.fiverr.com/starlightseolab"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many characters can a Google title tag have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google does not publish a character limit. It cuts the title link at roughly 600 pixels, which works out to about 55 to 60 characters in English on desktop and about 75 characters on mobile, where the link can wrap to two lines. A product name plus one concrete spec and the brand usually fits; a string of keywords does not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my meta description cut off in the middle of a word?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google truncates by pixel width, not by words, so a description that runs past the limit is clipped wherever the last full character lands, leaving a dangling half-word such as organi… . Keep the price and the main fact inside the first 120 characters and finish the sentence before the limit instead of letting Google choose the cut."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Google always use my title tag and meta description?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Google rewrites either one when it believes the page or the query is better served by other text, for example when a title is stuffed with keywords, when the description repeats the title, or when the searcher's words are missing. The tags still matter: they are what Google starts from, and what other search engines, social previews and AI crawlers read."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I change these tags in Shopify or WooCommerce?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Shopify, open the product and edit the SEO fields under Edit website SEO, or use the theme's product template to add a spec suffix to the title. In WooCommerce, edit the product and fill the SEO title and meta description in the Yoast or Rank Math box, or set it in the plugin's template. Then re-check the live page, because themes and plugins sometimes print a second set of tags."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes a product page quotable in ChatGPT or Perplexity shopping answers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Concrete facts in plain text: what the product is, who it is for, the material, dimensions and weight with units, the price, and shipping or warranty terms. AI answers quote sentences that stand alone, so keep each spec as a short labelled value and put the key fact in the first sentence, not inside a hero image or a PDF spec sheet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this previewer free, and does it upload my product data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is free and needs no account. The page is a static file with no backend and no analytics, everything you type stays in your browser, and the last values are kept only in this browser's storage so you can return to them. The pixel measurements are made on your own device with a canvas, at the font sizes Google uses for result titles and snippets."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools">
+        <a href="../">Schema Generator</a>
+        <a href="./" class="is-current" aria-current="page">Snippet Previewer</a>
+      </nav>
+      <span class="pill">Free tool · no signup</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Meta tag &amp; search result previewer</p>
+        <h1>Google &amp; AI Snippet Previewer</h1>
+        <p class="lede">
+          Paste a product title and meta description and see the result Google actually renders on desktop and mobile —
+          where the line cuts, and whether it stops mid-word. Then check whether an AI shopping answer has enough
+          plain-text specs to quote you. Built for Shopify and WooCommerce product pages.
+        </p>
+        <ul class="chips" role="list">
+          <li>Desktop + mobile preview</li>
+          <li>Pixel &amp; character limits</li>
+          <li>Mid-word cut check</li>
+          <li>AI quotability score</li>
+          <li>Copy-ready tags</li>
+        </ul>
+      </div>
+
+      <div class="hero-demo" aria-hidden="true">
+        <div class="demo-head">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <em>google.com/search?q=merino+beanie</em>
+        </div>
+        <div class="hero-serp">
+          <div class="serp">
+            <div class="serp-top">
+              <span class="serp-fav">N</span>
+              <div class="serp-site">
+                <span class="serp-name">North Trail Goods</span>
+                <span class="serp-url">northtrailgoods.com › products › merino-beanie</span>
+              </div>
+            </div>
+            <p class="serp-title">Ultra-Soft Merino Beanie — Warm Winter Hat for Hik…</p>
+            <p class="serp-desc">100% merino wool, 48 g, one size fits 54–60 cm heads. Warm at -10°C and packs into a coat pocket. Free shipping over $50.</p>
+          </div>
+        </div>
+        <p class="demo-foot">The cut you cannot see in your Shopify editor</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool" id="tool">
+    <div class="wrap">
+      <div class="panel-head">
+        <h2>Preview your product page</h2>
+        <p>Type in the left column. Both previews and the score rebuild as you type; nothing leaves this browser.</p>
+      </div>
+
+      <div class="split">
+        <form class="card form" id="meta-form" novalidate autocomplete="off">
+          <div class="field">
+            <div class="label-row">
+              <label for="m-title">Product title <span class="req" aria-hidden="true">*</span></label>
+              <span class="counter" id="t-count">0 / 60</span>
+            </div>
+            <input id="m-title" type="text" placeholder="Ultra-Soft Merino Beanie — Warm Winter Hat, One Size">
+            <div class="meter"><span id="t-bar"></span></div>
+            <p class="help">The title tag of the product page, not your internal SKU title. Google shows it as the blue link.</p>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="m-desc">Meta description <span class="req" aria-hidden="true">*</span></label>
+              <span class="counter" id="d-count">0 / 160</span>
+            </div>
+            <textarea id="m-desc" rows="4" placeholder="100% merino wool, 48 g, one size fits 54–60 cm heads. Warm at -10°C and packs into a coat pocket. Free shipping over $50."></textarea>
+            <div class="meter"><span id="d-bar"></span></div>
+            <p class="help">Plain sentences with the facts a buyer searches for. Put the price and the main spec early: Google clips the rest.</p>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="m-brand">Brand</label>
+              <input id="m-brand" type="text" placeholder="North Trail Goods">
+            </div>
+            <div class="field">
+              <label for="m-price">Price</label>
+              <div class="row2">
+                <input id="m-price" type="text" inputmode="decimal" placeholder="29.00" aria-label="Price">
+                <select id="m-currency" aria-label="Currency">
+                  <option value="USD">USD</option>
+                  <option value="KRW">KRW</option>
+                  <option value="EUR">EUR</option>
+                  <option value="GBP">GBP</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="m-specs">Key specs <span class="opt">one per line</span></label>
+            <textarea id="m-specs" rows="4" placeholder="Material: 100% merino wool&#10;Weight: 48 g&#10;Size: one size, fits 54–60 cm&#10;Care: machine wash cold"></textarea>
+            <p class="help">Name: value works best. These are the lines an AI answer can quote word for word.</p>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="m-store">Store name</label>
+              <input id="m-store" type="text" placeholder="North Trail Goods">
+            </div>
+            <div class="field">
+              <label for="m-url">Product URL <span class="opt">optional</span></label>
+              <input id="m-url" type="url" placeholder="https://northtrailgoods.com/products/merino-beanie">
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-ghost" id="load-example">Load example</button>
+            <button type="button" class="btn btn-ghost" id="clear-form">Clear</button>
+          </div>
+        </form>
+
+        <div class="preview-stack">
+          <div class="card preview-card">
+            <div class="preview-head">
+              <h3>Google · desktop</h3>
+              <span class="badge" id="d-badge">Waiting for text</span>
+            </div>
+            <div class="serp">
+              <div class="serp-top">
+                <span class="serp-fav" id="d-fav">S</span>
+                <div class="serp-site">
+                  <span class="serp-name" id="d-name">Your store</span>
+                  <span class="serp-url" id="d-url">yourstore.com › products</span>
+                </div>
+              </div>
+              <p class="serp-title" id="d-title">Your product title appears here.</p>
+              <p class="serp-desc" id="d-desc">Your meta description appears here.</p>
+            </div>
+            <div class="measure" id="d-measure"></div>
+            <p class="cut-note is-good" id="d-cut">Paste a title and description to see the cut point.</p>
+          </div>
+
+          <div class="card preview-card">
+            <div class="preview-head">
+              <h3>Google · mobile</h3>
+              <span class="badge" id="mob-badge">Waiting for text</span>
+            </div>
+            <div class="serp serp-mobile">
+              <div class="serp-top">
+                <span class="serp-fav" id="mob-fav">S</span>
+                <div class="serp-site">
+                  <span class="serp-name" id="mob-name">Your store</span>
+                  <span class="serp-url" id="mob-url">yourstore.com › products</span>
+                </div>
+              </div>
+              <p class="serp-title" id="mob-title">Your product title appears here.</p>
+              <p class="serp-desc" id="mob-desc">Your meta description appears here.</p>
+            </div>
+            <div class="measure" id="mob-measure"></div>
+            <p class="cut-note is-good" id="mob-cut">Mobile fits more characters before the cut, but fewer words of description.</p>
+          </div>
+
+          <p class="note" style="margin-top:0">
+            Google rewrites titles and descriptions when it thinks another line from the page answers the query better,
+            so this is the cut point it starts from, not a promise of the final result. Widths are measured in Arial at
+            the sizes Google uses for result titles and snippets (about 600 px per title line).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool" style="padding-top:0">
+    <div class="wrap split">
+      <div class="card score-card">
+        <h3>AI answer readiness</h3>
+        <div class="score-top">
+          <div class="score-ring" id="s-ring"><span id="s-score">0</span><small>/ 100</small></div>
+          <p class="score-verdict" id="s-verdict">Add a title, a description and a few specs to see the score.</p>
+        </div>
+        <div class="progress"><span id="s-progress"></span></div>
+        <h4>What to fix first</h4>
+        <ul class="gap-list" id="s-gaps" role="list">
+          <li class="muted">Nothing to fix yet.</li>
+        </ul>
+        <div class="fact-block" id="fact-out">
+          <span class="fb-label">The fact block an AI answer can quote</span>
+          <span id="fact-text">Fill the fields and the quotable sentences appear here.</span>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="fact-copy">Copy fact block</button>
+        </div>
+        <p class="status" id="fact-status" role="status" aria-live="polite"></p>
+        <p class="score-cta">
+          Want the copy written for you? I read your live product pages the way a crawler and an AI answer engine do,
+          then send back the rewritten title, meta description and three product descriptions you can paste straight in.
+          <a href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener"><strong>Launch offer: $45 instead of $115 →</strong></a>
+        </p>
+      </div>
+
+      <div class="card output-card">
+        <div class="output-head">
+          <h3>Tags to paste</h3>
+          <div class="output-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="code-copy">Copy tags</button>
+          </div>
+        </div>
+        <pre class="code" id="code-out" aria-live="polite"><code>Your &lt;title&gt; and &lt;meta name="description"&gt; appear here as you type.</code></pre>
+        <p class="status" id="code-status" role="status" aria-live="polite"></p>
+        <label class="switch-row"><input type="checkbox" id="m-og" checked> <span>Include <code>og:title</code> and <code>og:description</code> for link previews</span></label>
+        <p class="help">
+          Paste into the <code>&lt;head&gt;</code> of the product page, or into the SEO fields of the product in
+          Shopify (Edit website SEO) or WooCommerce (Yoast or Rank Math). If your theme already prints a title tag,
+          edit that one instead of adding a second.
+        </p>
+        <p class="help">Characters are counted as typed; pixel widths are measured in this browser, so they can differ by a few pixels from Google's own rendering.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="explain">
+    <div class="wrap">
+      <h2>Why a half-word cut costs you the click</h2>
+      <p>
+        In a search result, the blue link and the two grey lines underneath are often the only text a shopper reads about
+        your product before deciding. When the line ends mid-word — “Ultra-Soft Merino Beanie — Warm Winter Hat for Hik…”
+        — the eye stops on the wrong thing: the broken word, not the offer. The fix is not a shorter sentence; it is
+        moving the fact that sells the product in front of the cut and finishing the sentence before it.
+      </p>
+      <p>
+        The same text is what AI shopping answers read. A model quoting your page prefers a sentence it can lift whole:
+        what the product is, the material, the size, the price, the shipping terms. Specs hidden in a hero image, an
+        infographic or a PDF are invisible to that reader, and a description made of adjectives gives it nothing to quote.
+      </p>
+
+      <div class="cards3">
+        <article class="mini-card">
+          <h3>Pixel, not character, limits</h3>
+          <p>Wide letters take more room than narrow ones, so “WWWW” fits fewer characters than “llll”. This previewer measures the actual width in the font Google uses, then reports both the pixel and the character count.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Mid-word truncation</h3>
+          <p>The cut lands wherever the width runs out, which can be inside a word, inside a price or inside a size. The tool names the word being split and the text that is dropped, so you can move it or rewrite it.</p>
+        </article>
+        <article class="mini-card">
+          <h3>AI quotability</h3>
+          <p>A score for the things an answer engine needs: a short lead sentence, labelled specs with units, a price, the brand, and no wall of filler adjectives.</p>
+        </article>
+      </div>
+
+      <h2>How to use it on a real product page</h2>
+      <ol class="steps">
+        <li>Copy the title tag and meta description of one product from the page source or your SEO plugin, and paste them in the two fields.</li>
+        <li>Read the desktop preview first: that is where most long titles break. Then check the mobile preview, which fits more title but less description.</li>
+        <li>If a cut is flagged, move the selling fact — the material, the size range, the price — to the left of the cut, and end the description with a full sentence.</li>
+        <li>Add the specs as labelled lines and check the AI score. Anything under 60 is usually missing units, a price, or a lead sentence a machine can quote.</li>
+        <li>Paste the generated tags into the product, save, and open the live URL to confirm the theme is printing the new values.</li>
+      </ol>
+      <p class="note">
+        Google's exact cut depends on the device, the language, the font and how much the snippet box is allowed to grow,
+        and Google may replace your title or description entirely. Treat the lines here as a working limit, check a real
+        result after you publish, and keep the important facts early either way.
+      </p>
+    </div>
+  </section>
+
+  <section class="explain faq-section" id="faq">
+    <div class="wrap">
+      <h2>Frequently asked questions about titles, meta descriptions and AI snippets</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How many characters can a Google title tag have?</summary>
+          <p>Google does not publish a character limit. It cuts the title link at roughly 600 pixels, which works out to about 55 to 60 characters in English on desktop and about 75 characters on mobile, where the link can wrap to two lines. A product name plus one concrete spec and the brand usually fits; a string of keywords does not.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why is my meta description cut off in the middle of a word?</summary>
+          <p>Google truncates by pixel width, not by words, so a description that runs past the limit is clipped wherever the last full character lands, leaving a dangling half-word such as organi… . Keep the price and the main fact inside the first 120 characters and finish the sentence before the limit instead of letting Google choose the cut.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does Google always use my title tag and meta description?</summary>
+          <p>No. Google rewrites either one when it believes the page or the query is better served by other text, for example when a title is stuffed with keywords, when the description repeats the title, or when the searcher's words are missing. The tags still matter: they are what Google starts from, and what other search engines, social previews and AI crawlers read.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I change these tags in Shopify or WooCommerce?</summary>
+          <p>In Shopify, open the product and edit the SEO fields under Edit website SEO, or use the theme's product template to add a spec suffix to the title. In WooCommerce, edit the product and fill the SEO title and meta description in the Yoast or Rank Math box, or set it in the plugin's template. Then re-check the live page, because themes and plugins sometimes print a second set of tags.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What makes a product page quotable in ChatGPT or Perplexity shopping answers?</summary>
+          <p>Concrete facts in plain text: what the product is, who it is for, the material, dimensions and weight with units, the price, and shipping or warranty terms. AI answers quote sentences that stand alone, so keep each spec as a short labelled value and put the key fact in the first sentence, not inside a hero image or a PDF spec sheet.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this previewer free, and does it upload my product data?</summary>
+          <p>It is free and needs no account. The page is a static file with no backend and no analytics, everything you type stays in your browser, and the last values are kept only in this browser's storage so you can return to them. The pixel measurements are made on your own device with a canvas, at the font sizes Google uses for result titles and snippets.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Want us to rewrite your product copy?</h2>
+        <p>Every cut word costs clicks you already paid for with ads or ranking work. The audit gives you rewritten titles and meta descriptions for your top products, the specs an AI answer can quote, and a before-and-after preview of each result.</p>
+        <p><strong>Launch offer from $45 (Reg. $115)</strong> · 48-hour turnaround · every rewrite checked on desktop and mobile.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener">See the audit →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search audits for online stores.
+      Other free tool: <a href="../">AI Search &amp; JSON-LD Schema Generator →</a></p>
+    <p class="fine">Free static tool. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
