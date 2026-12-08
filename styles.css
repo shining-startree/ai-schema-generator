@@ -254,6 +254,7 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
   white-space: pre; tab-size: 2;
 }
 .code code { font-size: inherit; color: inherit; }
+.code.code-wrap { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 34vh; }
 .code .muted-code { color: #6C8098; font-style: normal; }
 .status { margin: 0; min-height: 1.2em; font-size: 0.8rem; color: var(--good); }
 .status.is-error { color: var(--bad); }
