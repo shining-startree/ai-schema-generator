@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 
 <script type="application/ld+json">
 {
@@ -95,6 +95,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "It is free and needs no account. The page is a static HTML file with no backend and no analytics calls, and every field you type stays in your browser; the last values you entered are kept only in this browser's local storage so you can return to them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I add this JSON-LD to a Shopify product page?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Shopify, paste the generated script tag into a custom Liquid section that renders inside the head of the product template, or into theme.liquid inside a condition that matches the product template. Keep one Product object per product page and check the result in Google's Rich Results Test. If your theme already prints its own Product JSON-LD, edit that block instead of adding a second one: two Product blocks on one page split the price and the rating into two separate entities, and neither of them reads as a complete product."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the generator work for WooCommerce, Squarespace or a custom store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The tool never connects to your store; it only writes JSON text for you to paste. WooCommerce, BigCommerce, Squarespace, Webflow and hand-coded sites all work the same way, as long as the rendered HTML of the product page carries the script tag. On WordPress a small snippet plugin or functions.php can print it in the head."
       }
     }
   ]
@@ -394,6 +410,10 @@
               <button type="button" class="btn btn-primary btn-sm" id="c-copy">Copy this result</button>
             </div>
             <p class="status" id="c-status" role="status" aria-live="polite"></p>
+            <p class="score-cta">
+              Not sure what to fix first? I read the live page the way a crawler does and send back an ordered
+              list with the value I measured — <a href="https://www.fiverr.com/starlightseolab" rel="noopener">a 17-point audit from $45</a>.
+            </p>
           </div>
         </div>
       </div>
@@ -446,11 +466,43 @@
     </div>
   </section>
 
+  <section class="explain faq-section" id="faq">
+    <div class="wrap">
+      <h2>Frequently asked questions about JSON-LD and AI search</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What is JSON-LD structured data?</summary>
+          <p>JSON-LD is a small block of JSON inside a script tag of type application/ld+json that describes a page in Schema.org vocabulary. Search engines and AI crawlers read it directly, so a product's name, brand, price, currency and stock status become explicit machine-readable facts instead of something a parser has to guess from the visible text.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does structured data help with AI search and AI Overviews?</summary>
+          <p>It helps indirectly and reliably. AI answers are assembled from pages a system can crawl and quote, and structured data removes ambiguity about what a page sells, what it costs and whether it is in stock. Google also states that structured data is not a requirement for AI Overviews and does not guarantee inclusion, so the schema should support accurate visible copy, not replace it.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which fields are required for a valid Product schema?</summary>
+          <p>Google's Product structured data needs name and at least one of offers, review or aggregateRating for rich results, and an Offer needs price and priceCurrency, with availability strongly recommended. This generator treats product name, description, price and currency as required and warns when the image, URL or availability is missing.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is this schema generator free, and is my data uploaded anywhere?</summary>
+          <p>It is free and needs no account. The page is a static HTML file with no backend and no analytics calls, and every field you type stays in your browser; the last values you entered are kept only in this browser's local storage so you can return to them.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I add this JSON-LD to a Shopify product page?</summary>
+          <p>On Shopify, paste the generated script tag into a custom Liquid section that renders inside the head of the product template, or into theme.liquid inside a condition that matches the product template. Keep one Product object per product page and check the result in Google's Rich Results Test. If your theme already prints its own Product JSON-LD, edit that block instead of adding a second one: two Product blocks on one page split the price and the rating into two separate entities, and neither of them reads as a complete product.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does the generator work for WooCommerce, Squarespace or a custom store?</summary>
+          <p>Yes. The tool never connects to your store; it only writes JSON text for you to paste. WooCommerce, BigCommerce, Squarespace, Webflow and hand-coded sites all work the same way, as long as the rendered HTML of the product page carries the script tag. On WordPress a small snippet plugin or functions.php can print it in the head.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section class="cta">
     <div class="wrap cta-inner">
       <div>
         <h2>Need a full 17-point store SEO &amp; AI visibility audit?</h2>
-        <p>I read your product pages, schema, crawl setup and copy, then send a report where every line carries the value I measured.</p>
+        <p>I read your product pages, schema, crawl setup and copy, then send a report where every line carries the value I measured. Audits start at $45.</p>
       </div>
       <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab" rel="noopener">View on Fiverr →</a>
     </div>
@@ -460,7 +512,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p><strong>Starlight SEO Lab</strong> — SEO and AI search audits for online stores.</p>
-    <p class="fine">Free static tool. No account, no tracking, no upload: your inputs stay in this browser.</p>
+    <p class="fine">Free static tool. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</p>
   </div>
 </footer>
 

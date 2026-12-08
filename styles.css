@@ -335,6 +335,11 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
 }
 .gap-list li.muted { color: var(--muted); }
 .gap-list li.muted::before { content: "·"; }
+.score-cta {
+  margin: 0; padding-top: 12px; border-top: 1px solid var(--line);
+  font-size: 0.82rem; color: var(--muted); line-height: 1.5;
+}
+.score-cta a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---------------------------------------------------------- explain */
 .explain { padding: clamp(24px, 4vw, 52px) 0; border-top: 1px solid var(--line); background: rgba(4, 16, 31, 0.42); }
@@ -355,6 +360,23 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
   font-size: 0.84rem; color: var(--muted); border-left: 3px solid var(--teal-dim);
   padding-left: 13px; margin-top: 20px;
 }
+
+/* ---------------------------------------------------------- faq */
+.faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; max-width: 78ch; }
+.faq-item {
+  background: rgba(16, 42, 76, 0.55); border: 1px solid var(--line);
+  border-radius: 12px; padding: 0 16px;
+}
+.faq-item summary {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 15px 0; cursor: pointer; font-weight: 650; color: var(--ink);
+  list-style: none; line-height: 1.4;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; color: var(--teal); font-weight: 700; flex: none; }
+.faq-item[open] summary::after { content: "\2013"; }
+.faq-item[open] summary { padding-bottom: 9px; }
+.faq-item p { margin: 0 0 16px; font-size: 0.89rem; color: var(--ink-2); }
 
 /* ---------------------------------------------------------- CTA */
 .cta { padding: clamp(28px, 4.5vw, 54px) 0; }
