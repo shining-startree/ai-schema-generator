@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI Search &amp; JSON-LD Schema Generator | Starlight SEO Lab</title>
+<meta name="description" content="Generate Product, Offer and FAQPage JSON-LD in seconds, then score your page against 10 AI search readiness signals. Free, no signup, runs entirely in your browser.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="AI Search &amp; JSON-LD Schema Generator">
+<meta property="og:description" content="Build Product + Offer and FAQPage JSON-LD that AI search engines can read, and check your page against 10 AI readiness signals. Free, browser-only.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI Search and JSON-LD Schema Generator by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Search &amp; JSON-LD Schema Generator">
+<meta name="twitter:description" content="Product + Offer and FAQPage JSON-LD, generated live in your browser. Free.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AI Search & JSON-LD Schema Generator",
+  "url": "https://shining-startree.github.io/ai-schema-generator/",
+  "description": "A free browser-based generator for Product + Offer and FAQPage JSON-LD structured data, plus a 10-point AI search readiness check for online stores.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "SEO tool",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Product and Offer JSON-LD generator with required-field validation",
+    "FAQPage JSON-LD generator with add and remove rows",
+    "AI search readiness quick check with a title and meta description length meter",
+    "One-click copy of the complete script tag or raw JSON",
+    "No signup, no server, no data leaves the browser"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "url": "https://www.fiverr.com/starlightseolab"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is JSON-LD structured data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "JSON-LD is a small block of JSON inside a script tag of type application/ld+json that describes a page in Schema.org vocabulary. Search engines and AI crawlers read it directly, so a product's name, brand, price, currency and stock status become explicit machine-readable facts instead of something a parser has to guess from the visible text."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does structured data help with AI search and AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It helps indirectly and reliably. AI answers are assembled from pages a system can crawl and quote, and structured data removes ambiguity about what a page sells, what it costs and whether it is in stock. Google also states that structured data is not a requirement for AI Overviews and does not guarantee inclusion, so the schema should support accurate visible copy, not replace it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which fields are required for a valid Product schema?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google's Product structured data needs name and at least one of offers, review or aggregateRating for rich results, and an Offer needs price and priceCurrency, with availability strongly recommended. This generator treats product name, description, price and currency as required and warns when the image, URL or availability is missing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this schema generator free, and is my data uploaded anywhere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is free and needs no account. The page is a static HTML file with no backend and no analytics calls, and every field you type stays in your browser; the last values you entered are kept only in this browser's local storage so you can return to them."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <span class="pill">Free tool · no signup</span>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Structured data generator</p>
+      <h1>AI Search &amp; JSON-LD Schema Generator</h1>
+      <p class="lede">
+        Write the machine-readable version of your product page: Product + Offer schema, FAQPage schema,
+        and a quick check of whether an AI answer engine has enough text to quote you.
+        Everything runs in your browser, and nothing you type is sent anywhere.
+      </p>
+      <ul class="chips" role="list">
+        <li>Product + Offer</li>
+        <li>FAQPage</li>
+        <li>Readiness check</li>
+        <li>One-click copy</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tool" id="tool">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="Schema generator tools">
+        <button class="tab is-active" role="tab" id="tab-product" aria-controls="panel-product" aria-selected="true" data-tab="product">
+          <span class="tab-num">1</span> Product + Offer
+        </button>
+        <button class="tab" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" tabindex="-1" data-tab="faq">
+          <span class="tab-num">2</span> FAQPage
+        </button>
+        <button class="tab" role="tab" id="tab-check" aria-controls="panel-check" aria-selected="false" tabindex="-1" data-tab="check">
+          <span class="tab-num">3</span> AI readiness check
+        </button>
+      </div>
+
+      <!-- ============================ PANEL 1 ============================ -->
+      <div class="panel" role="tabpanel" id="panel-product" aria-labelledby="tab-product" tabindex="0">
+        <div class="panel-head">
+          <h2>Product + Offer JSON-LD</h2>
+          <p>Fill in what you know. Your schema rebuilds as you type, and the checklist below tells you what is still missing.</p>
+        </div>
+
+        <div class="split">
+          <form class="card form" id="product-form" novalidate autocomplete="off">
+            <div class="field">
+              <label for="p-name">Product name <span class="req" aria-hidden="true">*</span></label>
+              <input id="p-name" name="name" type="text" placeholder="Merino Wool Beanie" aria-describedby="p-name-help">
+              <p class="help" id="p-name-help">Exactly as a shopper would read it, not your internal SKU title.</p>
+            </div>
+
+            <div class="field">
+              <label for="p-brand">Brand</label>
+              <input id="p-brand" name="brand" type="text" placeholder="North Trail Goods">
+            </div>
+
+            <div class="field">
+              <label for="p-desc">Description <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="p-desc" name="description" rows="4" placeholder="100% merino beanie, 48 g, one size fits 54-60 cm heads. Warm at -10°C, packs into a coat pocket."></textarea>
+              <p class="help">Plain text with real facts: material, size, weight, what it is for. This is what an AI answer can quote.</p>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label for="p-price">Price <span class="req" aria-hidden="true">*</span></label>
+                <input id="p-price" name="price" type="text" inputmode="decimal" placeholder="29.00">
+              </div>
+              <div class="field">
+                <label for="p-currency">Currency <span class="req" aria-hidden="true">*</span></label>
+                <select id="p-currency" name="currency">
+                  <option value="USD">USD — US dollar</option>
+                  <option value="KRW">KRW — Korean won</option>
+                  <option value="EUR">EUR — Euro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label for="p-availability">Availability</label>
+                <select id="p-availability" name="availability">
+                  <option value="InStock">In stock</option>
+                  <option value="OutOfStock">Out of stock</option>
+                  <option value="PreOrder">Pre-order</option>
+                  <option value="BackOrder">Back order</option>
+                  <option value="LimitedAvailability">Limited availability</option>
+                  <option value="SoldOut">Sold out</option>
+                  <option value="InStoreOnly">In store only</option>
+                  <option value="OnlineOnly">Online only</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="p-sku">SKU <span class="opt">optional</span></label>
+                <input id="p-sku" name="sku" type="text" placeholder="NTG-BN-01">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="p-url">Product page URL</label>
+              <input id="p-url" name="url" type="url" placeholder="https://yourstore.com/products/merino-beanie">
+            </div>
+
+            <div class="field">
+              <label for="p-image">Image URL</label>
+              <input id="p-image" name="image" type="url" placeholder="https://yourstore.com/img/merino-beanie.jpg">
+              <p class="help">One absolute URL, ideally 1200 px or wider. Google asks for at least one image.</p>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label for="p-rating">Rating <span class="opt">optional</span></label>
+                <input id="p-rating" name="rating" type="text" inputmode="decimal" placeholder="4.7">
+                <p class="help">0 to 5. Use the average you actually show on the page.</p>
+              </div>
+              <div class="field">
+                <label for="p-reviews">Review count <span class="opt">optional</span></label>
+                <input id="p-reviews" name="reviews" type="text" inputmode="numeric" placeholder="38">
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost" id="p-example">Load example</button>
+              <button type="button" class="btn btn-ghost" id="p-reset">Clear</button>
+            </div>
+          </form>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>Output</h3>
+              <div class="output-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-copy-script="product">Copy script tag</button>
+                <button type="button" class="btn btn-primary btn-sm" data-copy-json="product">Copy JSON</button>
+              </div>
+            </div>
+            <pre class="code" id="p-out" aria-live="polite"><code>Your Product JSON-LD appears here as you type.</code></pre>
+            <p class="status" id="p-status" role="status" aria-live="polite"></p>
+
+            <div class="checks">
+              <h4>Required fields and best practice</h4>
+              <ul class="check-list" id="p-checks" role="list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================ PANEL 2 ============================ -->
+      <div class="panel" role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" tabindex="0" hidden>
+        <div class="panel-head">
+          <h2>FAQPage JSON-LD</h2>
+          <p>Ask the questions your customers actually send you, and answer them in one plain sentence each. This is the format AI answer engines quote most readily.</p>
+        </div>
+
+        <div class="split">
+          <div class="card form">
+            <div id="faq-rows" class="faq-rows"></div>
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost" id="faq-add">+ Add question</button>
+              <button type="button" class="btn btn-ghost" id="faq-example">Load example</button>
+              <button type="button" class="btn btn-ghost" id="faq-reset">Clear</button>
+            </div>
+          </div>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>Output</h3>
+              <div class="output-actions">
+                <button type="button" class="btn btn-ghost btn-sm" data-copy-script="faq">Copy script tag</button>
+                <button type="button" class="btn btn-primary btn-sm" data-copy-json="faq">Copy JSON</button>
+              </div>
+            </div>
+            <pre class="code" id="faq-out" aria-live="polite"><code>Your FAQPage JSON-LD appears here as you type.</code></pre>
+            <p class="status" id="faq-status" role="status" aria-live="polite"></p>
+
+            <div class="checks">
+              <h4>What Google and AI readers check</h4>
+              <ul class="check-list" id="faq-checks" role="list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================ PANEL 3 ============================ -->
+      <div class="panel" role="tabpanel" id="panel-check" aria-labelledby="tab-check" tabindex="0" hidden>
+        <div class="panel-head">
+          <h2>AI search readiness quick check</h2>
+          <p>Ten minutes of self-audit. Measure the two things you can count, then tick what is already true on your page.</p>
+        </div>
+
+        <div class="split">
+          <div class="card form">
+            <div class="field">
+              <div class="label-row">
+                <label for="c-title">Page title</label>
+                <span class="counter" id="c-title-count">0 / 60</span>
+              </div>
+              <input id="c-title" type="text" placeholder="Merino Wool Beanie — Warm, 48 g, One Size | North Trail Goods">
+              <div class="meter"><span id="c-title-bar"></span></div>
+              <p class="help" id="c-title-help">Aim for 30 to 60 characters so the full title shows in a search result.</p>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="c-desc">Meta description</label>
+                <span class="counter" id="c-desc-count">0 / 160</span>
+              </div>
+              <textarea id="c-desc" rows="3" placeholder="A 100% merino beanie that stays warm at -10°C, packs into a coat pocket, and fits 54-60 cm heads. Free shipping over $50."></textarea>
+              <div class="meter"><span id="c-desc-bar"></span></div>
+              <p class="help" id="c-desc-help">Aim for 70 to 160 characters. Put the price or the main fact early.</p>
+            </div>
+
+            <div class="field">
+              <label for="c-schema">Structured data on this page</label>
+              <select id="c-schema">
+                <option value="product">Product or Offer schema</option>
+                <option value="other">Some other schema (Organization, Breadcrumb, Article)</option>
+                <option value="none">None, or I am not sure</option>
+              </select>
+              <p class="help">Tab 1 of this page writes Product + Offer for you.</p>
+            </div>
+
+            <fieldset class="field checkset">
+              <legend>What is already true on the page</legend>
+              <label class="check"><input type="checkbox" data-check="facts"> <span>Price, size, material and shipping appear as text, not only inside images.</span></label>
+              <label class="check"><input type="checkbox" data-check="h1"> <span>One H1 that says exactly what the page sells.</span></label>
+              <label class="check"><input type="checkbox" data-check="faq"> <span>An FAQ section with FAQPage schema answering real buying questions.</span></label>
+              <label class="check"><input type="checkbox" data-check="canonical"> <span>A canonical URL on the page, with no duplicate filter variants indexed.</span></label>
+              <label class="check"><input type="checkbox" data-check="robots"> <span>robots.txt and meta robots let crawlers reach product and category pages.</span></label>
+              <label class="check"><input type="checkbox" data-check="alt"> <span>Every product image has descriptive alt text.</span></label>
+              <label class="check"><input type="checkbox" data-check="first100"> <span>The first 100 words answer: what is it, who is it for, what does it cost.</span></label>
+              <label class="check"><input type="checkbox" data-check="reviews"> <span>Reviews are text with a rating value, not just a widget screenshot.</span></label>
+              <label class="check"><input type="checkbox" data-check="mobile"> <span>The page loads in under 3 seconds on a mid-range phone over 4G.</span></label>
+              <label class="check"><input type="checkbox" data-check="consistent"> <span>Brand name, product name and price match everywhere the page appears.</span></label>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost" id="c-reset">Reset check</button>
+            </div>
+          </div>
+
+          <div class="card score-card">
+            <h3>Your score</h3>
+            <div class="score-top">
+              <div class="score-ring" id="c-ring"><span id="c-score">0</span><small>/ 100</small></div>
+              <p class="score-verdict" id="c-verdict">Fill the title, the description and the checklist to see your score.</p>
+            </div>
+            <div class="progress"><span id="c-progress"></span></div>
+            <h4>What to fix first</h4>
+            <ul class="gap-list" id="c-gaps" role="list">
+              <li class="muted">Nothing to fix yet.</li>
+            </ul>
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="c-copy">Copy this result</button>
+            </div>
+            <p class="status" id="c-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explain">
+    <div class="wrap">
+      <h2>Why this block of code decides whether an AI answer can cite your store</h2>
+      <p>
+        An AI answer is assembled from pages a system could fetch, parse and quote. When your product facts live
+        only in a hero image, a PDF spec sheet or a wall of marketing adjectives, a crawler has nothing concrete to
+        work with. JSON-LD fixes that one layer: it states the name, brand, description, price, currency and stock
+        status as labelled values, so a system does not have to infer them from layout.
+      </p>
+      <p>
+        The reverse is also true. Schema that contradicts the visible page is worse than no schema, and it can cost
+        you rich results. Keep the numbers in the page text identical to the numbers in the JSON, and update both
+        when a price changes. Structured data is a description of what is already on the page, not a substitute for it.
+      </p>
+
+      <div class="cards3">
+        <article class="mini-card">
+          <h3>Product + Offer</h3>
+          <p>Name, brand, description, price, currency, availability, URL, image and optional rating. Written as a single Product object with a nested Offer, which is what Google reads for product rich results.</p>
+        </article>
+        <article class="mini-card">
+          <h3>FAQPage</h3>
+          <p>Question and answer pairs as Question and Answer objects. Short, specific answers are easier to quote than a paragraph that starts with "Great question".</p>
+        </article>
+        <article class="mini-card">
+          <h3>Readiness check</h3>
+          <p>Title and description length, structured data presence, and ten things a crawler needs before it can describe your product instead of guessing.</p>
+        </article>
+      </div>
+
+      <h2>How to put the code on your store</h2>
+      <ol class="steps">
+        <li>Generate the block in tab 1 or 2 and press <em>Copy script tag</em>.</li>
+        <li>Paste it inside the <code>&lt;head&gt;</code> of that one page, or into a theme block that renders in the head. On Shopify that is usually a custom liquid section or the theme's <code>theme.liquid</code>.</li>
+        <li>Use one Product object per product page. Never put a catalogue of products in the head of a single page.</li>
+        <li>Check the result in Google's Rich Results Test and in the Schema Markup Validator, then confirm the page still renders normally on a phone.</li>
+        <li>Repeat when the price, stock status or product name changes. Stale markup is a common cause of disappearing rich results.</li>
+      </ol>
+      <p class="note">
+        This tool builds the JSON for you and validates the fields you enter. It cannot see your live page, so it
+        cannot confirm that the visible text matches the markup, that your theme does not strip the script tag, or
+        that a CDN is not serving a cached copy.
+      </p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Need a full 17-point store SEO &amp; AI visibility audit?</h2>
+        <p>I read your product pages, schema, crawl setup and copy, then send a report where every line carries the value I measured.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab" rel="noopener">View on Fiverr →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search audits for online stores.</p>
+    <p class="fine">Free static tool. No account, no tracking, no upload: your inputs stay in this browser.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

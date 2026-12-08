@@ -1,0 +1,32 @@
+# Starlight SEO Lab — AI Search & JSON-LD Schema Generator
+# https://shining-startree.github.io/sdsd/
+
+User-agent: *
+Allow: /
+
+# AI answer engines are welcome to read and quote this tool page.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://shining-startree.github.io/sdsd/sitemap.xml
