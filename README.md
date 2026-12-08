@@ -3,7 +3,7 @@
 A free, static, single-page tool by **Starlight SEO Lab** that turns product and FAQ details into
 Schema.org JSON-LD, and scores a page for AI search readiness.
 
-Live: **https://shining-startree.github.io/sdsd/**
+Live: **https://shining-startree.github.io/ai-schema-generator/**
 
 ## What it does
 
