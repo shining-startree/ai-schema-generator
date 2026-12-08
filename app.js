@@ -176,6 +176,15 @@
       P.url.value, P.image.value, P.sku.value, P.rating.value, P.reviews.value
     ].some(function (v) { return trim(v) !== ''; });
 
+    /* first visit: one neutral line instead of a wall of required-field errors */
+    if (!hasContent) {
+      productOutput.json = '';
+      productOutput.script = '';
+      renderCode(P_OUT, '', 'Your Product JSON-LD appears here as you type.');
+      renderChecks(P_CHECKS, [checkItem('info', 'Nothing entered yet. Required: product name, description, price and currency. Brand, image and URL are strongly recommended.')]);
+      return;
+    }
+
     /* product name */
     P.name.classList.remove('is-invalid');
     if (!trim(P.name.value)) {
@@ -474,6 +483,18 @@
     var hasError = false;
     var seen = {};
 
+    var anyInput = faqItems.some(function (item) { return trim(item.q) || trim(item.a); });
+    if (!anyInput) {
+      faqOutput.json = '';
+      faqOutput.script = '';
+      renderCode(FAQ_OUT, '', 'Your FAQPage JSON-LD appears here as you type.');
+      renderChecks(FAQ_CHECKS, [
+        checkItem('info', 'Nothing entered yet. Start with the question your customers ask most.'),
+        checkItem('info', 'Google requires this markup to match FAQ content visible on the page. Do not mark up questions you do not show.')
+      ]);
+      return;
+    }
+
     faqItems.forEach(function (item, i) {
       var q = trim(item.q);
       var a = trim(item.a);
@@ -658,7 +679,8 @@
     C_PROGRESS.style.width = score + '%';
 
     var verdict;
-    if (!titleLen && !descLen && !checked && C.schema.value === 'none') {
+    var isBlank = !titleLen && !descLen && !checked && !C.schema.value;
+    if (isBlank) {
       verdict = 'Fill the title, the description and the checklist to see your score.';
     } else if (score >= 85) {
       verdict = 'Strong. Most of what an AI answer needs is already in text and in markup.';
@@ -673,8 +695,7 @@
 
     /* gaps */
     var gaps = [];
-    if (!titleLen) gaps.push('Write a title that names the product and the brand (30 to 60 characters).');
-    else if (titleLen < 30) gaps.push('Your title is ' + titleLen + ' characters. Add the material, size or use case.');
+    if (!titleLen) gaps.push('Write a title that names the product and the brand (30 to 60 characters).');    else if (titleLen < 30) gaps.push('Your title is ' + titleLen + ' characters. Add the material, size or use case.');
     else if (titleLen > 60) gaps.push('Your title is ' + titleLen + ' characters and will be cut. Move the key fact to the front.');
 
     if (!descLen) gaps.push('Write a meta description of 70 to 160 characters with one hard fact in it.');
@@ -692,10 +713,13 @@
     });
 
     C_GAPS.innerHTML = '';
+    if (isBlank) gaps = [];
     if (!gaps.length) {
       var li = document.createElement('li');
       li.className = 'muted';
-      li.textContent = 'Nothing obvious left. Re-check after your next price or copy change.';
+      li.textContent = isBlank
+        ? 'Nothing to fix yet. Fill the title, the description and the checklist above.'
+        : 'Nothing obvious left. Re-check after your next price or copy change.';
       C_GAPS.appendChild(li);
     } else {
       gaps.slice(0, 6).forEach(function (text) {
