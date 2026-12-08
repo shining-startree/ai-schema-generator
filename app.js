@@ -761,7 +761,7 @@
   $('#c-reset').addEventListener('click', function () {
     C.title.value = '';
     C.desc.value = '';
-    C.schema.value = 'none';
+    C.schema.value = '';
     checkboxes.forEach(function (cb) { cb.checked = false; });
     buildCheck();
     save();
