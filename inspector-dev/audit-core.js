@@ -276,7 +276,9 @@
           else if (tl === 'BreadcrumbList') { if (!breadcrumb) breadcrumb = node; }
           else if (tl === 'Article' || tl === 'BlogPosting' || tl === 'NewsArticle' ||
                    tl === 'ItemList' || tl === 'CollectionPage' || tl === 'WebPage' ||
-                   tl === 'Store' || tl === 'Service') { otherEntities.push(node); }
+                   tl === 'Store' || tl === 'Service' || tl === 'SoftwareApplication' ||
+                   tl === 'WebApplication' || tl === 'MobileApplication' ||
+                   tl === 'AboutPage' || tl === 'ContactPage') { otherEntities.push(node); }
         }
       });
     }
@@ -378,7 +380,7 @@
         /\/store\//.test(p) || /\/c\//.test(p)) return 'collection';
     if (schema && schema.productCount > 0) return 'product';
     if (lc(ogType) === 'product') return 'product';
-    if (p === '' || p === '/') return 'home';
+    if (p === '' || p === '/' || /^\/[^\/]+\/?$/.test(p)) return 'home';
     return 'other';
   }
 
@@ -764,7 +766,7 @@
     }));
 
     /* entity coverage / breadcrumb for non-product pages keeps the category at 36 */
-    if (!isProduct) {
+    if (!isProduct && facts.pageType !== 'home') {
       out.schema.push(check('breadcrumb', 4, s.breadcrumb ? 1 : 0, {
         title: 'Add BreadcrumbList markup',
         why: 'Breadcrumbs tell an answer engine where this page sits in the store, which is how a collection gets cited for "brand + category" questions.',
