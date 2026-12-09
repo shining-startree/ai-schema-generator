@@ -19,6 +19,7 @@
   var tab = q.get('tab') || 'overview';
   var scroll = parseInt(q.get('scroll') || '0', 10);
   var frame = document.getElementById('demo');
+  var base = location.href.split('?')[0].replace(/[^/]*$/, '');
 
   frame.addEventListener('load', function () {
     var w = frame.contentWindow, d = frame.contentDocument;
@@ -31,12 +32,12 @@
         d.head.appendChild(s);
       });
     }
-    load('audit-core.js')
-      .then(function () { return load('inspector.js'); })
+    load(base + 'audit-core.js')
+      .then(function () { return load(base + 'inspector.js'); })
       .then(function () { return new Promise(function (r) { setTimeout(r, 250); }); })
       .then(function () {
         var host = d.getElementById('starlight-ai-seo-inspector');
-        return w.fetch('inspector.css').then(function (r) { return r.text(); }).then(function (css) {
+        return w.fetch(base + 'inspector.css').then(function (r) { return r.text(); }).then(function (css) {
           host.shadowRoot.querySelector('style').textContent = css;
           return new Promise(function (r) { setTimeout(r, 1800); });
         });
