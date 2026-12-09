@@ -24,8 +24,10 @@
 <meta name="twitter:description" content="Product + Offer and FAQPage JSON-LD, generated live in your browser. Free.">
 <meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=10">
 
 <script type="application/ld+json">
 {
@@ -165,12 +167,17 @@
         </ul>
       </div>
 
-      <div class="hero-demo" aria-hidden="true">
+      <div class="hero-demo" data-demo aria-hidden="true">
         <div class="demo-head">
           <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
           <em>product.json-ld</em>
+          <span class="demo-state" data-demo-state>idle</span>
         </div>
-<pre class="code demo-code"><code>{
+        <div class="demo-field">
+          <span class="demo-key">name</span>
+          <span class="demo-value"><span data-demo-typed>Merino Wool Beanie</span><i class="demo-caret"></i></span>
+        </div>
+<pre class="code demo-code"><code data-demo-code>{
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Merino Wool Beanie",
@@ -182,7 +189,7 @@
     "availability": <span class="tv">"InStock"</span>
   }
 }</code></pre>
-        <p class="demo-foot">Generated live · copied in one click</p>
+        <p class="demo-foot"><span class="demo-pill" data-demo-pill>Copied</span>Generated live · copied in one click</p>
       </div>
     </div>
   </section>
@@ -433,7 +440,7 @@
 
   <section class="explain">
     <div class="wrap">
-      <h2>Why this block of code decides whether an AI answer can cite your store</h2>
+      <h2 data-reveal>Why this block of code decides whether an AI answer can cite your store</h2>
       <p>
         An AI answer is assembled from pages a system could fetch, parse and quote. When your product facts live
         only in a hero image, a PDF spec sheet or a wall of marketing adjectives, a crawler has nothing concrete to
@@ -446,7 +453,68 @@
         when a price changes. Structured data is a description of what is already on the page, not a substitute for it.
       </p>
 
-      <div class="cards3">
+      <div class="flow" data-reveal role="group" aria-label="How a product page becomes a citable AI answer">
+        <div class="flow-step">
+          <span class="n">01</span>
+          <h3>Your product page</h3>
+          <p>Name, brand, price and stock written as text, not only inside a hero image.</p>
+          <code>&lt;h1&gt;Merino Wool Beanie&lt;/h1&gt;</code>
+        </div>
+        <div class="flow-link" aria-hidden="true">
+          <svg viewBox="0 0 30 18" focusable="false"><path d="M1 9h24M20 4l6 5-6 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="flow-step">
+          <span class="n">02</span>
+          <h3>JSON-LD in the head</h3>
+          <p>The same facts repeated as labelled values a parser does not have to infer.</p>
+          <code>"price": "29.00", "availability": ...</code>
+        </div>
+        <div class="flow-link" aria-hidden="true">
+          <svg viewBox="0 0 30 18" focusable="false"><path d="M1 9h24M20 4l6 5-6 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="flow-step is-last">
+          <span class="n">03</span>
+          <h3>An answer that can quote you</h3>
+          <p>A system can state your price and stock instead of guessing or skipping you.</p>
+          <code>“$29.00 · in stock”</code>
+        </div>
+      </div>
+
+      <h3 style="margin-top:34px">What the result looks like with and without the markup</h3>
+      <div class="compare" data-compare style="--split:50%">
+        <div class="compare-stage">
+          <div class="compare-layer is-before">
+            <span class="compare-tag">Without JSON-LD</span>
+            <div class="mock-result">
+              <div class="mock-site"><span class="mock-fav"></span>yourstore.com › products › merino-beanie</div>
+              <p class="mock-title">Merino Wool Beanie — Warm, Soft, One Size</p>
+              <p class="mock-desc">Our best-selling beanie. Super soft, super warm, perfect for winter. Shop the collection today.</p>
+              <div class="mock-bar is-absent">No price, stock or rating a machine can read.</div>
+            </div>
+          </div>
+          <div class="compare-layer is-after" aria-hidden="true">
+            <span class="compare-tag">With JSON-LD</span>
+            <div class="mock-result">
+              <div class="mock-site"><span class="mock-fav"></span>yourstore.com › products › merino-beanie</div>
+              <p class="mock-title">Merino Wool Beanie — Warm, Soft, One Size</p>
+              <p class="mock-desc">Our best-selling beanie. Super soft, super warm, perfect for winter. Shop the collection today.</p>
+              <div class="mock-bar is-present">
+                <span class="mock-price">$29.00</span>
+                <span class="mock-stock">In stock</span>
+                <span class="mock-stars" aria-label="4.7 out of 5">★★★★★</span>
+                <span>4.7 (38)</span>
+                <span class="mock-pill">Product + Offer</span>
+              </div>
+            </div>
+          </div>
+          <input class="compare-range" type="range" min="0" max="100" step="1" value="50"
+                 aria-label="Reveal the same product result with JSON-LD" data-compare-range>
+          <div class="compare-divider" aria-hidden="true"><span class="compare-knob">⇄</span></div>
+        </div>
+        <p class="compare-note">Drag the handle, or focus it and press <kbd>←</kbd> <kbd>→</kbd>. Left: what a crawler can read. Right: the same product with Product + Offer JSON-LD.</p>
+      </div>
+
+      <div class="cards3" data-reveal>
         <article class="mini-card">
           <h3>Product + Offer</h3>
           <p>Name, brand, description, price, currency, availability, URL, image and optional rating. Written as a single Product object with a nested Offer, which is what Google reads for product rich results.</p>
@@ -580,6 +648,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
+<script src="site.js?v=1"></script>
 </body>
 </html>

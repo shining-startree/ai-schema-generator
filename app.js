@@ -693,6 +693,12 @@
     }
     C_VERDICT.textContent = verdict;
 
+    /* site.js animates the number and the ring; it falls back to the plain
+       value when the visitor asked for reduced motion. */
+    if (window.StarlightFX && window.StarlightFX.score) {
+      window.StarlightFX.score(score, isBlank);
+    }
+
     /* gaps */
     var gaps = [];
     if (!titleLen) gaps.push('Write a title that names the product and the brand (30 to 60 characters).');    else if (titleLen < 30) gaps.push('Your title is ' + titleLen + ' characters. Add the material, size or use case.');
