@@ -68,7 +68,7 @@
   <article class="policy">
     <p class="eyebrow">Privacy policy</p>
     <h1>Starlight AI &amp; SEO Inspector</h1>
-    <p class="meta">Chrome extension · version 1.0.0 · Last updated 9 December 2026</p>
+    <p class="meta">Chrome extension · version 1.0.1 · Last updated 9 December 2026</p>
 
     <p class="lede">
       The extension inspects the page you are looking at, in your own browser, and shows you the result.
@@ -109,13 +109,13 @@
 
     <h2>3. What it stores</h2>
     <p>
-      The extension stores exactly one optional value in your browser's local extension storage
-      (<code>chrome.storage.local</code>): a licence key, if you ever enter one. It is kept on your device
-      and is not sent anywhere. If you do not enter a key, nothing is stored at all.
+      Nothing. The extension asks for no storage permission and never calls <code>chrome.storage</code>:
+      there is no account, no licence key, no settings file and no cache. The result lives in the tab you
+      clicked until you close the panel or leave the page.
     </p>
     <p>
-      Page data, scores, reports and JSON-LD are never stored. The clipboard is written only when you press
-      one of the copy buttons, and only with the text of the report or schema you asked to copy.
+      Page data, scores, reports and JSON-LD are never written to disk. The clipboard is written only when
+      you press one of the copy buttons, and only with the text of the report or schema you asked to copy.
     </p>
 
     <h2>4. Network activity</h2>
@@ -143,12 +143,12 @@
       <tr><th>Permission</th><th>Reason</th></tr>
       <tr><td><code>activeTab</code></td><td>Lets the extension read the one tab you clicked it on, and only then. It has no standing access to your tabs.</td></tr>
       <tr><td><code>scripting</code></td><td>Injects the panel into that tab when you click the button.</td></tr>
-      <tr><td><code>storage</code></td><td>Keeps an optional licence key on your device.</td></tr>
       <tr><td><code>clipboardWrite</code></td><td>Copies the report or JSON-LD when you press a copy button.</td></tr>
     </table>
     <p>
-      The extension requests no host permissions, so it cannot read any site until you click its button
-      on that site, and it stops having access when you navigate away.
+      Those are all three of them. The extension requests no host permissions, so it cannot read any site
+      until you click its button on that site, and it stops having access when you navigate away. It does
+      not request <code>storage</code>, because there is nothing to keep.
     </p>
 
     <h2>7. Limited use</h2>
