@@ -333,9 +333,19 @@
       var parsed = null;
       if (rb.ok) parsed = SASL.parseRobots(rb.text);
       else if (rb.status === 404 || rb.status === 410) parsed = { groups: [], sitemaps: [] };
+      var access = null;
+      if (parsed) {
+        access = {};
+        var allBots = SASL.CORE_BOTS.concat(SASL.EXTRA_BOTS);
+        var pagePath = location.pathname + location.search;
+        for (var bi = 0; bi < allBots.length; bi++) {
+          access[allBots[bi].id] = SASL.botAccess(parsed, allBots[bi].id, pagePath);
+        }
+      }
       state.net = {
         status: 'done',
-        robots: parsed ? { fetched: true, groups: parsed.groups, sitemaps: parsed.sitemaps } : { fetched: false },
+        robots: parsed ? { fetched: true, groups: parsed.groups, sitemaps: parsed.sitemaps, access: access }
+                       : { fetched: false },
         robotsStatus: rb.status,
         llms: { exists: !!(ll.ok && ll.text.trim()), bytes: ll.ok ? ll.text.length : 0, status: ll.status }
       };
@@ -348,18 +358,12 @@
     if (!f) return;
     var merged = JSON.parse(JSON.stringify(f));
     if (state.net.robots && state.net.robots.fetched) {
-      var path = (f.path || '/');
-      var access = {};
-      var all = SASL.CORE_BOTS.concat(SASL.EXTRA_BOTS);
-      for (var i = 0; i < all.length; i++) {
-        access[all[i].id] = SASL.botAccess(state.net.robots, all[i].id, path);
-      }
       merged.robots = {
         fetched: true,
         status: state.net.robotsStatus == null ? 200 : state.net.robotsStatus,
         groupCount: state.net.robots.groups.length,
         sitemaps: state.net.robots.sitemaps,
-        access: access
+        access: state.net.robots.access
       };
     } else {
       merged.robots = null;
