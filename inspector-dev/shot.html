@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Inspector screenshot harness</title>
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; background: #f7f3ec; }
+  iframe { display: block; width: 1280px; height: 800px; border: 0; }
+</style>
+</head>
+<body>
+<!-- Renders the demo product page at exactly 1280x800 and boots the real inspector
+     panel inside it, so a 1280x800 Chrome Web Store screenshot can be cropped from
+     this viewport. Query: ?tab=overview|fixes|schema|crawl&scroll=<px> -->
+<iframe id="demo" src="products/cedar-candle.html" scrolling="no" title="Demo store page"></iframe>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var tab = q.get('tab') || 'overview';
+  var scroll = parseInt(q.get('scroll') || '0', 10);
+  var frame = document.getElementById('demo');
+
+  frame.addEventListener('load', function () {
+    var w = frame.contentWindow, d = frame.contentDocument;
+    function load(src) {
+      return new Promise(function (res, rej) {
+        var s = d.createElement('script');
+        s.src = src;
+        s.onload = res;
+        s.onerror = function () { rej(new Error(src)); };
+        d.head.appendChild(s);
+      });
+    }
+    load('audit-core.js')
+      .then(function () { return load('inspector.js'); })
+      .then(function () { return new Promise(function (r) { setTimeout(r, 250); }); })
+      .then(function () {
+        var host = d.getElementById('starlight-ai-seo-inspector');
+        return w.fetch('inspector.css').then(function (r) { return r.text(); }).then(function (css) {
+          host.shadowRoot.querySelector('style').textContent = css;
+          return new Promise(function (r) { setTimeout(r, 1800); });
+        });
+      })
+      .then(function () {
+        var host = d.getElementById('starlight-ai-seo-inspector');
+        if (tab !== 'overview') {
+          var btn = host.shadowRoot.querySelector('[data-tab="' + tab + '"]');
+          if (btn) btn.click();
+        }
+        return new Promise(function (r) { setTimeout(r, 300); });
+      })
+      .then(function () {
+        var host = d.getElementById('starlight-ai-seo-inspector');
+        if (scroll) {
+          var body = host.shadowRoot.querySelector('.body');
+          if (body) body.scrollTop = scroll;
+        }
+        document.documentElement.setAttribute('data-ready', '1');
+      })
+      .catch(function (e) {
+        document.documentElement.setAttribute('data-error', String(e && e.message || e));
+      });
+  });
+})();
+</script>
+</body>
+</html>
