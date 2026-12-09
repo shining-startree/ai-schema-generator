@@ -189,14 +189,15 @@ header {
 }
 .bot {
   display: grid; grid-template-columns: 8px 1fr auto; align-items: center;
-  gap: 2px 8px; padding: 6px 10px; background: rgba(255, 255, 255, 0.028);
+  gap: 1px 8px; padding: 4px 10px; background: rgba(255, 255, 255, 0.028);
 }
 .bot.minor { opacity: 0.62; }
 .dot { width: 7px; height: 7px; border-radius: 50%; grid-row: span 2; }
 .dot.ok { background: #34d399; box-shadow: 0 0 8px rgba(52, 211, 153, 0.6); }
 .dot.bad { background: #f87171; box-shadow: 0 0 8px rgba(248, 113, 113, 0.5); }
 .bot-id { font-size: 11.5px; font-weight: 600; color: #e2e8f0; }
-.bot-role { grid-column: 2; font-size: 10px; color: #6b7c93; }
+.bot-role { grid-column: 2; font-size: 9.5px; color: #6b7c93; }
+.bot-id { line-height: 1.25; }
 .bot-state { font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; grid-row: span 2; }
 .bot-state.ok { color: #6ee7b7; }
 .bot-state.bad { color: #fca5a5; }
@@ -211,6 +212,8 @@ header {
 .chip.ok i { background: #34d399; }
 .chip.bad { color: #fca5a5; background: rgba(248, 113, 113, 0.1); border-color: rgba(248, 113, 113, 0.18); }
 .chip.bad i { background: #f87171; }
+
+.hint { margin: 0 0 9px; font-size: 11px; color: #8b9bb1; line-height: 1.45; }
 
 .note {
   font-size: 11.5px; color: #93a3b8; padding: 9px 10px; border-radius: 9px;

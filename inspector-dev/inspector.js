@@ -101,7 +101,7 @@
   function crawlerBlock() {
     var net = state.net;
     if (net.status === 'loading' || net.status === 'dom-only') {
-      return '<div class="note">Reading /robots.txt and /llms.txt…</div>';
+      return '<p class="hint">Reading /robots.txt and /llms.txt…</p><div class="note">Checking…</div>';
     }
     if (!net.robots || !net.robots.fetched) {
       return '<div class="note warn">robots.txt could not be read from this page (blocked or unavailable). AI-crawler access is not scored.</div>';
@@ -129,7 +129,8 @@
     var none = net.robots.groupCount === 0
       ? '<div class="note">This host answers ' + (net.robotsStatus || 404) + ' for /robots.txt, so no crawler is restricted. Publishing one with a <b>Sitemap:</b> line is still worth 2 points.</div>'
       : '';
-    return '<div class="bots">' + rows + '</div>' +
+    return '<p class="hint">Each AI crawler reads the same robots.txt as Google. A blocked bot cannot quote this page, so the answer goes to a competitor.</p>' +
+      '<div class="bots">' + rows + '</div>' +
       '<div class="chips">' + llmsLine + sm + '</div>' + none;
   }
 
@@ -236,8 +237,7 @@
     } else if (state.tab === 'schema') {
       body = schemaBlock(f);
     } else {
-      body = crawlerBlock() + '<div class="section-title">What robots.txt says</div>' +
-        '<div class="note">AI crawlers read the same robots.txt as Google. A blocked bot cannot quote you, so an answer engine will cite a competitor instead.</div>';
+      body = crawlerBlock();
     }
 
     mount.innerHTML =
