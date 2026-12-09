@@ -804,12 +804,13 @@
         }
       }
       var scaled = (earned / avail) * cat.max;
-      total += scaled;
+      var catScore = Math.round(scaled);
+      total += catScore;
       categories.push({
         key: cat.key,
         label: cat.label,
         max: cat.max,
-        score: Math.round(scaled),
+        score: catScore,
         pct: Math.round((earned / avail) * 100)
       });
     }

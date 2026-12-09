@@ -21,7 +21,7 @@
     freeTool: 'https://shining-startree.github.io/ai-schema-generator/',
     audit: 'https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites',
     copy: 'https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search',
-    apify: 'https://apify.com/starlight-seo-lab',
+    apify: 'https://apify.com/starlightseolab',
     privacy: 'https://shining-startree.github.io/ai-schema-generator/privacy.html'
   };
 
