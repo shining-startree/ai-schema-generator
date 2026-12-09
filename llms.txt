@@ -1,0 +1,30 @@
+# Starlight SEO Lab — AI Search & JSON-LD Tools
+
+> Starlight SEO Lab makes free, browser-only tools that help online stores be read and quoted by AI answer engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews), and runs paid audits and copy rewrites for the same problem. Everything on this site runs client-side: no signup, no upload, nothing stored.
+
+Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts two free tools, two Fiverr services and two Apify Actors. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
+
+## Free tools
+
+- [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/): Builds valid Product + Offer and FAQPage JSON-LD from a form, then scores the page against 10 AI-search readiness signals (title, meta description, H1, canonical, price and currency, brand, specs with units). Runs entirely in the browser; free, no signup.
+- [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/): Shows a product title and meta description exactly as Google cuts them on desktop and mobile, measures the real pixel width, flags mid-word truncation, and scores whether an AI answer has the facts it needs to quote the product. Free, no signup.
+
+## Paid services (Fiverr)
+
+- [Store SEO & AI-search visibility audit — from $45](https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites): A 17-point audit of one store page with the measured value for each check, a 10-line summary a developer can act on, a prioritised fix list, and one rewritten hero section. Basic delivery in 48 hours; Standard $115 and Premium $195 add more pages and rewrites.
+- [Shopify product description rewrites — from $30](https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search): Product descriptions rewritten with the real facts in text, one clear promise per line, ready to paste. Basic $30 covers 2 products in 48 hours; Standard $65 covers 5 with titles; Premium $110 covers 10 with FAQ.
+
+## Apify Actors (pay per event)
+
+- [Shopify AI-Search, SEO & Lead Qualifier](https://apify.com/starlightseolab/shopify-ai-seo-auditor): Audits Shopify stores over plain HTTP for JSON-LD coverage (Product, Offer, AggregateRating, BreadcrumbList), meta and alt-text issues, GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot access, catalogue size and price range, plus contact email with MX verification; returns a 0–100 SEO score, a prioritised fix list and a lead-quality tier. $0.02 per store audited.
+- [AI Crawler, llms.txt & JSON-LD Auditor](https://apify.com/starlightseolab/ai-crawler-schema-auditor): Scores any site's AI-readiness: allow/block status of 8 AI crawlers in robots.txt, presence and validity of /llms.txt and /llms-full.txt, JSON-LD completeness for 18+ schema types per page, OpenGraph/canonical/title/H1 signals, and a 0–100 score with fixes. $0.02 per site audited.
+
+## Full text
+
+- [llms-full.txt](https://shining-startree.github.io/ai-schema-generator/llms-full.txt): the same list expanded with the full capability text of both tools, both Fiverr services and both Apify Actors (checks, packages, outputs, pricing).
+
+## Contact
+
+- Fiverr profile: https://www.fiverr.com/starlightseolab
+- Apify profile: https://apify.com/starlightseolab
+- GitHub: https://github.com/shining-startree

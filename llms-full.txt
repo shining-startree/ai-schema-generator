@@ -1,0 +1,82 @@
+# Starlight SEO Lab — full text
+
+Source: https://shining-startree.github.io/ai-schema-generator/
+Owner: Starlight SEO Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
+
+This file expands the summaries in /llms.txt with the full capability text of each tool and service, so an AI assistant can quote specifics instead of guessing.
+
+## AI Search & JSON-LD Schema Generator
+
+URL: https://shining-startree.github.io/ai-schema-generator/
+Price: free, no account, no email
+Runs: entirely in the browser (JavaScript). Product data is never uploaded or stored.
+
+What it does:
+1. Generates Product + Offer JSON-LD from a form: name, description, brand, SKU, price, currency, availability, condition, image, ratings (rating value, review count), seller. Output is a ready-to-paste <script type="application/ld+json"> block with @context https://schema.org.
+2. Generates FAQPage JSON-LD from question/answer pairs, with the same text that appears on the page (Google requires the visible answer to match the markup).
+3. Scores the page against 10 AI-search readiness signals, with a 0–100 score and a list of what is missing: a title within length limits, a meta description, exactly one H1, a self-referencing canonical, a price with currency in text, a brand name, specifications with units, a clear product promise, an image with alt text, and structured data that matches the visible page.
+4. Explains each failing check in one line: what to change and why an AI answer engine cares.
+
+Typical use: a Shopify, WooCommerce or custom store page that ranks in Google but is never quoted by ChatGPT or Perplexity, because the price, specs or brand exist only in images or free-form paragraphs.
+
+## Google & AI Snippet Previewer
+
+URL: https://shining-startree.github.io/ai-schema-generator/meta-previewer/
+Price: free, no account
+Runs: entirely in the browser.
+
+What it does:
+1. Shows the product title and meta description exactly as Google renders them, in desktop and mobile layouts, including the bolded query terms and the URL line.
+2. Measures the rendered pixel width on a canvas rather than counting characters, and marks the exact cut-off point. Titles beyond roughly 600 px on desktop and 640 px on mobile, and descriptions beyond roughly 1160 px desktop and 900 px mobile, are truncated; the tool flags mid-word truncation (a word split by an ellipsis) separately from a clean cut.
+3. Scores the snippet against a 100-point AI-citation readiness rubric: a lead sentence that states what the product is, specifications with units, a price, a brand name, and no filler adjectives that an AI cannot quote.
+4. Produces a quotable fact block: the plain-text sentences an AI answer engine can lift verbatim.
+5. Outputs a copyable <title> and <meta name="description"> pair, with optional og:title and og:description.
+
+## Fiverr service 1 — Store SEO and AI-search visibility audit
+
+URL: https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites
+Category: Digital Marketing > SEO > Technical SEO
+Packages: Basic $45 (launch price; regular $115) — 2-day delivery, 1 revision; Standard $115; Premium $195.
+Basic deliverables: all 17 checks with the measured value for each, a 10-line summary that can be forwarded to a developer, a prioritised fix list ordered by impact, and one rewritten hero section. Delivered as a PDF report plus a plain-text file.
+The audit covers: duplicate or missing Product markup, specifications that exist only inside images, meta descriptions cut mid-word, missing price/currency in structured data, FAQ markup that does not match the visible answers, and the robots.txt rules that decide whether GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot may read the store at all.
+
+## Fiverr service 2 — Shopify product description rewrites
+
+URL: https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search
+Category: Writing & Translation > Product Descriptions
+Packages: Basic $30 — 2 product descriptions, 2-day delivery, 1 revision; Standard $65 — 5 rewrites plus titles; Premium $110 — 10 rewrites plus FAQ.
+Method: the real facts (material, dimensions, capacity, compatibility, what is in the box) go into the visible text, one clear promise per line, no filler adjectives, in a form that can be pasted straight into Shopify. Each description is written so a human reads it and an AI answer engine can quote it.
+
+## Apify Actor 1 — Shopify AI-Search, SEO & Lead Qualifier
+
+URL: https://apify.com/starlightseolab/shopify-ai-seo-auditor
+Console: https://console.apify.com/actors/yr1REKdpprzTefzpw
+Pricing: pay per event, $0.02 per store audited.
+Method: pure HTTP requests, no browser, no proxies, no JavaScript rendering; seconds per store, cents per thousand.
+Checks: Shopify detection (x-shopid header, cdn.shopify.com assets, Shopify.theme globals, /meta.json, open /products.json); catalogue size from products.json and the Shopify product sitemap, sampled titles, handles, prices, price min–max–median and in-stock count; JSON-LD on the homepage and sampled product pages for Product, Offer (price, currency, availability), AggregateRating, BreadcrumbList and Organization, with per-field gaps and parse errors; on-page SEO (title length, meta description length, H1 count, image alt coverage, canonical, noindex); AI crawler access in robots.txt for GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot plus sitemap declarations; contactability (business email from the homepage or contact page, MX verification over DNS-over-HTTPS, social profiles).
+Output: 0–100 SEO score with a six-part breakdown, a prioritised fix list, and a lead-quality tier A/B/C.
+Intended users: SEO/AEO agencies building prospect lists, freelancers who want a data-backed first message, Shopify app makers doing monthly client reporting, store owners checking whether AI shopping assistants can read their catalogue.
+
+## Apify Actor 2 — AI Crawler, llms.txt & JSON-LD Auditor
+
+URL: https://apify.com/starlightseolab/ai-crawler-schema-auditor
+Console: https://console.apify.com/actors/nKyeOYPVj77vxR0aN
+Pricing: pay per event, $0.02 per site audited.
+Method: pure HTTP, no browser, no proxies; seconds per site.
+Checks:
+- AI crawler access: robots.txt allow/block status for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended, CCBot and Applebot-Extended, with longest-match semantics, Allow beating Disallow, and wildcards; reports whether each bot is named explicitly or only covered by a wildcard.
+- llms.txt: /llms.txt and /llms-full.txt presence, HTTP status, size, title line, summary block, markdown link count, ## sections, soft-404 detection (a 200 that serves HTML), and a validity verdict.
+- JSON-LD per page: every ld+json block, parse errors, @graph recursion, types and counts, and required-field checks for Product, Offer, Article, BlogPosting, Organization, LocalBusiness, WebSite, WebPage, BreadcrumbList, FAQPage, Question, HowTo, Recipe, VideoObject, Event, SoftwareApplication, Course and Review. Product offers are checked for price and priceCurrency and flagged when aggregateRating is absent.
+- Page signals: title length, meta description, H1 count, canonical (and whether it matches the page), noindex, OpenGraph image/title/description, Twitter card, word count and thin content.
+- Verdict: 0–100 AI-readiness score split into four weighted components (robots 25, llms.txt 15, structured data 35, page signals 25), a grade A–F, and a prioritised fix list in which every fix says what to change and why it matters for AI answers.
+Robots.txt and llms.txt are looked for at the domain root and in the directory of the submitted URL, so project pages and sub-directory apps are checked where their files actually live.
+
+## What this site itself is an example of
+
+This site follows its own advice: it publishes robots.txt that allows GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended and Bingbot; it declares SoftwareApplication and FAQPage JSON-LD that matches the visible text; it publishes this llms.txt and an llms-full.txt; and it declares a sitemap. Running the AI Crawler, llms.txt & JSON-LD Auditor against https://shining-startree.github.io/ai-schema-generator/ is a reproducible demonstration of the report format.
+
+## Contact
+
+- Fiverr: https://www.fiverr.com/starlightseolab
+- Apify: https://apify.com/starlightseolab
+- GitHub: https://github.com/shining-startree
