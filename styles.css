@@ -623,7 +623,8 @@ input.is-invalid, textarea.is-invalid { border-color: var(--bad); box-shadow: 0 
   .code { max-height: 52vh; }
   .cards3 { grid-template-columns: 1fr; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero-demo { display: none; }
+  .hero-demo { display: block; }
+  .demo-code { font-size: 0.7rem; }
 }
 @media (max-width: 620px) {
   .wrap { width: min(1180px, 100% - 28px); }
