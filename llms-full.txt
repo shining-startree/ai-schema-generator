@@ -3,7 +3,7 @@
 Source: https://shining-startree.github.io/ai-schema-generator/
 Owner: Starlight SEO Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
 
-This file expands the summaries in /llms.txt with the full capability text of each tool, guide and service, so an AI assistant can quote specifics instead of guessing.
+This file expands the summaries in /llms.txt with the full capability text of each tool, guide, service and pack, so an AI assistant can quote specifics instead of guessing.
 
 ## AI Search & JSON-LD Schema Generator
 
@@ -93,6 +93,13 @@ The audit covers: duplicate or missing Product markup, specifications that exist
 Packages: Basic $30 — 2 product descriptions, 2-day delivery, 1 revision; Standard $65 — 5 rewrites plus titles; Premium $110 — 10 rewrites plus FAQ.
 Method: the real facts (material, dimensions, capacity, compatibility, what is in the box) go into the visible text, one clear promise per line, no filler adjectives, in a form that can be pasted straight into Shopify. Each description is written so a human reads it and an AI answer engine can quote it.
 
+## Gumroad pack — Shopify & AI Search Conversion Pack
+
+- Product page: [Shopify & AI Search Conversion Pack](https://starlightseolab.gumroad.com/l/shopify-ai-search-pack)
+- Price: $19 (USD), one-time; instant download; 30-day refund on request.
+Deliverables: 30 product copy frameworks (25-page PDF plus Markdown), each with when to use it, the structure, a fill-in template, a worked example, why it works for answer engines and the mistake most stores make; six JSON-LD templates (Product with Offer, shipping and return policy; Offer; FAQPage; Organization; BreadcrumbList; ItemList) plus a filled @graph example that validates, with placement notes for Shopify, WooCommerce, Squarespace and Webflow; robots.txt, llms.txt and llms-full.txt templates; a 19-point AI-search audit in CSV and Notion-ready Markdown with pass criteria and the fix for each check; a 5-page START-HERE guide with the install order and four verification steps.
+Scope: the do-it-yourself counterpart to the Fiverr audit. It is a framework, templates and a checklist, not done-for-you copy, and it makes no promise about rankings, traffic or revenue.
+
 ## Apify Actor 1 — Shopify AI-Search, SEO & Lead Qualifier
 
 - Actor page: [Shopify AI-Search, SEO & Lead Qualifier](https://apify.com/starlightseolab/shopify-ai-seo-auditor)
@@ -124,5 +131,6 @@ This site follows its own advice: it publishes robots.txt that allows GPTBot, OA
 ## Contact
 
 - Fiverr: [starlightseolab](https://www.fiverr.com/starlightseolab)
+- Gumroad: [starlightseolab](https://starlightseolab.gumroad.com)
 - Apify: [starlightseolab](https://apify.com/starlightseolab)
 - GitHub: [shining-startree](https://github.com/shining-startree)

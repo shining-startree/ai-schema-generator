@@ -2,7 +2,7 @@
 
 > Starlight SEO Lab makes free, browser-only tools that help online stores be read and quoted by AI answer engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews), and runs paid audits and copy rewrites for the same problem. Everything on this site runs client-side: no signup, no upload, nothing stored.
 
-Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts five free tools, five guides, two Fiverr services and two Apify Actors. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
+Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts five free tools, five guides, two Fiverr services, two Apify Actors and a $19 Gumroad pack. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
 
 ## Free tools
 
@@ -24,6 +24,10 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 - [Store SEO & AI-search visibility audit — from $45](https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites): A 17-point audit of one store page with the measured value for each check, a 10-line summary a developer can act on, a prioritised fix list, and one rewritten hero section. Basic delivery in 48 hours; Standard $115 and Premium $195 add more pages and rewrites.
 - [Shopify product description rewrites — from $30](https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search): Product descriptions rewritten with the real facts in text, one clear promise per line, ready to paste. Basic $30 covers 2 products in 48 hours; Standard $65 covers 5 with titles; Premium $110 covers 10 with FAQ.
 
+## Paid pack (Gumroad)
+
+- [Shopify & AI Search Conversion Pack — $19](https://starlightseolab.gumroad.com/l/shopify-ai-search-pack): The do-it-yourself version of the audit in one zip: 30 product copy frameworks with worked examples, six JSON-LD templates plus a filled example that validates, robots.txt and llms.txt templates, and a 19-point AI-search audit in CSV and Notion-ready Markdown. Instant download, 30-day refund.
+
 ## Apify Actors (pay per event)
 
 - [Shopify AI-Search, SEO & Lead Qualifier](https://apify.com/starlightseolab/shopify-ai-seo-auditor): Audits Shopify stores over plain HTTP for JSON-LD coverage (Product, Offer, AggregateRating, BreadcrumbList), meta and alt-text issues, GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot access, catalogue size and price range, plus contact email with MX verification; returns a 0–100 SEO score, a prioritised fix list and a lead-quality tier. $0.02 per store audited.
@@ -44,5 +48,6 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 Email: dovmfvkdl574@gmail.com
 
 - [Fiverr profile](https://www.fiverr.com/starlightseolab)
+- [Gumroad store](https://starlightseolab.gumroad.com)
 - [Apify profile](https://apify.com/starlightseolab)
 - [GitHub](https://github.com/shining-startree)

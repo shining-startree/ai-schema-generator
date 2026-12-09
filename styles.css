@@ -715,3 +715,18 @@ textarea.code-input { min-height: 240px; line-height: 1.6; }
 
 .file-meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 0.77rem; color: var(--muted); }
 .file-meta b { color: var(--ink-2); font-weight: 600; }
+
+/* ---------------------------------------------------------- Gumroad pack band */
+.pack-band { padding: 0 0 clamp(30px, 4.5vw, 56px); }
+.pack-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  border: 1px dashed var(--line-strong); border-radius: var(--radius);
+  padding: clamp(16px, 2.4vw, 26px);
+  background: rgba(6, 17, 34, 0.32);
+}
+.pack-inner p { flex: 1 1 420px; margin: 0; max-width: none; color: var(--ink-2); font-size: 0.9rem; line-height: 1.6; }
+.pack-inner p strong { color: var(--ink); }
+.pack-inner .btn { flex: 0 0 auto; }
+@media (max-width: 620px) {
+  .pack-inner .btn { width: 100%; justify-content: center; }
+}
