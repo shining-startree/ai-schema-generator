@@ -7,8 +7,8 @@ This file expands the summaries in /llms.txt with the full capability text of ea
 
 ## AI Search & JSON-LD Schema Generator
 
-URL: https://shining-startree.github.io/ai-schema-generator/
-Price: free, no account, no email
+- Tool page: [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/)
+- Price: free, no account, no email
 Runs: entirely in the browser (JavaScript). Product data is never uploaded or stored.
 
 What it does:
@@ -21,8 +21,8 @@ Typical use: a Shopify, WooCommerce or custom store page that ranks in Google bu
 
 ## Google & AI Snippet Previewer
 
-URL: https://shining-startree.github.io/ai-schema-generator/meta-previewer/
-Price: free, no account
+- Tool page: [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/)
+- Price: free, no account
 Runs: entirely in the browser.
 
 What it does:
@@ -34,23 +34,23 @@ What it does:
 
 ## Fiverr service 1 — Store SEO and AI-search visibility audit
 
-URL: https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites
-Category: Digital Marketing > SEO > Technical SEO
+- Service page: [Store SEO & AI-search visibility audit](https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites)
+- Category: Digital Marketing > SEO > Technical SEO
 Packages: Basic $45 (launch price; regular $115) — 2-day delivery, 1 revision; Standard $115; Premium $195.
 Basic deliverables: all 17 checks with the measured value for each, a 10-line summary that can be forwarded to a developer, a prioritised fix list ordered by impact, and one rewritten hero section. Delivered as a PDF report plus a plain-text file.
 The audit covers: duplicate or missing Product markup, specifications that exist only inside images, meta descriptions cut mid-word, missing price/currency in structured data, FAQ markup that does not match the visible answers, and the robots.txt rules that decide whether GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot may read the store at all.
 
 ## Fiverr service 2 — Shopify product description rewrites
 
-URL: https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search
-Category: Writing & Translation > Product Descriptions
+- Service page: [Shopify product description rewrites](https://www.fiverr.com/starlightseolab/write-shopify-product-descriptions-that-sell-and-get-quoted-by-ai-search)
+- Category: Writing & Translation > Product Descriptions
 Packages: Basic $30 — 2 product descriptions, 2-day delivery, 1 revision; Standard $65 — 5 rewrites plus titles; Premium $110 — 10 rewrites plus FAQ.
 Method: the real facts (material, dimensions, capacity, compatibility, what is in the box) go into the visible text, one clear promise per line, no filler adjectives, in a form that can be pasted straight into Shopify. Each description is written so a human reads it and an AI answer engine can quote it.
 
 ## Apify Actor 1 — Shopify AI-Search, SEO & Lead Qualifier
 
-URL: https://apify.com/starlightseolab/shopify-ai-seo-auditor
-Console: https://console.apify.com/actors/yr1REKdpprzTefzpw
+- Actor page: [Shopify AI-Search, SEO & Lead Qualifier](https://apify.com/starlightseolab/shopify-ai-seo-auditor)
+- Console: [console.apify.com/actors/yr1REKdpprzTefzpw](https://console.apify.com/actors/yr1REKdpprzTefzpw)
 Pricing: pay per event, $0.02 per store audited.
 Method: pure HTTP requests, no browser, no proxies, no JavaScript rendering; seconds per store, cents per thousand.
 Checks: Shopify detection (x-shopid header, cdn.shopify.com assets, Shopify.theme globals, /meta.json, open /products.json); catalogue size from products.json and the Shopify product sitemap, sampled titles, handles, prices, price min–max–median and in-stock count; JSON-LD on the homepage and sampled product pages for Product, Offer (price, currency, availability), AggregateRating, BreadcrumbList and Organization, with per-field gaps and parse errors; on-page SEO (title length, meta description length, H1 count, image alt coverage, canonical, noindex); AI crawler access in robots.txt for GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot plus sitemap declarations; contactability (business email from the homepage or contact page, MX verification over DNS-over-HTTPS, social profiles).
@@ -59,8 +59,8 @@ Intended users: SEO/AEO agencies building prospect lists, freelancers who want a
 
 ## Apify Actor 2 — AI Crawler, llms.txt & JSON-LD Auditor
 
-URL: https://apify.com/starlightseolab/ai-crawler-schema-auditor
-Console: https://console.apify.com/actors/nKyeOYPVj77vxR0aN
+- Actor page: [AI Crawler, llms.txt & JSON-LD Auditor](https://apify.com/starlightseolab/ai-crawler-schema-auditor)
+- Console: [console.apify.com/actors/nKyeOYPVj77vxR0aN](https://console.apify.com/actors/nKyeOYPVj77vxR0aN)
 Pricing: pay per event, $0.02 per site audited.
 Method: pure HTTP, no browser, no proxies; seconds per site.
 Checks:
@@ -77,6 +77,6 @@ This site follows its own advice: it publishes robots.txt that allows GPTBot, OA
 
 ## Contact
 
-- Fiverr: https://www.fiverr.com/starlightseolab
-- Apify: https://apify.com/starlightseolab
-- GitHub: https://github.com/shining-startree
+- Fiverr: [starlightseolab](https://www.fiverr.com/starlightseolab)
+- Apify: [starlightseolab](https://apify.com/starlightseolab)
+- GitHub: [shining-startree](https://github.com/shining-startree)
