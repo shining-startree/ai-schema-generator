@@ -366,7 +366,7 @@
     if (!has(node.name)) add(issues, 'err', path + '.name', 'Organization has no name.', 'Google uses it for the knowledge panel and for article attribution.');
     if (!has(node.url)) add(issues, 'warn', path + '.url', 'Organization has no url.', 'Add the homepage as an absolute URL.');
     if (!has(node.logo)) {
-      add(issues, 'warn', path + '.logo', 'Organization has no logo.', 'Add an ImageObject or an absolute image URL; Google uses it in search features.');
+      add(issues, 'info', path + '.logo', 'Organization has no logo.', 'Only needed if the Organization is the subject of the block (publisher, brand, store). Google uses it in some search features.');
     } else if (typeof node.logo === 'object' && !has(node.logo.url) && !has(node.logo.contentUrl)) {
       add(issues, 'warn', path + '.logo.url', 'logo is an object with no url.', 'Use { "@type": "ImageObject", "url": "https://…" } or a plain URL string.');
     }
