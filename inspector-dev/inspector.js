@@ -126,8 +126,11 @@
       : chip('/llms.txt missing', false);
     var sm = net.robots.sitemaps && net.robots.sitemaps.length
       ? chip('sitemap declared', true) : chip('no sitemap line', false);
+    var none = net.robots.groupCount === 0
+      ? '<div class="note">This host answers ' + (net.robotsStatus || 404) + ' for /robots.txt, so no crawler is restricted. Publishing one with a <b>Sitemap:</b> line is still worth 2 points.</div>'
+      : '';
     return '<div class="bots">' + rows + '</div>' +
-      '<div class="chips">' + llmsLine + sm + '</div>';
+      '<div class="chips">' + llmsLine + sm + '</div>' + none;
   }
 
   function fixesBlock(report) {
@@ -324,7 +327,12 @@
     if (!base) { state.net.status = 'dom-only'; render(); return; }
     Promise.all([getText(base + '/robots.txt'), getText(base + '/llms.txt')]).then(function (res) {
       var rb = res[0], ll = res[1];
-      var parsed = rb.ok ? SASL.parseRobots(rb.text) : null;
+      /* A 404/410 robots.txt is not "unknown": by the robots.txt standard it means
+       * no restrictions, so every crawler is allowed. Only a network failure leaves
+       * the answer unknown, and then the check is skipped rather than scored. */
+      var parsed = null;
+      if (rb.ok) parsed = SASL.parseRobots(rb.text);
+      else if (rb.status === 404 || rb.status === 410) parsed = { groups: [], sitemaps: [] };
       state.net = {
         status: 'done',
         robots: parsed ? { fetched: true, groups: parsed.groups, sitemaps: parsed.sitemaps } : { fetched: false },
