@@ -81,8 +81,8 @@ header {
 .ring { position: relative; width: 86px; height: 86px; flex: none; }
 .ring svg { display: block; }
 .ring-num {
-  position: absolute; inset: 0; display: grid; place-items: center;
-  font-size: 26px; font-weight: 700; letter-spacing: -0.03em;
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  gap: 1px; font-size: 26px; font-weight: 700; letter-spacing: -0.03em;
 }
 .ring-num span { font-size: 10px; font-weight: 600; color: #64748b; margin-left: 1px; }
 
