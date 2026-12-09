@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Crawlers in robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and the Rest | Starlight SEO Lab</title>
+<meta name="description" content="Which AI crawler does what, how robots.txt groups actually match (RFC 9309), the named-group trap that lets GPTBot into your /cart, three ready policies with copyable snippets, and what blocking each bot really costs.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="AI Crawlers in robots.txt: Who They Are and How to Allow or Block Them">
+<meta property="og:description" content="GPTBot is not OAI-SearchBot, and Google-Extended is not a crawler at all. A practical guide to the tokens, the matching rules and three policies.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI crawler robots.txt guide by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Crawlers in robots.txt">
+<meta name="twitter:description" content="The tokens, the matching rules, the trap, and three policies you can copy.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css?v=8">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AI Crawlers in robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and the Rest",
+  "description": "Which AI crawler does what, how robots.txt groups actually match under RFC 9309, the named-group trap, three ready policies, and what blocking each bot really costs.",
+  "image": "https://shining-startree.github.io/ai-schema-generator/og-image.png",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "inLanguage": "en",
+  "author": { "@type": "Organization", "name": "Starlight SEO Lab", "url": "https://www.fiverr.com/starlightseolab" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "logo": { "@type": "ImageObject", "url": "https://shining-startree.github.io/ai-schema-generator/og-image.png" }
+  },
+  "mainEntityOfPage": "https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Starlight SEO Lab", "item": "https://shining-startree.github.io/ai-schema-generator/" },
+    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://shining-startree.github.io/ai-schema-generator/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "AI crawlers and robots.txt", "item": "https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#article">Skip to the article</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools and guides">
+        <a href="../">Schema Generator</a>
+        <a href="../meta-previewer/">Snippet Previewer</a>
+        <a href="../llms-txt-generator/">llms.txt Generator</a>
+        <a href="../robots-ai-checker/">AI Robots Checker</a>
+        <a href="../schema-validator/">Schema Validator</a>
+        <a href="./" class="is-current" aria-current="page">Guides</a>
+      </nav>
+      <span class="pill">Guide · 9 min read</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="article-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="../">Starlight SEO Lab</a><span class="sep">/</span><a href="./">Guides</a><span class="sep">/</span><span class="here">AI crawlers and robots.txt</span>
+      </nav>
+      <p class="eyebrow">Crawl policy</p>
+      <h1>AI crawlers in robots.txt: who they are and how to allow or block them</h1>
+      <p class="lede">
+        "Block AI bots" is not one decision. Training crawlers, search crawlers, on-demand fetchers and two
+        control tokens all behave differently, and a rule written for one can quietly do nothing to the others.
+        Here is the map, the matching rules, and three policies you can copy.
+      </p>
+      <p class="article-meta"><span>Starlight SEO Lab</span><span class="dotsep"></span><span>Updated 9 December 2026</span><span class="dotsep"></span><span>9 min read</span></p>
+    </div>
+  </section>
+
+  <div class="wrap layout-article">
+    <article class="prose" id="article">
+      <div class="toc">
+        <strong>In this guide</strong>
+        <ol>
+          <li><a href="#jobs">Three jobs, four kinds of token</a></li>
+          <li><a href="#table">The tokens that matter</a></li>
+          <li><a href="#matching">How matching actually works</a></li>
+          <li><a href="#trap">The named-group trap</a></li>
+          <li><a href="#policies">Three policies</a></li>
+          <li><a href="#cost">What blocking costs</a></li>
+          <li><a href="#limits">What robots.txt cannot stop</a></li>
+          <li><a href="#verify">Verifying the change</a></li>
+        </ol>
+      </div>
+
+      <h2 id="jobs">Three jobs, four kinds of token</h2>
+      <p>
+        Every major AI company separates the crawler that collects training data from the crawler that builds its
+        search index. That separation is the whole reason a store can opt out of training without disappearing
+        from AI answers.
+      </p>
+      <ul>
+        <li><strong>Training crawlers</strong> collect pages that may enter a model's training data: <code>GPTBot</code>, <code>ClaudeBot</code>, <code>CCBot</code>, <code>meta-externalagent</code>, <code>Amazonbot</code>, <code>Bytespider</code>.</li>
+        <li><strong>Search crawlers</strong> build the index behind AI answers: <code>OAI-SearchBot</code>, <code>Claude-SearchBot</code>, <code>PerplexityBot</code>, <code>meta-webindexer</code>, <code>Amzn-SearchBot</code>, <code>DuckAssistBot</code>.</li>
+        <li><strong>On-demand fetchers</strong> open one page because a person asked: <code>ChatGPT-User</code>, <code>Perplexity-User</code>, <code>Claude-User</code>, <code>Amzn-User</code>, <code>meta-externalfetcher</code>, <code>MistralAI-User</code>.</li>
+        <li><strong>Control tokens</strong> are not crawlers at all. <code>Google-Extended</code> and <code>Applebot-Extended</code> tell Google and Apple what may be done with content their ordinary crawlers already fetched.</li>
+      </ul>
+      <p>
+        A fourth category sits outside robots.txt entirely: agent browsers such as Google-Agent and Claude-Agent,
+        which drive a real browser for a person and do not carry a robots.txt name you can match.
+      </p>
+
+      <h2 id="table">The tokens that matter</h2>
+      <table>
+        <thead>
+          <tr><th>Token</th><th>Owner</th><th>Job</th><th>Follows robots.txt?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>GPTBot</code></td><td>OpenAI</td><td>Training</td><td>Yes</td></tr>
+          <tr><td><code>OAI-SearchBot</code></td><td>OpenAI</td><td>ChatGPT search</td><td>Yes</td></tr>
+          <tr><td><code>ChatGPT-User</code></td><td>OpenAI</td><td>On-demand fetch</td><td>Not always</td></tr>
+          <tr><td><code>ClaudeBot</code></td><td>Anthropic</td><td>Training</td><td>Yes</td></tr>
+          <tr><td><code>Claude-SearchBot</code></td><td>Anthropic</td><td>Claude search</td><td>Yes</td></tr>
+          <tr><td><code>Claude-User</code></td><td>Anthropic</td><td>On-demand fetch</td><td>Yes</td></tr>
+          <tr><td><code>Google-Extended</code></td><td>Google</td><td>Training and grounding control</td><td>Control token</td></tr>
+          <tr><td><code>Applebot-Extended</code></td><td>Apple</td><td>Apple intelligence control</td><td>Control token</td></tr>
+          <tr><td><code>PerplexityBot</code></td><td>Perplexity</td><td>Search index</td><td>Yes</td></tr>
+          <tr><td><code>Perplexity-User</code></td><td>Perplexity</td><td>On-demand fetch</td><td>Not always</td></tr>
+          <tr><td><code>CCBot</code></td><td>Common Crawl</td><td>Open training corpus</td><td>Yes</td></tr>
+          <tr><td><code>meta-externalagent</code></td><td>Meta</td><td>Training and indexing</td><td>Yes</td></tr>
+          <tr><td><code>meta-webindexer</code></td><td>Meta</td><td>Meta AI search</td><td>Not stated</td></tr>
+          <tr><td><code>Amazonbot</code></td><td>Amazon</td><td>Alexa and Amazon AI</td><td>Yes</td></tr>
+          <tr><td><code>Amzn-SearchBot</code></td><td>Amazon</td><td>Alexa answers</td><td>Yes</td></tr>
+          <tr><td><code>DuckAssistBot</code></td><td>DuckDuckGo</td><td>AI assist sources</td><td>Yes</td></tr>
+          <tr><td><code>MistralAI-User</code></td><td>Mistral</td><td>On-demand fetch</td><td>Not stated</td></tr>
+          <tr><td><code>Bytespider</code></td><td>ByteDance</td><td>Training</td><td>Disputed</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Tokens change. Companies add crawlers, rename them and revise what a token covers — Google reworded
+        Google-Extended in November 2026, for example. Check the vendor's own crawler page before you rely on a
+        detail, and re-check once a year. The
+        <a href="../robots-ai-checker/">AI Robots Checker</a> keeps this list with each bot's owner and job next
+        to the decision, so the file you generate records why each group exists.
+      </p>
+
+      <h2 id="matching">How matching actually works</h2>
+      <p>
+        robots.txt is defined by RFC 9309. A few rules explain almost every surprise:
+      </p>
+      <ul>
+        <li><strong>A crawler uses one group.</strong> If any group names it (case-insensitively), it reads that group and only that group. The <code>User-agent: *</code> rules are not merged in.</li>
+        <li><strong>Multiple groups with the same name are merged</strong> by the crawler, which is why two <code>GPTBot</code> blocks are legal but confusing.</li>
+        <li><strong>The most specific path wins.</strong> <code>Disallow: /private</code> beats <code>Allow: /</code> for <code>/private/x</code>, and a longer <code>Allow</code> path can re-open a subdirectory of a disallowed one.</li>
+        <li><strong>An empty <code>Disallow:</code> allows everything.</strong> It is a common way to write "no restrictions", not a block.</li>
+        <li><strong>Blank lines separate groups.</strong> Consecutive <code>User-agent</code> lines without rules between them belong to the same group.</li>
+        <li><strong>robots.txt is not access control.</strong> A bot that ignores it can read anything the server returns.</li>
+      </ul>
+
+      <h2 id="trap">The named-group trap</h2>
+      <p>
+        Here is the mistake that shows up in a large share of the files I read. A store writes:
+      </p>
+<pre><code>User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+
+User-agent: OAI-SearchBot
+Allow: /
+</code></pre>
+      <p>
+        The intent is "OAI-SearchBot may crawl, but never the cart". The effect is that OAI-SearchBot reads its
+        own group, finds <code>Allow: /</code>, and never sees the two <code>Disallow</code> lines in the
+        wildcard group. It may crawl <code>/cart</code>. Any path rule you want a named crawler to respect has to
+        be repeated inside its group:
+      </p>
+<pre><code>User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+</code></pre>
+      <p>
+        The checker flags this per group and names the missing paths, so you can fix the file without reading the
+        RFC.
+      </p>
+
+      <h2 id="policies">Three policies</h2>
+      <h3>1. AI search yes, training no</h3>
+      <p>
+        The default I recommend for stores. AI search crawlers are not named, so they inherit the open wildcard
+        group; training crawlers get an explicit block. Googlebot and Bingbot are untouched.
+      </p>
+<pre><code>User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://yourstore.com/sitemap.xml
+</code></pre>
+      <h3>2. Allow everything</h3>
+      <p>
+        No AI group at all. Every crawler follows <code>User-agent: *</code>, so the file only needs the wildcard
+        rules. This is a legitimate choice for a store whose product copy is public marketing anyway, and it is
+        the simplest file to maintain.
+      </p>
+<pre><code>User-agent: *
+Allow: /
+
+Sitemap: https://yourstore.com/sitemap.xml
+</code></pre>
+      <h3>3. Block all AI crawlers</h3>
+      <p>
+        Every AI token gets <code>Disallow: /</code>, while Googlebot and Bingbot keep crawling. This is a brand
+        decision rather than an SEO one: you leave AI answers entirely.
+      </p>
+<pre><code>User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://yourstore.com/sitemap.xml
+</code></pre>
+
+      <h2 id="cost">What blocking costs</h2>
+      <p>
+        Each block has a different price, and it is worth knowing which one you are paying:
+      </p>
+      <ul>
+        <li><strong>GPTBot, ClaudeBot, CCBot, meta-externalagent:</strong> out of training data. No direct effect on today's search answers; the cost is indirect and slow.</li>
+        <li><strong>OAI-SearchBot:</strong> OpenAI says sites that block it are not shown in ChatGPT's search answers, though they can still appear as navigation links. This is the one that removes you from AI answers.</li>
+        <li><strong>Google-Extended:</strong> no effect on Google Search ranking, but it stops your content grounding Gemini answers outside Search. It is the most commonly misunderstood token in the file.</li>
+        <li><strong>PerplexityBot, Claude-SearchBot, Amzn-SearchBot, DuckAssistBot:</strong> you leave that assistant's answers. Some products surface only a small number of sources, so the loss can be invisible until you look for it.</li>
+      </ul>
+
+      <h2 id="limits">What robots.txt cannot stop</h2>
+      <p>
+        On-demand fetchers may ignore the file. OpenAI, Perplexity, Meta and Amazon each say their
+        user-triggered fetchers may not follow robots.txt; Anthropic says Claude-User does. If a person pastes
+        your URL into an assistant and asks about it, the fetch can happen regardless of your rules. The only
+        reliable block is at the server, CDN or firewall, keyed to the verified bot or the IP range.
+      </p>
+      <p>
+        The same applies to scraping that ignores the convention entirely. A robots.txt is a sign on the door,
+        not a lock: build the lock where the content is served.
+      </p>
+
+      <h2 id="verify">Verifying the change</h2>
+      <ol>
+        <li>Open <code>https://yourdomain.com/robots.txt</code> in a private window and confirm the file you uploaded is the one served. A CDN or app platform can override it.</li>
+        <li>Paste the live text into the <a href="../robots-ai-checker/#tool">checker</a> and read the per-crawler verdicts, not just the absence of syntax errors.</li>
+        <li>Check the server log for the user agents over the following weeks. If GPTBot requests stop and OAI-SearchBot requests continue, the file is doing what you wrote.</li>
+        <li>Keep a copy of the file in version control with a dated comment, so the next change starts from a known state.</li>
+      </ol>
+      <p>
+        One closing note: the wildcard group is your real policy. Every crawler you do not name — including one
+        released next month — follows it. Write that group as if it will be read alone, because for most bots it
+        will be.
+      </p>
+    </article>
+
+    <aside class="article-aside">
+      <div class="aside-card">
+        <h3>Generate the file</h3>
+        <p>Pick a policy, adjust single crawlers, download a robots.txt that repeats the path rules where they belong.</p>
+        <a class="btn btn-primary btn-sm" href="../robots-ai-checker/">Open the AI Robots Checker →</a>
+      </div>
+      <div class="aside-card">
+        <h3>More guides</h3>
+        <ul>
+          <li><a href="llms-txt-guide.html">What llms.txt is for →</a></li>
+          <li><a href="shopify-product-schema-guide.html">Product schema on Shopify →</a></li>
+          <li><a href="serp-snippet-length-guide.html">Title and description length →</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Is your crawl policy doing what you meant?</h2>
+        <p>The 17-point audit includes the AI crawler status of the page, the schema conflicts, the facts that only exist inside images, and the snippet as Google cuts it.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener">See the audit →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search tools for online stores.
+      <span class="fine">Free static pages. No account, no tracking, no upload. Updated 9 December 2026.</span></p>
+    <nav class="footer-links" aria-label="Site links">
+      <a href="../">Schema Generator</a>
+      <a href="../meta-previewer/">Snippet Previewer</a>
+      <a href="../llms-txt-generator/">llms.txt Generator</a>
+      <a href="../robots-ai-checker/">AI Robots Checker</a>
+      <a href="../schema-validator/">Schema Validator</a>
+      <a href="./">Guides</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

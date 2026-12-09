@@ -1,12 +1,16 @@
 # AI Search & JSON-LD Schema Generator
 
-Two free, static tools by **Starlight SEO Lab** for online stores: a Schema.org JSON-LD generator
-with an AI search readiness check, and a Google / AI snippet and meta tag previewer.
+Five free, static tools and four guides by **Starlight SEO Lab** for online stores, all client-side.
 
-| Tool | Live URL | What it does |
+| Page | Live URL | What it does |
 | --- | --- | --- |
 | AI Search & JSON-LD Schema Generator | https://shining-startree.github.io/ai-schema-generator/ | Product + Offer and FAQPage JSON-LD generators, plus a 10-point AI search readiness score. |
-| Google & AI Snippet Previewer | https://shining-startree.github.io/ai-schema-generator/meta-previewer/ | Google desktop and mobile result preview, pixel and character limits with mid-word cut detection, an AI answer readiness score for product copy, and copy-ready title and meta description tags. |
+| Google & AI Snippet Previewer | https://shining-startree.github.io/ai-schema-generator/meta-previewer/ | Google desktop and mobile result preview, pixel limits with mid-word cut detection, an AI answer readiness score, and copy-ready title and meta description tags. |
+| llms.txt Generator & Validator | https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/ | Builds an llms.txt in the llmstxt.org v2.1 shape, downloads it, and checks a pasted file line by line. |
+| AI Crawler robots.txt Generator & Checker | https://shining-startree.github.io/ai-schema-generator/robots-ai-checker/ | Generates a robots.txt per AI policy across 19 crawlers, and resolves what a pasted robots.txt actually allows, including the RFC 9309 named-group trap. |
+| JSON-LD Schema Validator | https://shining-startree.github.io/ai-schema-generator/schema-validator/ | Syntax errors with line and column, required and recommended properties for 10+ types, price/availability/date/URL checks. |
+| Guides | https://shining-startree.github.io/ai-schema-generator/guides/ | llms.txt, AI crawler rules, Shopify Product JSON-LD, and snippet length. |
+| About / Contact | https://shining-startree.github.io/ai-schema-generator/about.html | Who runs the lab, how the tools are built, how to report a mistake. |
 
 ## Schema generator
 
@@ -39,7 +43,12 @@ meta-previewer/index.html   snippet previewer markup, embedded JSON-LD, OG/meta 
 meta-previewer/app.js       pixel measurement, truncation diagnostics, AI score, code output
 meta-previewer/og-image.png 1200x630 social card for the previewer
 og-image.png                1200x630 social card for the generator
-sitemap.xml                 both tool URLs
+llms-txt-generator/         llms.txt builder + validator (index.html, app.js)
+robots-ai-checker/          AI crawler robots.txt builder + analyser (index.html, app.js)
+schema-validator/           JSON-LD validator (index.html, app.js)
+guides/                     guides index and four guide pages
+about.html, contact.html    trust pages
+sitemap.xml                 all page URLs
 robots.txt                  open to search and AI crawlers
 ```
 

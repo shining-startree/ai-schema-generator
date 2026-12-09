@@ -2,12 +2,22 @@
 
 > Starlight SEO Lab makes free, browser-only tools that help online stores be read and quoted by AI answer engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews), and runs paid audits and copy rewrites for the same problem. Everything on this site runs client-side: no signup, no upload, nothing stored.
 
-Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts two free tools, two Fiverr services and two Apify Actors. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
+Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts five free tools, five guides, two Fiverr services and two Apify Actors. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
 
 ## Free tools
 
-- [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/): Builds valid Product + Offer and FAQPage JSON-LD from a form, then scores the page against 10 AI-search readiness signals (title, meta description, H1, canonical, price and currency, brand, specs with units). Runs entirely in the browser; free, no signup.
-- [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/): Shows a product title and meta description exactly as Google cuts them on desktop and mobile, measures the real pixel width, flags mid-word truncation, and scores whether an AI answer has the facts it needs to quote the product. Free, no signup.
+- [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/): Builds valid Product + Offer and FAQPage JSON-LD from a form, then scores the page against 10 AI-search readiness signals. Runs entirely in the browser; free, no signup.
+- [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/): Shows a product title and meta description as Google cuts them on desktop and mobile, measures the real pixel width, flags mid-word truncation, and scores whether an AI answer has the facts it needs to quote the product.
+- [llms.txt Generator & Validator](https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/): Builds an llms.txt in the llmstxt.org v2.1 format (H1, summary blockquote, Base URL line, H2 link sections, Optional section), downloads it as a file, and validates a pasted llms.txt with line-level errors for missing H1, malformed list items, duplicate URLs, unresolved relative links and unbalanced code fences.
+- [AI Crawler robots.txt Generator & Checker](https://shining-startree.github.io/ai-schema-generator/robots-ai-checker/): Generates a robots.txt for a chosen AI policy across 19 crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot-Extended, CCBot, PerplexityBot, Perplexity-User, meta-externalagent, meta-webindexer, Amazonbot, Amzn-SearchBot, Amzn-User, DuckAssistBot, MistralAI-User, Bytespider), and analyses a pasted robots.txt: each crawler's effective status, the RFC 9309 named-group trap where a named group stops inheriting the wildcard rules, wildcard root blocks, sitemap problems and parse errors.
+- [JSON-LD Schema Validator](https://shining-startree.github.io/ai-schema-generator/schema-validator/): Parses a bare JSON object, an array, an @graph or a full script tag, reports JSON syntax errors with a line and column, and checks required and recommended properties for Product, Offer, AggregateOffer, AggregateRating, Review, FAQPage, Question, Answer, Article, Organization, BreadcrumbList, LocalBusiness and WebSite, including price and availability value formats, ISO 8601 dates and relative URLs.
+
+## Guides
+
+- [llms.txt guide](https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html): The v2.1 format part by part, a complete example, publishing and testing, what the file does not do for rankings, and the mistakes that make an agent skip it.
+- [AI crawlers in robots.txt](https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html): The crawler tokens by owner and job, the RFC 9309 matching rules, the named-group trap, three ready policies, and what blocking each bot costs.
+- [Product JSON-LD on Shopify](https://shining-startree.github.io/ai-schema-generator/guides/shopify-product-schema-guide.html): Where the code goes in an Online Store 2.0 theme, a Liquid snippet that prints the real price and stock state, variants and currencies, duplicate blocks, and testing.
+- [Title and meta description length](https://shining-startree.github.io/ai-schema-generator/guides/serp-snippet-length-guide.html): Why Google truncates by pixel width, the working budgets for desktop and mobile, when Google rewrites a snippet, and how to measure your own.
 
 ## Paid services (Fiverr)
 
@@ -19,12 +29,19 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 - [Shopify AI-Search, SEO & Lead Qualifier](https://apify.com/starlightseolab/shopify-ai-seo-auditor): Audits Shopify stores over plain HTTP for JSON-LD coverage (Product, Offer, AggregateRating, BreadcrumbList), meta and alt-text issues, GPTBot/ClaudeBot/PerplexityBot/OAI-SearchBot access, catalogue size and price range, plus contact email with MX verification; returns a 0–100 SEO score, a prioritised fix list and a lead-quality tier. $0.02 per store audited.
 - [AI Crawler, llms.txt & JSON-LD Auditor](https://apify.com/starlightseolab/ai-crawler-schema-auditor): Scores any site's AI-readiness: allow/block status of 8 AI crawlers in robots.txt, presence and validity of /llms.txt and /llms-full.txt, JSON-LD completeness for 18+ schema types per page, OpenGraph/canonical/title/H1 signals, and a 0–100 score with fixes. $0.02 per site audited.
 
+## About and contact
+
+- [About](https://shining-startree.github.io/ai-schema-generator/about.html): who runs the lab, how the tools are built and how the guides are checked.
+- [Contact](https://shining-startree.github.io/ai-schema-generator/contact.html): email dovmfvkdl574@gmail.com, GitHub issues, and what to include in a report.
+- [Privacy](https://shining-startree.github.io/ai-schema-generator/privacy.html): no accounts, no analytics, no upload.
+
 ## Full text
 
-- [llms-full.txt](https://shining-startree.github.io/ai-schema-generator/llms-full.txt): the same list expanded with the full capability text of both tools, both Fiverr services and both Apify Actors (checks, packages, outputs, pricing).
+- [llms-full.txt](https://shining-startree.github.io/ai-schema-generator/llms-full.txt): the same list expanded with the full capability text of the tools, guides, Fiverr services and Apify Actors (checks, packages, outputs, pricing).
 
 ## Contact
 
+- Email: dovmfvkdl574@gmail.com
 - Fiverr profile: https://www.fiverr.com/starlightseolab
 - Apify profile: https://apify.com/starlightseolab
 - GitHub: https://github.com/shining-startree

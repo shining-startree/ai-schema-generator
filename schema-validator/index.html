@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSON-LD Schema Validator for Product, FAQPage, Article &amp; Organization | Starlight SEO Lab</title>
+<meta name="description" content="Paste JSON-LD or a whole script tag: this free validator finds syntax errors with a line number, checks required and recommended properties for Product, Offer, FAQPage, Article, Organization, BreadcrumbList and LocalBusiness, and flags wrong types, relative URLs and non-ISO dates.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/schema-validator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="JSON-LD Schema Validator">
+<meta property="og:description" content="Find the missing Product property, the broken comma, the relative image URL and the invalid availability value before a crawler does.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/schema-validator/">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="JSON-LD Schema Validator by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JSON-LD Schema Validator">
+<meta name="twitter:description" content="Paste JSON-LD and get required-property, type and syntax errors with the path to each one. Free, browser-only.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css?v=8">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "JSON-LD Schema Validator",
+  "url": "https://shining-startree.github.io/ai-schema-generator/schema-validator/",
+  "description": "A free browser-based validator for Schema.org JSON-LD. It parses a pasted JSON block or script tag, reports syntax errors with a line and column, and checks required and recommended properties for Product, Offer, AggregateRating, FAQPage, Article, Organization, BreadcrumbList and LocalBusiness.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "SEO tool",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Syntax errors with a line and column, plus hints for trailing commas and unquoted keys",
+    "Required and recommended property checks for 10 schema types",
+    "Type checks on price, availability, ratings and dates",
+    "Relative URL and HTML-in-value detection",
+    "Nothing uploaded; runs entirely in the browser"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "url": "https://www.fiverr.com/starlightseolab"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Starlight SEO Lab", "item": "https://shining-startree.github.io/ai-schema-generator/" },
+    { "@type": "ListItem", "position": 2, "name": "JSON-LD Schema Validator", "item": "https://shining-startree.github.io/ai-schema-generator/schema-validator/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this the same as Google's Rich Results Test?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Google's Rich Results Test fetches a live URL, runs Google's own parser and reports which rich result types it can produce. This validator only reads the text you paste, so it can check syntax, schema.org property requirements and the value formats Google documents, but it cannot confirm that Google accepts the page or that the markup matches the visible content." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which Product properties are required?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For a product snippet Google asks for a name plus at least one of offers, review or aggregateRating. An Offer needs price and priceCurrency, with availability strongly recommended. Image, description and brand are recommended rather than required for snippets, but a missing image costs you merchant listing eligibility." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my JSON-LD show an error when the page looks fine?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Usually the markup is invalid JSON: a trailing comma, single quotes, an unquoted key, or an HTML entity such as &quot; inside a title. Browsers ignore a broken JSON-LD block silently, so the page renders normally while search engines see no structured data at all. The validator reports the line and column of the first parse error." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does valid JSON-LD guarantee a rich result?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Valid markup makes a page eligible; Google decides whether to show a rich result based on the query, the page and its quality signals. Markup that contradicts the visible page can also be ignored or treated as spam, so the values in the JSON have to match what a shopper sees." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my input stored or uploaded anywhere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The page is static HTML with no backend and no analytics. The JSON you paste stays in this browser, and nothing is saved unless you type in a field that the page remembers." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools and guides">
+        <a href="../">Schema Generator</a>
+        <a href="../meta-previewer/">Snippet Previewer</a>
+        <a href="../llms-txt-generator/">llms.txt Generator</a>
+        <a href="../robots-ai-checker/">AI Robots Checker</a>
+        <a href="./" class="is-current" aria-current="page">Schema Validator</a>
+        <a href="../guides/">Guides</a>
+      </nav>
+      <span class="pill">Free tool · no signup</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="../">Starlight SEO Lab</a><span class="sep">/</span><span class="here">Schema Validator</span>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Structured data check</p>
+          <h1>JSON-LD Schema Validator</h1>
+          <p class="lede">
+            Paste a JSON-LD block, a whole <code>&lt;script type="application/ld+json"&gt;</code> tag, or an
+            <code>@graph</code> with several entities. Get the broken comma with its line and column, then the
+            missing required properties, wrong value types and relative URLs — each one with the path to the
+            property so you can find it in the code.
+          </p>
+          <ul class="chips" role="list">
+            <li>Product · FAQPage · Article</li>
+            <li>Line-level syntax errors</li>
+            <li>Type checks</li>
+            <li>Runs locally</li>
+          </ul>
+        </div>
+        <div class="hero-demo" aria-hidden="true">
+          <div class="demo-head">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <em>validation result</em>
+          </div>
+<pre class="code demo-code"><code>Product  <span class="tv">$.name</span>
+<span class="tv">✕</span> offers.price is missing
+<span class="tv">✕</span> availability "in stock" is not
+  a valid ItemAvailability
+<span class="tv">!</span> image is a relative URL
+<span class="tv">✓</span> priceCurrency "USD"</code></pre>
+          <p class="demo-foot">Path · severity · what to change</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool" id="tool">
+    <div class="wrap">
+      <div class="split">
+        <div class="card form">
+          <div class="field">
+            <div class="label-row">
+              <label for="sv-input">JSON-LD input</label>
+              <span class="counter" id="sv-count">0 / 40,000</span>
+            </div>
+            <textarea id="sv-input" class="mono code-input" rows="16" spellcheck="false" placeholder='{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Merino Wool Beanie",
+  "offers": {
+    "@type": "Offer",
+    "price": "29.00",
+    "priceCurrency": "USD"
+  }
+}'></textarea>
+            <p class="help">A bare JSON object, an array, an <code>@graph</code>, or one or more complete script tags. Validation runs as you type.</p>
+          </div>
+
+          <div class="field">
+            <label>Load a sample</label>
+            <div class="form-actions">
+              <button type="button" class="btn btn-ghost btn-sm" data-sample="product">Product</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-sample="faq">FAQPage</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-sample="article">Article</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-sample="org">Organization</button>
+              <button type="button" class="btn btn-ghost btn-sm" data-sample="broken">Broken example</button>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-primary" id="sv-run">Validate</button>
+            <button type="button" class="btn btn-ghost" id="sv-clear">Clear</button>
+          </div>
+          <p class="status" id="sv-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="card output-card">
+          <div class="output-head">
+            <h3>Result</h3>
+            <div class="output-actions">
+              <button type="button" class="btn btn-ghost btn-sm" id="sv-copy-report">Copy report</button>
+            </div>
+          </div>
+          <div class="summary" id="sv-tally" aria-live="polite"></div>
+          <div class="file-meta" id="sv-types"></div>
+          <ul class="issue-list" id="sv-issues" role="list">
+            <li class="issue info"><span class="ico">i</span><span class="body">Paste JSON-LD or load a sample. Issues appear here with the path to the property.</span></li>
+          </ul>
+          <div class="checks" id="sv-checks-wrap" hidden>
+            <h4>What this checks</h4>
+            <ul class="check-list" id="sv-checks" role="list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explain">
+    <div class="wrap">
+      <h2>What a validator can tell you, and what it cannot</h2>
+      <p>
+        There are three different questions bundled into "is my schema right?", and they need different tools.
+        The first is <strong>syntax</strong>: is the text inside the script tag valid JSON? Browsers skip a broken
+        block without any visible error, so a page can look perfect while every search engine and AI crawler
+        receives no structured data at all. This validator answers that question with a line and column.
+      </p>
+      <p>
+        The second is <strong>vocabulary and required properties</strong>. Schema.org defines hundreds of types;
+        Google asks for a narrower set of properties before it will consider a rich result. A Product needs a name
+        and at least one of <code>offers</code>, <code>review</code> or <code>aggregateRating</code>; an Offer
+        needs <code>price</code> and <code>priceCurrency</code>; an Article needs <code>headline</code>,
+        <code>image</code>, <code>datePublished</code> and <code>author</code>. This tool checks those, plus the
+        value formats that quietly fail — a price written as <code>"$29.00"</code>, an availability value that is
+        not in the ItemAvailability list, a date without a timezone.
+      </p>
+      <p>
+        The third question is <strong>whether the markup is true</strong>: does the JSON describe what the page
+        actually shows, at the price it actually charges? No offline validator can answer that. Google's Rich
+        Results Test can fetch a live URL and run Google's parser; Search Console reports the markup it found and
+        the errors it rejected. Use this validator to clean the text, then use those two to confirm what Google
+        sees.
+      </p>
+
+      <div class="cards3">
+        <article class="mini-card">
+          <h3>Product and Offer</h3>
+          <p>Name, price, currency, availability, image, brand, SKU, rating and reviews — with the Google-specific requirements separated from the schema.org ones.</p>
+        </article>
+        <article class="mini-card">
+          <h3>FAQPage and Article</h3>
+          <p>Question and answer pairs, headline length, dates, author and publisher. Both are frequently quoted by AI answer engines when the text is clean.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Organization and breadcrumbs</h3>
+          <p>Name, URL, logo, address and social profiles; breadcrumb positions and item URLs. Small blocks, easy to get subtly wrong.</p>
+        </article>
+      </div>
+
+      <h2>Reading the result</h2>
+      <ol class="steps">
+        <li><em>Errors</em> are things Google documents as required, or values that cannot be parsed. Fix them first.</li>
+        <li><em>Warnings</em> are recommended properties and format problems that cost eligibility or clarity — a missing image, a relative URL, an availability value outside the enum.</li>
+        <li><em>Notes</em> are context: which types were detected, how many entities, what the validator does not cover.</li>
+        <li>Each message carries a path such as <code>offers.price</code> or <code>@graph[1].author.name</code>. That is the property to edit.</li>
+      </ol>
+      <p class="note">
+        This page validates against the property requirements Google publishes for rich results and the
+        schema.org vocabulary. It does not fetch your page, does not run Google's parser, and cannot promise that
+        a rich result will appear.
+      </p>
+    </div>
+  </section>
+
+  <section class="explain faq-section">
+    <div class="wrap">
+      <h2>JSON-LD validation questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Is this the same as Google's Rich Results Test?</summary>
+          <p>No. Google's Rich Results Test fetches a live URL, runs Google's own parser and reports which rich result types it can produce. This validator only reads the text you paste, so it can check syntax, property requirements and documented value formats, but it cannot confirm that Google accepts the page or that the markup matches the visible content.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which Product properties are required?</summary>
+          <p>For a product snippet Google asks for a <code>name</code> plus at least one of <code>offers</code>, <code>review</code> or <code>aggregateRating</code>. An Offer needs <code>price</code> and <code>priceCurrency</code>, with <code>availability</code> strongly recommended. <code>image</code>, <code>description</code> and <code>brand</code> are recommended for snippets, and a missing image costs merchant-listing eligibility.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why does my JSON-LD fail when the page looks fine?</summary>
+          <p>Usually the markup is invalid JSON: a trailing comma, single quotes, an unquoted key, or an HTML entity such as <code>&amp;quot;</code> inside a title. Browsers ignore a broken JSON-LD block silently, so the page renders normally while search engines see no structured data at all.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does valid JSON-LD guarantee a rich result?</summary>
+          <p>No. Valid markup makes a page eligible; Google decides whether to show a rich result based on the query, the page and its quality signals. Markup that contradicts the visible page can also be ignored or treated as spam, so the values in the JSON have to match what a shopper sees.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my input stored or uploaded anywhere?</summary>
+          <p>No. The page is static HTML with no backend and no analytics. The JSON you paste stays in this browser and is not saved anywhere.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="hub">
+    <div class="wrap">
+      <div class="hub-head">
+        <h2>Other free tools in this lab</h2>
+        <p><a href="../guides/">All guides →</a></p>
+      </div>
+      <div class="hub-grid">
+        <a class="hub-card" href="../">
+          <span class="kicker">Structured data</span>
+          <h3>Schema Generator</h3>
+          <p>Build Product + Offer and FAQPage JSON-LD from a form, then copy it with one click.</p>
+          <span class="go">Open the generator →</span>
+        </a>
+        <a class="hub-card" href="../meta-previewer/">
+          <span class="kicker">SERP preview</span>
+          <h3>Snippet Previewer</h3>
+          <p>See where Google cuts your title and description, measured in pixels on desktop and mobile.</p>
+          <span class="go">Open the previewer →</span>
+        </a>
+        <a class="hub-card" href="../llms-txt-generator/">
+          <span class="kicker">Agent readme</span>
+          <h3>llms.txt Generator</h3>
+          <p>Write and validate the llms.txt file agents read first, with line-level format checks.</p>
+          <span class="go">Open the generator →</span>
+        </a>
+        <a class="hub-card" href="../robots-ai-checker/">
+          <span class="kicker">Crawl policy</span>
+          <h3>AI Robots Checker</h3>
+          <p>Generate or diagnose a robots.txt for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and the rest.</p>
+          <span class="go">Open the checker →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Schema that validates but still says nothing</h2>
+        <p>Valid JSON is the floor, not the goal. The 17-point audit checks whether the markup agrees with the page, whether two Product blocks split your price from your rating, and whether the facts an AI answer needs exist as text at all.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener">See the audit →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search tools for online stores.
+      <span class="fine">Free static pages. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</span></p>
+    <nav class="footer-links" aria-label="Site links">
+      <a href="../">Schema Generator</a>
+      <a href="../meta-previewer/">Snippet Previewer</a>
+      <a href="../llms-txt-generator/">llms.txt Generator</a>
+      <a href="../robots-ai-checker/">AI Robots Checker</a>
+      <a href="../schema-validator/">Schema Validator</a>
+      <a href="../guides/">Guides</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free llms.txt Generator &amp; Validator | Starlight SEO Lab</title>
+<meta name="description" content="Build a well-formed llms.txt from a short form, download it, and validate a pasted llms.txt against the llmstxt.org format: H1, summary blockquote, Base URL line, H2 link lists and broken items. Free, browser-only.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="llms.txt Generator &amp; Validator">
+<meta property="og:description" content="Write a clean llms.txt in the browser: H1, summary, Base URL, sectioned link lists. Or paste an existing file and see exactly which lines break the format.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="llms.txt Generator and Validator by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="llms.txt Generator &amp; Validator">
+<meta name="twitter:description" content="Generate a spec-shaped llms.txt and check an existing one for format errors. Free, no signup, nothing uploaded.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css?v=8">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "llms.txt Generator & Validator",
+  "url": "https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/",
+  "description": "A free browser-based generator that writes an llms.txt file in the llmstxt.org format from a short form, plus a validator that checks a pasted llms.txt for a missing H1, summary blockquote, Base URL line, malformed link items, duplicate URLs and unresolved relative links.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "SEO tool",
+  "operatingSystem": "Any (runs in a web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "featureList": [
+    "Build an llms.txt with a title, summary, Base URL line and sectioned link lists",
+    "Validate a pasted llms.txt against the llmstxt.org v2.1 format",
+    "Line-level errors for link items that are not [title](url)",
+    "Download as llms.txt or copy to the clipboard",
+    "No signup, no server, no upload"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "url": "https://www.fiverr.com/starlightseolab"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Starlight SEO Lab", "item": "https://shining-startree.github.io/ai-schema-generator/" },
+    { "@type": "ListItem", "position": 2, "name": "llms.txt Generator & Validator", "item": "https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Google or Bing read llms.txt for ranking?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Google Search and Bing Webmaster Tools do not use llms.txt as an indexing or ranking signal, and publishing one will not change your rankings. It is a proposal, not a standards-body specification, and adoption among AI agents is uneven. Treat it as a small, low-cost readme for the agents that do fetch it, not as an SEO lever." }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the required parts of an llms.txt file?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The llmstxt.org v2.1 proposal makes a single H1 with the project or site name the only required section. The rest of the shape is: a blockquote summary, an optional 'Base URL:' line, optional prose, then H2 sections that each contain a list of Markdown links with an optional note after a colon. A section named 'Optional' holds secondary links an agent may skip." }
+    },
+    {
+      "@type": "Question",
+      "name": "Where should llms.txt live, and what content type?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Put it at the site root as /llms.txt, or at any subpath such as /docs/llms.txt where it covers the pages below that path. Serve it as text/plain or text/markdown with UTF-8. On GitHub Pages a plain .txt file in the repository root is served as text/plain automatically, which is the simplest deployment." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can this checker fetch my live llms.txt?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Browsers block reading another origin's file without CORS headers, and this page makes no network requests at all, so it checks the text you paste. Use curl or your browser to open https://yoursite.com/llms.txt, copy the contents, and paste them into the checker tab." }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my input stored or uploaded anywhere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. The page is static HTML with no backend and no analytics calls. What you type stays in your browser; the last values are kept in this browser's local storage so the form is still there when you come back, and you can clear them with the Clear button." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools and guides">
+        <a href="../">Schema Generator</a>
+        <a href="../meta-previewer/">Snippet Previewer</a>
+        <a href="./" class="is-current" aria-current="page">llms.txt Generator</a>
+        <a href="../robots-ai-checker/">AI Robots Checker</a>
+        <a href="../schema-validator/">Schema Validator</a>
+        <a href="../guides/">Guides</a>
+      </nav>
+      <span class="pill">Free tool · no signup</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="../">Starlight SEO Lab</a><span class="sep">/</span><span class="here">llms.txt Generator</span>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI agent readme</p>
+          <h1>llms.txt Generator &amp; Validator</h1>
+          <p class="lede">
+            Write a clean <code>llms.txt</code> from a short form, then download it as a file. Or paste the
+            llms.txt you already publish and see exactly which lines break the format the proposal describes —
+            missing H1, a summary that is not a blockquote, link items that are not <code>[title](url)</code>,
+            duplicate URLs, relative links with nothing to resolve them.
+          </p>
+          <ul class="chips" role="list">
+            <li>Spec-shaped output</li>
+            <li>Line-level checks</li>
+            <li>Download .txt</li>
+            <li>Runs locally</li>
+          </ul>
+        </div>
+        <div class="hero-demo" aria-hidden="true">
+          <div class="demo-head">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <em>/llms.txt</em>
+          </div>
+<pre class="code demo-code"><code># North Trail Goods
+
+&gt; Outdoor clothing and gear for
+  cold, wet weekends.
+
+Base URL: https://northtrail.example/
+
+## Products
+
+- [Merino Wool Beanie](https://northtrail.example/products/beanie.md): <span class="tv">48 g, one size</span>
+
+## Optional
+
+- [Returns policy](https://northtrail.example/returns.md)</code></pre>
+          <p class="demo-foot">H1 · summary · links an agent can fetch</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tool" id="tool">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="llms.txt tools">
+        <button class="tab is-active" role="tab" id="tab-build" aria-controls="panel-build" aria-selected="true" data-tab="build">
+          <span class="tab-num">1</span> Build llms.txt
+        </button>
+        <button class="tab" role="tab" id="tab-check" aria-controls="panel-check" aria-selected="false" tabindex="-1" data-tab="check">
+          <span class="tab-num">2</span> Check a file
+        </button>
+      </div>
+
+      <!-- ============================ PANEL 1 ============================ -->
+      <div class="panel" role="tabpanel" id="panel-build" aria-labelledby="tab-build" tabindex="0">
+        <div class="panel-head">
+          <h2>Build the file</h2>
+          <p>Fill in what you know. The output below rebuilds as you type, and the checklist under it runs the same validation as tab 2.</p>
+        </div>
+
+        <div class="split">
+          <form class="card form" id="build-form" novalidate autocomplete="off">
+            <div class="field">
+              <label for="lt-name">Site or project name <span class="req" aria-hidden="true">*</span></label>
+              <input id="lt-name" type="text" placeholder="North Trail Goods">
+              <p class="help">Becomes the H1. Use the name a customer would recognise, not the domain.</p>
+            </div>
+
+            <div class="field-row3">
+              <div class="field">
+                <label for="lt-url">Base URL <span class="opt">optional</span></label>
+                <input id="lt-url" type="text" class="mono" placeholder="https://northtrail.example/">
+                <p class="help">Lets you write relative links such as <code>products/beanie.md</code>.</p>
+              </div>
+              <div class="field">
+                <label for="lt-summary">Summary <span class="req" aria-hidden="true">*</span></label>
+                <input id="lt-summary" type="text" placeholder="Outdoor clothing and gear for cold, wet weekends.">
+                <p class="help">One or two sentences. Becomes the blockquote under the H1.</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="lt-details">Details <span class="opt">optional</span></label>
+              <textarea id="lt-details" rows="3" placeholder="We sell direct to customers in the US and Canada. Product pages list materials, weight and sizes in plain text. Prices are in USD and include tax."></textarea>
+              <p class="help">What an agent should know before it reads the links: who you serve, what the pages contain, anything easy to misread.</p>
+            </div>
+
+            <div class="field">
+              <label>Sections and links</label>
+              <div class="sec-list" id="lt-sections"></div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-ghost" id="lt-add-section">+ Add section</button>
+                <button type="button" class="btn btn-ghost" id="lt-example">Load example</button>
+                <button type="button" class="btn btn-ghost" id="lt-clear">Clear</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>llms.txt</h3>
+              <div class="output-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="lt-copy">Copy</button>
+                <button type="button" class="btn btn-primary btn-sm" id="lt-download">Download .txt</button>
+              </div>
+            </div>
+            <pre class="code code-wrap" id="lt-out" aria-live="polite"><code># Your site name
+
+&gt; One sentence that tells an agent what this site is and who it is for.
+
+## Section
+
+- [Page title](https://example.com/page.md): Optional note</code></pre>
+            <p class="status" id="lt-status" role="status" aria-live="polite"></p>
+            <div class="checks">
+              <h4>Format check on this output</h4>
+              <ul class="check-list" id="lt-checks" role="list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ============================ PANEL 2 ============================ -->
+      <div class="panel" role="tabpanel" id="panel-check" aria-labelledby="tab-check" tabindex="0" hidden>
+        <div class="panel-head">
+          <h2>Check an existing llms.txt</h2>
+          <p>Paste the whole file. The checker reads the text only — it cannot fetch a URL, so open your live file first and copy it in.</p>
+        </div>
+
+        <div class="split">
+          <div class="card form">
+            <div class="field">
+              <label for="lt-input">Paste llms.txt</label>
+              <textarea id="lt-input" class="mono code-input" spellcheck="false" placeholder="# Your site name
+
+&gt; What the site is, in one or two sentences.
+
+Base URL: https://example.com/
+
+## Docs
+
+- [Getting started](https://example.com/docs/start.md): install and first run"></textarea>
+              <div class="file-meta" id="lt-meta"><span>0 characters</span><span>0 lines</span></div>
+            </div>
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="lt-run">Check file</button>
+              <button type="button" class="btn btn-ghost" id="lt-sample">Load broken example</button>
+              <button type="button" class="btn btn-ghost" id="lt-clear-input">Clear</button>
+            </div>
+            <p class="help">Nothing is sent anywhere. Line numbers in the results match your pasted text.</p>
+          </div>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>Result</h3>
+              <div class="output-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="lt-copy-report">Copy report</button>
+              </div>
+            </div>
+            <div class="summary" id="lt-tally" aria-live="polite"></div>
+            <ul class="issue-list" id="lt-issues" role="list">
+              <li class="issue info"><span class="ico">i</span><span class="body">Paste a file and press <b>Check file</b>.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="explain">
+    <div class="wrap">
+      <h2>What an llms.txt can and cannot do for a store</h2>
+      <p>
+        <code>llms.txt</code> is a proposal published by Jeremy Howard in September 2024 and revised since
+        (the current text at llmstxt.org is v2.1). The idea is modest: a Markdown file at the site root that
+        tells an AI agent — or any tool that chooses to look — what the site is, and where the pages worth
+        fetching are. It is a table of contents with a one-line summary, not a ranking document and not a
+        replacement for <code>robots.txt</code>.
+      </p>
+      <p>
+        The honest state of it in late 2026: adoption is real but uneven. Documentation platforms generate the
+        file, thousands of sites publish one, and Chrome's Lighthouse audits for its presence as part of agentic
+        browsing checks. But Google Search and Bing do not use it for indexing, and no major AI company promises
+        to read it before answering a question about your store. If your goal is AI citations, the things that
+        actually move the needle are crawlable pages, plain-text facts and valid structured data — the parts this
+        lab's other tools cover. A clean llms.txt is a low-cost addition on top of that, not a substitute.
+      </p>
+
+      <div class="cards3">
+        <article class="mini-card">
+          <h3>What goes in</h3>
+          <p>An H1 with the site name, a blockquote summary, an optional <code>Base URL:</code> line, then H2 sections of Markdown links with a short note after a colon. The proposal reserves H2 for these link lists.</p>
+        </article>
+        <article class="mini-card">
+          <h3>What breaks it</h3>
+          <p>A file that starts with prose, two H1s, list items without a link, or relative links with no Base URL. A parser can still read it, but an agent following the format may skip the parts it cannot resolve.</p>
+        </article>
+        <article class="mini-card">
+          <h3>Where to put it</h3>
+          <p>At <code>/llms.txt</code>, or at a subpath that covers the pages under it. Serve UTF-8 text. Detail belongs behind the links: the file itself should stay small enough to fit in a context window.</p>
+        </article>
+      </div>
+
+      <h2>Publishing and testing, step by step</h2>
+      <ol class="steps">
+        <li>Build the file above, press <em>Download .txt</em>, and rename it to <code>llms.txt</code> if needed.</li>
+        <li>Put it at the root of the site it describes. On GitHub Pages that means the repository root next to <code>index.html</code>.</li>
+        <li>Open <code>https://yourdomain.com/llms.txt</code> in a browser and confirm the text is served, not downloaded as an attachment or rewritten by a CDN.</li>
+        <li>Paste the live copy back into tab 2 so the checker sees what an agent actually receives.</li>
+        <li>Re-check when you add a section of the site. A stale link list is worse than no list: an agent follows it and lands on a 404.</li>
+      </ol>
+      <p class="note">
+        This tool validates format and internal consistency. It cannot tell you whether a specific AI product
+        reads llms.txt today, whether your file will be fetched at all, or how any of it affects traffic. Those
+        answers are not published by the vendors, and anyone who claims a fixed number is guessing.
+      </p>
+    </div>
+  </section>
+
+  <section class="explain faq-section">
+    <div class="wrap">
+      <h2>llms.txt questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Does Google or Bing read llms.txt for ranking?</summary>
+          <p>No. Google Search and Bing Webmaster Tools do not use llms.txt as an indexing or ranking signal, and publishing one will not change your rankings. It is a proposal, not a standards-body specification, and adoption among AI agents is uneven. Treat it as a small, low-cost readme for the agents that do fetch it.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What are the required parts of an llms.txt file?</summary>
+          <p>The v2.1 proposal makes a single H1 with the project or site name the only required section. The rest of the shape is: a blockquote summary, an optional <code>Base URL:</code> line, optional prose, then H2 sections that each contain a list of Markdown links with an optional note after a colon. A section named <code>Optional</code> holds secondary links an agent may skip.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where should llms.txt live, and with what content type?</summary>
+          <p>At the site root as <code>/llms.txt</code>, or at any subpath such as <code>/docs/llms.txt</code> where it covers the pages below that path. Serve it as <code>text/plain</code> or <code>text/markdown</code> in UTF-8. On GitHub Pages a plain .txt file in the repository root is served as text/plain automatically.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can this checker fetch my live llms.txt?</summary>
+          <p>No. Browsers block reading another origin's file without CORS headers, and this page makes no network requests at all, so it checks the text you paste. Open your live file, copy the contents, and paste them into the checker tab.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is my input stored or uploaded anywhere?</summary>
+          <p>No. The page is static HTML with no backend and no analytics calls. What you type stays in your browser; the last values are kept in this browser's local storage so the form is still there when you come back, and the Clear button removes them.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="hub">
+    <div class="wrap">
+      <div class="hub-head">
+        <h2>Other free tools in this lab</h2>
+        <p><a href="../guides/">All guides →</a></p>
+      </div>
+      <div class="hub-grid">
+        <a class="hub-card" href="../">
+          <span class="kicker">Structured data</span>
+          <h3>Schema Generator</h3>
+          <p>Product + Offer and FAQPage JSON-LD from a form, with a required-field check and one-click copy.</p>
+          <span class="go">Open the generator →</span>
+        </a>
+        <a class="hub-card" href="../meta-previewer/">
+          <span class="kicker">SERP preview</span>
+          <h3>Snippet Previewer</h3>
+          <p>See where Google cuts your title and description, measured in pixels on desktop and mobile.</p>
+          <span class="go">Open the previewer →</span>
+        </a>
+        <a class="hub-card" href="../robots-ai-checker/">
+          <span class="kicker">Crawl policy</span>
+          <h3>AI Robots Checker</h3>
+          <p>Generate a robots.txt for GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot and the rest, or diagnose the one you have.</p>
+          <span class="go">Open the checker →</span>
+        </a>
+        <a class="hub-card" href="../schema-validator/">
+          <span class="kicker">Validation</span>
+          <h3>JSON-LD Schema Validator</h3>
+          <p>Paste Product, FAQPage, Article or Organization JSON-LD and see missing required properties, bad types and syntax errors.</p>
+          <span class="go">Open the validator →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Want a second pair of eyes on the whole setup?</h2>
+        <p>The 17-point audit reads one page the way a crawler does: schema conflicts, blocked AI crawlers, specs that live only inside images, a description cut off mid-word. You get the measured value for each check, an ordered fix list and one rewritten hero section.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener">See the audit →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search tools for online stores.
+      <span class="fine">Free static pages. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</span></p>
+    <nav class="footer-links" aria-label="Site links">
+      <a href="../">Schema Generator</a>
+      <a href="../meta-previewer/">Snippet Previewer</a>
+      <a href="../llms-txt-generator/">llms.txt Generator</a>
+      <a href="../robots-ai-checker/">AI Robots Checker</a>
+      <a href="../schema-validator/">Schema Validator</a>
+      <a href="../guides/">Guides</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

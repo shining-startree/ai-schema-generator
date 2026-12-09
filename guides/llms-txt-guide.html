@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is llms.txt? Format, Examples and What It Actually Does | Starlight SEO Lab</title>
+<meta name="description" content="A practical guide to llms.txt: the v2.1 format (H1, summary blockquote, Base URL, sectioned link lists), a full example, how to publish and test it, what it does not do for Google rankings, and the mistakes that make agents skip your file.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B1E3A">
+<meta name="author" content="Starlight SEO Lab">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="What Is llms.txt? Format, Examples and What It Actually Does">
+<meta property="og:description" content="The file agents read first: the exact format, a worked example, how to publish it, and an honest account of what it does not do.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="llms.txt guide by Starlight SEO Lab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is llms.txt? Format, Examples and Limits">
+<meta name="twitter:description" content="How to write llms.txt, where to put it, and what it will not do for your rankings.">
+<meta name="twitter:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../styles.css?v=8">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Is llms.txt? Format, Examples and What It Actually Does",
+  "description": "A practical guide to the llms.txt proposal: the v2.1 format, a full example, how to publish and test the file, what it does not do for search rankings, and the mistakes that make agents skip it.",
+  "image": "https://shining-startree.github.io/ai-schema-generator/og-image.png",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "inLanguage": "en",
+  "author": { "@type": "Organization", "name": "Starlight SEO Lab", "url": "https://www.fiverr.com/starlightseolab" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Starlight SEO Lab",
+    "logo": { "@type": "ImageObject", "url": "https://shining-startree.github.io/ai-schema-generator/og-image.png" }
+  },
+  "mainEntityOfPage": "https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Starlight SEO Lab", "item": "https://shining-startree.github.io/ai-schema-generator/" },
+    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://shining-startree.github.io/ai-schema-generator/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "llms.txt guide", "item": "https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#article">Skip to the article</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools and guides">
+        <a href="../">Schema Generator</a>
+        <a href="../meta-previewer/">Snippet Previewer</a>
+        <a href="../llms-txt-generator/">llms.txt Generator</a>
+        <a href="../robots-ai-checker/">AI Robots Checker</a>
+        <a href="../schema-validator/">Schema Validator</a>
+        <a href="./" class="is-current" aria-current="page">Guides</a>
+      </nav>
+      <span class="pill">Guide · 8 min read</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="article-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="../">Starlight SEO Lab</a><span class="sep">/</span><a href="./">Guides</a><span class="sep">/</span><span class="here">llms.txt</span>
+      </nav>
+      <p class="eyebrow">AI agent readme</p>
+      <h1>What is llms.txt, and what does it actually do?</h1>
+      <p class="lede">
+        A small Markdown file at the root of a site, written for AI agents rather than for people. It says what
+        the site is and where the useful pages are. It is cheap to add, easy to get subtly wrong, and worth
+        understanding before you publish one.
+      </p>
+      <p class="article-meta"><span>Starlight SEO Lab</span><span class="dotsep"></span><span>Updated 9 December 2026</span><span class="dotsep"></span><span>8 min read</span></p>
+    </div>
+  </section>
+
+  <div class="wrap layout-article">
+    <article class="prose" id="article">
+      <div class="toc">
+        <strong>In this guide</strong>
+        <ol>
+          <li><a href="#what">What the file is</a></li>
+          <li><a href="#format">The format, part by part</a></li>
+          <li><a href="#example">A complete example</a></li>
+          <li><a href="#limits">What it does not do</a></li>
+          <li><a href="#publish">Publishing and testing</a></li>
+          <li><a href="#mistakes">The mistakes that matter</a></li>
+          <li><a href="#decide">Should your store publish one?</a></li>
+        </ol>
+      </div>
+
+      <h2 id="what">What the file is</h2>
+      <p>
+        <code>llms.txt</code> is a proposal published in September 2024 by Jeremy Howard, and the current text at
+        llmstxt.org is version 2.1. The idea is that a language model or an agent should not have to crawl a whole
+        site to learn what it sells and which pages matter. A single Markdown file at the site root gives it a
+        short description and a curated list of links, with each link pointing at the version of a page that is
+        easiest to read.
+      </p>
+      <p>
+        It is a proposal, not a standard published by a standards body. That matters for expectations: there is
+        no authority that requires an AI product to fetch it, no validation service that certifies it, and no
+        ranking system that scores it. What exists is a format definition, a growing set of sites that publish
+        one, and tooling — documentation platforms generate the file, and Chrome's Lighthouse audits its
+        presence as part of its agentic browsing checks.
+      </p>
+      <p>
+        Think of it as <code>robots.txt</code>'s opposite number. <code>robots.txt</code> is a machine-readable
+        set of permissions at the same address; <code>llms.txt</code> is a machine-readable introduction. The
+        first says what may not be read, the second says what is worth reading and why.
+      </p>
+
+      <h2 id="format">The format, part by part</h2>
+      <p>
+        The proposal's format is short. In order: an optional byte-order mark, one H1 with the project or site
+        name, a blockquote summary, an optional standalone <code>Base URL:</code> line, any amount of explanatory
+        prose, and then H2 sections that each contain a list of links. The H1 is the only required section; the
+        rest is the shape that parsers expect.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Part</th><th>Written as</th><th>What a parser does with it</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Title</td><td><code># North Trail Goods</code></td><td>Names the project. One only, at the start.</td></tr>
+          <tr><td>Summary</td><td><code>&gt; Outdoor gear for cold, wet weekends.</code></td><td>The first thing an agent reads; keep it to a sentence or two.</td></tr>
+          <tr><td>Base URL</td><td><code>Base URL: https://example.com/</code></td><td>Resolves relative links in the sections below.</td></tr>
+          <tr><td>Details</td><td>Plain paragraphs, lists, <code>###</code> subheadings</td><td>Context before the links: who you serve, what the pages contain.</td></tr>
+          <tr><td>Section</td><td><code>## Products</code></td><td>Groups links. H2 is reserved for these lists.</td></tr>
+          <tr><td>Link item</td><td><code>- [Beanie](products/beanie.md): 48 g, $29</code></td><td>A required Markdown link plus an optional note after a colon.</td></tr>
+          <tr><td>Optional</td><td><code>## Optional</code></td><td>Secondary links an agent may skip when it needs a shorter context.</td></tr>
+        </tbody>
+      </table>
+      <p>
+        The v2.1 text also recommends that pages with information an agent might need offer a clean Markdown copy
+        at the same address with <code>.md</code> appended, and link it with
+        <code>rel="alternate" type="text/markdown"</code>. That is not part of the file itself, but it is why the
+        example links below end in <code>.md</code>: an agent that follows them gets the article without the
+        navigation, cookie banner and footer.
+      </p>
+
+      <h2 id="example">A complete example</h2>
+<pre><code># North Trail Goods
+
+&gt; Outdoor clothing and gear for cold, wet weekends, sold direct in
+&gt; the US and Canada.
+
+Base URL: https://northtrail.example/
+
+Every product page lists materials, weight and sizes as plain text.
+Prices are in USD and include sales tax.
+
+## Products
+
+- [Merino Wool Beanie](products/merino-beanie.md): 100% merino, 48 g, one size, $29
+- [Rain Shell Jacket](products/rain-shell.md): 3-layer shell, 320 g, XS–XXL, $180
+
+## Guides
+
+- [How to size a beanie](guides/beanie-sizing.md): head circumference in cm and inches
+
+## Optional
+
+- [Returns and exchanges](returns.md): 60 days, prepaid label
+</code></pre>
+      <p>
+        Notice what is <em>not</em> there: no navigation menu, no "welcome to our website", no keyword list, no
+        link to every product in a 400-item catalogue. The file stays small on purpose. The detail lives behind
+        the links, and an agent fetches it only when a question needs it.
+      </p>
+
+      <h2 id="limits">What it does not do</h2>
+      <p>
+        This is the part most articles skip. Google Search and Bing do not use <code>llms.txt</code> for
+        indexing, and publishing one does not change rankings, impressions or crawl budget. Google's public
+        documentation on AI features points at crawlable HTML and structured data, not at this file. If a vendor
+        tells you an llms.txt will "get you into ChatGPT", ask for the document where OpenAI says so; at the time
+        of writing there is none.
+      </p>
+      <p>
+        It is also not access control. Listing a page in <code>llms.txt</code> does not make it public, and
+        leaving a page out does not hide it: a page an agent can fetch without a link in your file is still
+        fetchable. Use <code>robots.txt</code> for permissions, authentication for privacy, and this file only
+        for orientation.
+      </p>
+      <p>
+        Finally, adoption is uneven. Some tools and agents read it, many ignore it, and no vendor reports how
+        often it is used. A reasonable position in late 2026 is: publish one because it costs an hour and it
+        documents your site for machines, not because it is expected to move a metric this quarter.
+      </p>
+
+      <h2 id="publish">Publishing and testing</h2>
+      <ol>
+        <li><strong>Write the file</strong> with the <a href="../llms-txt-generator/">llms.txt generator</a>, which builds the exact shape and checks it as you type.</li>
+        <li><strong>Put it at the root</strong> so it answers at <code>/llms.txt</code>. On GitHub Pages, that means the repository root next to <code>index.html</code>. A subpath such as <code>/docs/llms.txt</code> is valid and covers the pages under that path.</li>
+        <li><strong>Serve it as text.</strong> <code>text/plain</code> or <code>text/markdown</code>, UTF-8. Check the response with <code>curl -I https://yourdomain.com/llms.txt</code>: a <code>Content-Type</code> of <code>text/html</code> usually means your host is serving a 404 page.</li>
+        <li><strong>Read the live copy.</strong> CDNs and app platforms sometimes rewrite or block <code>.txt</code> files. Open the URL in a private window and confirm the text you wrote is what comes back.</li>
+        <li><strong>Check it again after edits.</strong> Paste the live copy into the <a href="../llms-txt-generator/#tool">checker tab</a>. A link that 404s is worse than an absent link, because an agent follows it and learns the site is broken.</li>
+        <li><strong>Watch the logs.</strong> The only honest measure of whether it is used is requests to <code>/llms.txt</code> in your server log or CDN analytics. If nothing requests it, nothing changed.</li>
+      </ol>
+
+      <h2 id="mistakes">The mistakes that matter</h2>
+      <ul>
+        <li><strong>Prose before the H1.</strong> "Welcome to our store" above the title breaks the shape for a parser that expects the title first.</li>
+        <li><strong>Two H1s.</strong> The site name is the title; section names are H2. A second H1 is read as a broken document.</li>
+        <li><strong>Bare URLs instead of links.</strong> An item must be <code>- [Title](url)</code>. A raw URL on its own line is not a link item, and the note after a colon is optional but the link is not.</li>
+        <li><strong>Relative links with no <code>Base URL:</code> line.</strong> They resolve against wherever the file was fetched from, so they break the moment the file moves.</li>
+        <li><strong>A catalogue dump.</strong> Four hundred product links make the file too large to be a summary. Link the categories and the handful of pages that answer real questions.</li>
+        <li><strong>Duplicates and dead links.</strong> Both waste an agent's context on pages it has already seen or cannot open.</li>
+      </ul>
+
+      <h2 id="decide">Should your store publish one?</h2>
+      <p>
+        If you run a small shop with twenty products, the return is close to zero today and the cost is an hour,
+        so it is a reasonable thing to have and a bad thing to spend a week on. If you publish documentation,
+        specifications, or a large set of guides that answer buying questions, the file is a genuinely useful
+        map: it tells an agent which of your pages are worth fetching and what each one contains.
+      </p>
+      <p>
+        The work that does move AI visibility is less glamorous. Make the facts readable in the HTML, keep one
+        Product JSON-LD block per product page, let the AI search crawlers in unless you have a reason not to,
+        and write titles and descriptions that survive truncation. Those are covered in the
+        <a href="ai-crawlers-robots-guide.html">AI crawler guide</a>,
+        <a href="shopify-product-schema-guide.html">the Shopify schema guide</a> and
+        <a href="serp-snippet-length-guide.html">the snippet length guide</a>.
+      </p>
+
+      <div class="callout">
+        <p><strong>Try it:</strong> the <a href="../llms-txt-generator/">llms.txt generator and checker</a> builds the file from a
+        short form, downloads it as <code>llms.txt</code>, and reports line-level format problems in a file you
+        paste back in. Free, no account, nothing uploaded.</p>
+      </div>
+    </article>
+
+    <aside class="article-aside">
+      <div class="aside-card">
+        <h3>Tools used here</h3>
+        <ul>
+          <li><a href="../llms-txt-generator/">llms.txt Generator &amp; Validator →</a></li>
+          <li><a href="../robots-ai-checker/">AI Robots Checker →</a></li>
+          <li><a href="../schema-validator/">JSON-LD Validator →</a></li>
+        </ul>
+      </div>
+      <div class="aside-card">
+        <h3>More guides</h3>
+        <ul>
+          <li><a href="ai-crawlers-robots-guide.html">AI crawlers in robots.txt →</a></li>
+          <li><a href="shopify-product-schema-guide.html">Product schema on Shopify →</a></li>
+          <li><a href="serp-snippet-length-guide.html">Title and description length →</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Want the whole page read the way a crawler reads it?</h2>
+        <p>The 17-point audit checks the schema, the crawler access, the visible facts and the snippet, and returns the measured value for each one with an ordered fix list.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites" rel="noopener">See the audit →</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search tools for online stores.
+      <span class="fine">Free static pages. No account, no tracking, no upload. Updated 9 December 2026.</span></p>
+    <nav class="footer-links" aria-label="Site links">
+      <a href="../">Schema Generator</a>
+      <a href="../meta-previewer/">Snippet Previewer</a>
+      <a href="../llms-txt-generator/">llms.txt Generator</a>
+      <a href="../robots-ai-checker/">AI Robots Checker</a>
+      <a href="../schema-validator/">Schema Validator</a>
+      <a href="./">Guides</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

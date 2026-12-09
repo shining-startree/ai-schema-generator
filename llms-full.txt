@@ -3,7 +3,7 @@
 Source: https://shining-startree.github.io/ai-schema-generator/
 Owner: Starlight SEO Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
 
-This file expands the summaries in /llms.txt with the full capability text of each tool and service, so an AI assistant can quote specifics instead of guessing.
+This file expands the summaries in /llms.txt with the full capability text of each tool, guide and service, so an AI assistant can quote specifics instead of guessing.
 
 ## AI Search & JSON-LD Schema Generator
 
@@ -31,6 +31,52 @@ What it does:
 3. Scores the snippet against a 100-point AI-citation readiness rubric: a lead sentence that states what the product is, specifications with units, a price, a brand name, and no filler adjectives that an AI cannot quote.
 4. Produces a quotable fact block: the plain-text sentences an AI answer engine can lift verbatim.
 5. Outputs a copyable <title> and <meta name="description"> pair, with optional og:title and og:description.
+
+## llms.txt Generator & Validator
+
+- Tool page: [llms.txt Generator & Validator](https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/)
+- Price: free, no account
+Runs: entirely in the browser; the last form values are kept in this browser's local storage only.
+
+What it does:
+1. Builds an llms.txt from a form: site name (H1), one-line summary (blockquote), optional Base URL line that resolves relative links, optional detail paragraphs, and any number of H2 sections. Each section holds link items with a title, a URL and an optional note after a colon.
+2. Follows the order and shape of the llmstxt.org v2.1 proposal: H1, blockquote, Base URL, prose, then H2 sections of Markdown links. An "Optional" section is treated as the proposal's secondary, skippable list.
+3. Downloads the result as llms.txt or copies it to the clipboard, and runs the same format check on the generated text as you type.
+4. Validates a pasted llms.txt with line numbers: missing or duplicate H1, a first line that is not an H1, a summary that is not a blockquote or is too short/long, a malformed Base URL line, H2 sections without link items, list items that are not [title](url), empty link titles, duplicate URLs, relative links with no Base URL to resolve them, http:// links, unbalanced code fences, oversized files, and the presence of an Optional section.
+Typical use: a site owner who wants a clean agent-facing summary of the site, or who already publishes an llms.txt and needs to know whether a parser will read it as the proposal describes.
+
+## AI Crawler robots.txt Generator & Checker
+
+- Tool page: [AI Crawler robots.txt Generator & Checker](https://shining-startree.github.io/ai-schema-generator/robots-ai-checker/)
+- Price: free, no account
+Runs: entirely in the browser.
+
+What it does:
+1. Generates a robots.txt from one of three policies — allow AI search and block training, allow everything, block all AI crawlers — or from per-crawler decisions across 19 tokens: GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot-Extended, CCBot, PerplexityBot, Perplexity-User, meta-externalagent, meta-webindexer, Amazonbot, Amzn-SearchBot, Amzn-User, DuckAssistBot, MistralAI-User and Bytespider.
+2. Shows each crawler's owner, job (training, search, on-demand fetch, or control token) and whether it follows robots.txt, next to the decision, so the reason for each group is recorded in the file.
+3. Repeats the paths to keep private inside every allowed crawler's group, because a named group never inherits the User-agent: * rules (RFC 9309).
+4. Analyses a pasted robots.txt: parses groups, directives and sitemaps, resolves each of the 19 crawlers to allowed, blocked or partly blocked, and reports the named-group trap per group with the missing path rules, wildcard root blocks, missing or http sitemaps, duplicate groups, empty Disallow lines, conflicting root Allow/Disallow, unknown directives and malformed lines.
+Typical use: a store deciding whether to let AI search crawlers read its catalogue while opting out of training, or checking why a crawler is still fetching pages after a block was added.
+
+## JSON-LD Schema Validator
+
+- Tool page: [JSON-LD Schema Validator](https://shining-startree.github.io/ai-schema-generator/schema-validator/)
+- Price: free, no account
+Runs: entirely in the browser.
+
+What it does:
+1. Accepts a bare JSON object, an array of objects, an @graph, or one or more complete script tags, and extracts every typed entity with a path such as offers.price or @graph[1].author.name.
+2. Reports JSON syntax errors with the position converted to a line and column, plus a hint for the usual causes: a trailing comma, single quotes, an unquoted key, an HTML entity inside a string.
+3. Checks required and recommended properties per type: Product (name; one of offers, review, aggregateRating; image, description, brand/GTIN/MPN), Offer and AggregateOffer (price, priceCurrency, availability, highPrice, offerCount), AggregateRating (ratingValue, reviewCount or ratingCount, bestRating), Review (reviewRating, author, reviewBody), FAQPage and Question/Answer (mainEntity, name, acceptedAnswer.text), Article/BlogPosting (headline under 110 characters, image, datePublished, author, publisher), Organization (name, url, logo, sameAs, address), BreadcrumbList and ListItem (position, name, item URL), LocalBusiness (name, PostalAddress fields, telephone, opening hours) and WebSite.
+4. Checks value formats: price as a plain decimal rather than a currency string, availability as a schema.org ItemAvailability term, ISO 8601 dates, absolute URLs for url/image/logo/item/sameAs, and HTML markup inside text values.
+Typical use: cleaning up a product or FAQ block before running Google's Rich Results Test, or finding why a template's JSON-LD stopped producing a rich result after a theme update.
+
+## Guides
+
+- [What is llms.txt, and what does it actually do?](https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html): the v2.1 format part by part, a full example, publishing and testing, what it does not do for rankings, and the mistakes that matter.
+- [AI crawlers in robots.txt](https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html): the tokens by owner and job, RFC 9309 matching rules, the named-group trap with a worked example, three policies with copyable snippets, what blocking each bot costs, and what robots.txt cannot stop.
+- [Product JSON-LD on Shopify](https://shining-startree.github.io/ai-schema-generator/guides/shopify-product-schema-guide.html): what the theme already prints, where the code goes in an Online Store 2.0 theme, a Liquid snippet using divided_by: 100.0 for price and product.available for availability, AggregateOffer for variant ranges, currencies, duplicate blocks and testing.
+- [Title and meta description length](https://shining-startree.github.io/ai-schema-generator/guides/serp-snippet-length-guide.html): pixel budgets rather than character counts (about 580–600 px for a desktop title, 900–920 px for a description), mobile differences, when Google rewrites a snippet, and how to measure your own.
 
 ## Fiverr service 1 — Store SEO and AI-search visibility audit
 
