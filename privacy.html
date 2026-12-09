@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Starlight AI &amp; SEO Inspector | Starlight SEO Lab</title>
+<meta name="description" content="Privacy policy for the Starlight AI & SEO Inspector Chrome extension: it reads the page you are on only when you click it, sends nothing to any server, and stores no browsing data.">
+<link rel="canonical" href="https://shining-startree.github.io/ai-schema-generator/privacy.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1E3A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:title" content="Privacy Policy — Starlight AI &amp; SEO Inspector">
+<meta property="og:description" content="The extension runs entirely in your browser. No page data is uploaded, no analytics, no account.">
+<meta property="og:url" content="https://shining-startree.github.io/ai-schema-generator/privacy.html">
+<meta property="og:image" content="https://shining-startree.github.io/ai-schema-generator/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1E3A'/%3E%3Cpath d='M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26' fill='none' stroke='%2320C7B8' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=7">
+<style>
+  .policy { max-width: 780px; margin: 0 auto; padding: 44px 0 64px; }
+  .policy .eyebrow { margin-bottom: 8px; }
+  .policy h1 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); }
+  .policy h2 { font-size: 1.18rem; margin-top: 2.1em; padding-top: 1.2em; border-top: 1px solid var(--line); }
+  .policy h3 { margin-top: 1.5em; color: var(--ink); }
+  .policy p, .policy li { color: var(--ink-2); }
+  .policy ul { padding-left: 1.15em; margin: 0 0 1.1em; }
+  .policy li { margin: 0.35em 0; }
+  .policy .lede { font-size: 1.06rem; color: var(--ink); }
+  .policy table { width: 100%; border-collapse: collapse; margin: 0.4em 0 1.4em; font-size: 0.94rem; }
+  .policy th, .policy td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .policy th { color: var(--ink); font-weight: 650; background: rgba(147, 169, 194, 0.06); }
+  .policy td { color: var(--ink-2); }
+  .policy .callout {
+    border: 1px solid var(--line-strong); border-left: 3px solid var(--teal);
+    background: rgba(32, 199, 184, 0.07); border-radius: var(--radius-sm);
+    padding: 14px 16px; margin: 1.2em 0;
+  }
+  .policy .callout p:last-child { margin-bottom: 0; }
+  .policy .meta { color: var(--muted); font-size: 0.9rem; }
+  .policy code { background: rgba(147, 169, 194, 0.12); padding: 1px 5px; border-radius: 5px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <rect width="64" height="64" rx="14" fill="#12294A"/>
+        <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Starlight SEO Lab</strong>
+        <small>SEO &amp; AI visibility for online stores</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <nav class="header-nav" aria-label="Free tools">
+        <a href="./">Schema Generator</a>
+        <a href="meta-previewer/">Snippet Previewer</a>
+      </nav>
+      <span class="pill">No account · no tracking</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="policy">
+    <p class="eyebrow">Privacy policy</p>
+    <h1>Starlight AI &amp; SEO Inspector</h1>
+    <p class="meta">Chrome extension · version 1.0.0 · Last updated 9 December 2026</p>
+
+    <p class="lede">
+      The extension inspects the page you are looking at, in your own browser, and shows you the result.
+      It sends nothing to us or to anyone else. There is no account, no analytics, no telemetry and no
+      server behind it.
+    </p>
+
+    <div class="callout">
+      <p><strong>Short version:</strong> nothing leaves your browser. The only network requests the
+      extension makes are for the two public text files <code>/robots.txt</code> and <code>/llms.txt</code>
+      on the site you are already visiting, and only when you click the toolbar button.</p>
+    </div>
+
+    <h2>1. What the extension does</h2>
+    <p>
+      When you click the Starlight AI &amp; SEO Inspector button, it reads the page in the current tab and
+      scores how readable that page is to search engines and AI answer engines (ChatGPT Search,
+      Perplexity, Claude, Google AI Overviews, Apple Intelligence). The score, the findings and the fix
+      list are rendered in a panel over the page. They exist only in that tab, and they disappear when you
+      close the panel or reload the page.
+    </p>
+
+    <h2>2. What it reads on the page</h2>
+    <table>
+      <tr><th>Read</th><th>Why</th></tr>
+      <tr><td>Page title, meta description, canonical link, robots meta tag</td><td>Length and truncation checks, indexability</td></tr>
+      <tr><td>Headings (H1–H3), visible word count, page language, viewport tag</td><td>Content-structure checks</td></tr>
+      <tr><td><code>img</code> elements and their <code>alt</code> attributes</td><td>Counts images missing alt text</td></tr>
+      <tr><td>Open Graph and Twitter card meta tags</td><td>Reporting only</td></tr>
+      <tr><td><code>application/ld+json</code> blocks and schema.org microdata</td><td>Structured-data audit and the “Copy JSON-LD” button</td></tr>
+      <tr><td><code>/robots.txt</code> and <code>/llms.txt</code> of the same site</td><td>Check whether the 8 major AI crawlers are allowed to read the page</td></tr>
+    </table>
+    <p>
+      All of this is read inside your browser, from the document that is already loaded, after you click
+      the button. The extension does not run in the background, does not watch pages you visit, and does
+      not collect a history of what you browse.
+    </p>
+
+    <h2>3. What it stores</h2>
+    <p>
+      The extension stores exactly one optional value in your browser's local extension storage
+      (<code>chrome.storage.local</code>): a licence key, if you ever enter one. It is kept on your device
+      and is not sent anywhere. If you do not enter a key, nothing is stored at all.
+    </p>
+    <p>
+      Page data, scores, reports and JSON-LD are never stored. The clipboard is written only when you press
+      one of the copy buttons, and only with the text of the report or schema you asked to copy.
+    </p>
+
+    <h2>4. Network activity</h2>
+    <ul>
+      <li><strong>Two same-origin GET requests</strong> to <code>https://&lt;the site you are on&gt;/robots.txt</code> and
+        <code>/llms.txt</code>, with credentials omitted and cache disabled. These are public files that any
+        crawler reads. They are the only requests the extension makes on its own.</li>
+      <li><strong>Links you click yourself.</strong> The panel contains links to the free tools on this site,
+        to Fiverr services and to an Apify actor. They open in a new tab only when you click them, and they
+        are ordinary web links: what those sites then do is governed by their own privacy policies.</li>
+      <li>No other requests. No fonts, images, scripts or beacons are loaded from a third party, and the
+        extension contains no remote code.</li>
+    </ul>
+
+    <h2>5. What is never done</h2>
+    <ul>
+      <li>No personal information is collected, sold, rented or shared.</li>
+      <li>No browsing history, no URLs and no page content are transmitted to the developer or to any third party.</li>
+      <li>No analytics, crash reporting, advertising or fingerprinting.</li>
+      <li>No use of page data for creditworthiness, lending or any purpose unrelated to the audit you requested.</li>
+    </ul>
+
+    <h2>6. Permissions, and why each one is needed</h2>
+    <table>
+      <tr><th>Permission</th><th>Reason</th></tr>
+      <tr><td><code>activeTab</code></td><td>Lets the extension read the one tab you clicked it on, and only then. It has no standing access to your tabs.</td></tr>
+      <tr><td><code>scripting</code></td><td>Injects the panel into that tab when you click the button.</td></tr>
+      <tr><td><code>storage</code></td><td>Keeps an optional licence key on your device.</td></tr>
+      <tr><td><code>clipboardWrite</code></td><td>Copies the report or JSON-LD when you press a copy button.</td></tr>
+    </table>
+    <p>
+      The extension requests no host permissions, so it cannot read any site until you click its button
+      on that site, and it stops having access when you navigate away.
+    </p>
+
+    <h2>7. Limited use</h2>
+    <p>
+      The use of information received from the page complies with the Chrome Web Store User Data Policy,
+      including the Limited Use requirements. Page data is used only to produce the audit you asked for,
+      in your browser, and for nothing else.
+    </p>
+
+    <h2>8. Children</h2>
+    <p>The extension is a professional tool for store owners and marketers. It is not directed to children and collects no data from anyone.</p>
+
+    <h2>9. Changes</h2>
+    <p>
+      If a future version changes what it reads or stores (for example a paid tier with a server-side
+      report), this page will be updated and the change will be described in the extension's release
+      notes before that version ships. The date at the top of this page is the date of the last change.
+    </p>
+
+    <h2>10. Contact</h2>
+    <p>
+      Questions about this policy or about the extension:
+      <a href="https://github.com/shining-startree" rel="noopener">github.com/shining-startree</a> (open an issue),
+      or the Fiverr profile <a href="https://www.fiverr.com/starlightseolab" rel="noopener">fiverr.com/starlightseolab</a>.
+      This policy covers the Chrome extension “Starlight AI &amp; SEO Inspector” and the pages of this site that
+      describe it.
+    </p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Starlight SEO Lab</strong> — SEO and AI search audits for online stores.
+      Free tools: <a href="./">Schema Generator</a> · <a href="meta-previewer/">Snippet Previewer</a></p>
+    <p class="fine">Static site. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</p>
+  </div>
+</footer>
+
+</body>
+</html>
