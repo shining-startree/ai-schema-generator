@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ============================================================
    AI Search & JSON-LD Schema Generator — Starlight SEO Lab
    Palette: navy #0B1E3A · teal #20C7B8 (see fiverr-images)
@@ -92,7 +100,7 @@
   --radius-sm: var(--rad-lg);
   --shadow: var(--elev-3);
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -1254,3 +1262,27 @@ textarea.code-input { min-height: 240px; line-height: 1.6; }
 @media (max-width: 640px) {
   #quality-gate .prose table { display: block; }
 }
+
+/* ---------------------------------------------------------- v2 hero (2026-12-11)
+   The first screen states the loss, then shows the measured number.
+   ---------------------------------------------------------- */
+.hero { position: relative; }
+.hero::before {
+  content: "";
+  position: absolute; inset: -120px -12% auto -12%; height: 420px;
+  background:
+    radial-gradient(50% 60% at 74% 0%, rgba(32, 199, 184, 0.16), transparent 72%),
+    radial-gradient(42% 50% at 6% 0%, rgba(255, 176, 32, 0.09), transparent 74%);
+  pointer-events: none;
+}
+.hero > * { position: relative; }
+.hero h1 {
+  font-size: clamp(2.15rem, 4.7vw, 3.45rem);
+  line-height: 1.04;
+  letter-spacing: -0.032em;
+  font-weight: 800;
+  max-width: 25ch;
+  text-wrap: balance;
+}
+.hero h1 em { font-style: normal; color: var(--color-accent, var(--teal, #20C7B8)); }
+.pain { color: #FFB020; }
