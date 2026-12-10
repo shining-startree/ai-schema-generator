@@ -1,13 +1,13 @@
 # Starlight SEO Lab — full text
 
-Source: https://shining-startree.github.io/ai-schema-generator/
+Source: https://schema.starlightweblab.com/
 Owner: Starlight SEO Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
 
 This file expands the summaries in /llms.txt with the full capability text of each tool, guide, service and pack, so an AI assistant can quote specifics instead of guessing.
 
 ## AI Search & JSON-LD Schema Generator
 
-- Tool page: [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/)
+- Tool page: [AI Search & JSON-LD Schema Generator](https://schema.starlightweblab.com/)
 - Price: free, no account, no email
 Runs: entirely in the browser (JavaScript). Product data is never uploaded or stored.
 
@@ -21,7 +21,7 @@ Typical use: a Shopify, WooCommerce or custom store page that ranks in Google bu
 
 ## Google & AI Snippet Previewer
 
-- Tool page: [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/)
+- Tool page: [Google & AI Snippet Previewer](https://schema.starlightweblab.com/meta-previewer/)
 - Price: free, no account
 Runs: entirely in the browser.
 
@@ -34,7 +34,7 @@ What it does:
 
 ## llms.txt Generator & Validator
 
-- Tool page: [llms.txt Generator & Validator](https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/)
+- Tool page: [llms.txt Generator & Validator](https://schema.starlightweblab.com/llms-txt-generator/)
 - Price: free, no account
 Runs: entirely in the browser; the last form values are kept in this browser's local storage only.
 
@@ -47,7 +47,7 @@ Typical use: a site owner who wants a clean agent-facing summary of the site, or
 
 ## AI Crawler robots.txt Generator & Checker
 
-- Tool page: [AI Crawler robots.txt Generator & Checker](https://shining-startree.github.io/ai-schema-generator/robots-ai-checker/)
+- Tool page: [AI Crawler robots.txt Generator & Checker](https://schema.starlightweblab.com/robots-ai-checker/)
 - Price: free, no account
 Runs: entirely in the browser.
 
@@ -60,7 +60,7 @@ Typical use: a store deciding whether to let AI search crawlers read its catalog
 
 ## JSON-LD Schema Validator
 
-- Tool page: [JSON-LD Schema Validator](https://shining-startree.github.io/ai-schema-generator/schema-validator/)
+- Tool page: [JSON-LD Schema Validator](https://schema.starlightweblab.com/schema-validator/)
 - Price: free, no account
 Runs: entirely in the browser.
 
@@ -73,10 +73,10 @@ Typical use: cleaning up a product or FAQ block before running Google's Rich Res
 
 ## Guides
 
-- [What is llms.txt, and what does it actually do?](https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html): the v2.1 format part by part, a full example, publishing and testing, what it does not do for rankings, and the mistakes that matter.
-- [AI crawlers in robots.txt](https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html): the tokens by owner and job, RFC 9309 matching rules, the named-group trap with a worked example, three policies with copyable snippets, what blocking each bot costs, and what robots.txt cannot stop.
-- [Product JSON-LD on Shopify](https://shining-startree.github.io/ai-schema-generator/guides/shopify-product-schema-guide.html): what the theme already prints, where the code goes in an Online Store 2.0 theme, a Liquid snippet using divided_by: 100.0 for price and product.available for availability, AggregateOffer for variant ranges, currencies, duplicate blocks and testing.
-- [Title and meta description length](https://shining-startree.github.io/ai-schema-generator/guides/serp-snippet-length-guide.html): pixel budgets rather than character counts (about 580–600 px for a desktop title, 900–920 px for a description), mobile differences, when Google rewrites a snippet, and how to measure your own.
+- [What is llms.txt, and what does it actually do?](https://schema.starlightweblab.com/guides/llms-txt-guide.html): the v2.1 format part by part, a full example, publishing and testing, what it does not do for rankings, and the mistakes that matter.
+- [AI crawlers in robots.txt](https://schema.starlightweblab.com/guides/ai-crawlers-robots-guide.html): the tokens by owner and job, RFC 9309 matching rules, the named-group trap with a worked example, three policies with copyable snippets, what blocking each bot costs, and what robots.txt cannot stop.
+- [Product JSON-LD on Shopify](https://schema.starlightweblab.com/guides/shopify-product-schema-guide.html): what the theme already prints, where the code goes in an Online Store 2.0 theme, a Liquid snippet using divided_by: 100.0 for price and product.available for availability, AggregateOffer for variant ranges, currencies, duplicate blocks and testing.
+- [Title and meta description length](https://schema.starlightweblab.com/guides/serp-snippet-length-guide.html): pixel budgets rather than character counts (about 580–600 px for a desktop title, 900–920 px for a description), mobile differences, when Google rewrites a snippet, and how to measure your own.
 
 ## Fiverr service 1 — Store SEO and AI-search visibility audit
 
@@ -126,7 +126,7 @@ Robots.txt and llms.txt are looked for at the domain root and in the directory o
 
 ## What this site itself is an example of
 
-This site follows its own advice: it publishes robots.txt that allows GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended and Bingbot; it declares SoftwareApplication and FAQPage JSON-LD that matches the visible text; it publishes this llms.txt and an llms-full.txt; and it declares a sitemap. Running the AI Crawler, llms.txt & JSON-LD Auditor against https://shining-startree.github.io/ai-schema-generator/ is a reproducible demonstration of the report format.
+This site follows its own advice: it publishes robots.txt that allows GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended and Bingbot; it declares SoftwareApplication and FAQPage JSON-LD that matches the visible text; it publishes this llms.txt and an llms-full.txt; and it declares a sitemap. Running the AI Crawler, llms.txt & JSON-LD Auditor against https://schema.starlightweblab.com/ is a reproducible demonstration of the report format.
 
 ## Contact
 

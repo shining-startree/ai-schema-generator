@@ -1,5 +1,5 @@
 # Starlight SEO Lab — free SEO & AI-search tools
-# https://shining-startree.github.io/ai-schema-generator/
+# https://schema.starlightweblab.com/
 
 User-agent: *
 Allow: /
@@ -50,4 +50,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://shining-startree.github.io/ai-schema-generator/sitemap.xml
+Sitemap: https://schema.starlightweblab.com/sitemap.xml

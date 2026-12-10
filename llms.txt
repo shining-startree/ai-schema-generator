@@ -6,18 +6,18 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 
 ## Free tools
 
-- [AI Search & JSON-LD Schema Generator](https://shining-startree.github.io/ai-schema-generator/): Builds valid Product + Offer and FAQPage JSON-LD from a form, then scores the page against 10 AI-search readiness signals. Runs entirely in the browser; free, no signup.
-- [Google & AI Snippet Previewer](https://shining-startree.github.io/ai-schema-generator/meta-previewer/): Shows a product title and meta description as Google cuts them on desktop and mobile, measures the real pixel width, flags mid-word truncation, and scores whether an AI answer has the facts it needs to quote the product.
-- [llms.txt Generator & Validator](https://shining-startree.github.io/ai-schema-generator/llms-txt-generator/): Builds an llms.txt in the llmstxt.org v2.1 format (H1, summary blockquote, Base URL line, H2 link sections, Optional section), downloads it as a file, and validates a pasted llms.txt with line-level errors for missing H1, malformed list items, duplicate URLs, unresolved relative links and unbalanced code fences.
-- [AI Crawler robots.txt Generator & Checker](https://shining-startree.github.io/ai-schema-generator/robots-ai-checker/): Generates a robots.txt for a chosen AI policy across 19 crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot-Extended, CCBot, PerplexityBot, Perplexity-User, meta-externalagent, meta-webindexer, Amazonbot, Amzn-SearchBot, Amzn-User, DuckAssistBot, MistralAI-User, Bytespider), and analyses a pasted robots.txt: each crawler's effective status, the RFC 9309 named-group trap where a named group stops inheriting the wildcard rules, wildcard root blocks, sitemap problems and parse errors.
-- [JSON-LD Schema Validator](https://shining-startree.github.io/ai-schema-generator/schema-validator/): Parses a bare JSON object, an array, an @graph or a full script tag, reports JSON syntax errors with a line and column, and checks required and recommended properties for Product, Offer, AggregateOffer, AggregateRating, Review, FAQPage, Question, Answer, Article, Organization, BreadcrumbList, LocalBusiness and WebSite, including price and availability value formats, ISO 8601 dates and relative URLs.
+- [AI Search & JSON-LD Schema Generator](https://schema.starlightweblab.com/): Builds valid Product + Offer and FAQPage JSON-LD from a form, then scores the page against 10 AI-search readiness signals. Runs entirely in the browser; free, no signup.
+- [Google & AI Snippet Previewer](https://schema.starlightweblab.com/meta-previewer/): Shows a product title and meta description as Google cuts them on desktop and mobile, measures the real pixel width, flags mid-word truncation, and scores whether an AI answer has the facts it needs to quote the product.
+- [llms.txt Generator & Validator](https://schema.starlightweblab.com/llms-txt-generator/): Builds an llms.txt in the llmstxt.org v2.1 format (H1, summary blockquote, Base URL line, H2 link sections, Optional section), downloads it as a file, and validates a pasted llms.txt with line-level errors for missing H1, malformed list items, duplicate URLs, unresolved relative links and unbalanced code fences.
+- [AI Crawler robots.txt Generator & Checker](https://schema.starlightweblab.com/robots-ai-checker/): Generates a robots.txt for a chosen AI policy across 19 crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot-Extended, CCBot, PerplexityBot, Perplexity-User, meta-externalagent, meta-webindexer, Amazonbot, Amzn-SearchBot, Amzn-User, DuckAssistBot, MistralAI-User, Bytespider), and analyses a pasted robots.txt: each crawler's effective status, the RFC 9309 named-group trap where a named group stops inheriting the wildcard rules, wildcard root blocks, sitemap problems and parse errors.
+- [JSON-LD Schema Validator](https://schema.starlightweblab.com/schema-validator/): Parses a bare JSON object, an array, an @graph or a full script tag, reports JSON syntax errors with a line and column, and checks required and recommended properties for Product, Offer, AggregateOffer, AggregateRating, Review, FAQPage, Question, Answer, Article, Organization, BreadcrumbList, LocalBusiness and WebSite, including price and availability value formats, ISO 8601 dates and relative URLs.
 
 ## Guides
 
-- [llms.txt guide](https://shining-startree.github.io/ai-schema-generator/guides/llms-txt-guide.html): The v2.1 format part by part, a complete example, publishing and testing, what the file does not do for rankings, and the mistakes that make an agent skip it.
-- [AI crawlers in robots.txt](https://shining-startree.github.io/ai-schema-generator/guides/ai-crawlers-robots-guide.html): The crawler tokens by owner and job, the RFC 9309 matching rules, the named-group trap, three ready policies, and what blocking each bot costs.
-- [Product JSON-LD on Shopify](https://shining-startree.github.io/ai-schema-generator/guides/shopify-product-schema-guide.html): Where the code goes in an Online Store 2.0 theme, a Liquid snippet that prints the real price and stock state, variants and currencies, duplicate blocks, and testing.
-- [Title and meta description length](https://shining-startree.github.io/ai-schema-generator/guides/serp-snippet-length-guide.html): Why Google truncates by pixel width, the working budgets for desktop and mobile, when Google rewrites a snippet, and how to measure your own.
+- [llms.txt guide](https://schema.starlightweblab.com/guides/llms-txt-guide.html): The v2.1 format part by part, a complete example, publishing and testing, what the file does not do for rankings, and the mistakes that make an agent skip it.
+- [AI crawlers in robots.txt](https://schema.starlightweblab.com/guides/ai-crawlers-robots-guide.html): The crawler tokens by owner and job, the RFC 9309 matching rules, the named-group trap, three ready policies, and what blocking each bot costs.
+- [Product JSON-LD on Shopify](https://schema.starlightweblab.com/guides/shopify-product-schema-guide.html): Where the code goes in an Online Store 2.0 theme, a Liquid snippet that prints the real price and stock state, variants and currencies, duplicate blocks, and testing.
+- [Title and meta description length](https://schema.starlightweblab.com/guides/serp-snippet-length-guide.html): Why Google truncates by pixel width, the working budgets for desktop and mobile, when Google rewrites a snippet, and how to measure your own.
 
 ## Paid services (Fiverr)
 
@@ -35,17 +35,17 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 
 ## About and contact
 
-- [About](https://shining-startree.github.io/ai-schema-generator/about.html): who runs the lab, how the tools are built and how the guides are checked.
-- [Contact](https://shining-startree.github.io/ai-schema-generator/contact.html): email dovmfvkdl574@gmail.com, GitHub issues, and what to include in a report.
-- [Privacy](https://shining-startree.github.io/ai-schema-generator/privacy.html): no accounts, no analytics, no upload.
+- [About](https://schema.starlightweblab.com/about.html): who runs the lab, how the tools are built and how the guides are checked.
+- [Contact](https://schema.starlightweblab.com/contact.html): email hello@starlightweblab.com, GitHub issues, and what to include in a report.
+- [Privacy](https://schema.starlightweblab.com/privacy.html): no accounts, no analytics, no upload.
 
 ## Full text
 
-- [llms-full.txt](https://shining-startree.github.io/ai-schema-generator/llms-full.txt): the same list expanded with the full capability text of the tools, guides, Fiverr services and Apify Actors (checks, packages, outputs, pricing).
+- [llms-full.txt](https://schema.starlightweblab.com/llms-full.txt): the same list expanded with the full capability text of the tools, guides, Fiverr services and Apify Actors (checks, packages, outputs, pricing).
 
 ## Contact
 
-Email: dovmfvkdl574@gmail.com
+Email: hello@starlightweblab.com
 
 - [Fiverr profile](https://www.fiverr.com/starlightseolab)
 - [Gumroad store](https://starlightseolab.gumroad.com)
