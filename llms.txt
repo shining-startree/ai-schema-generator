@@ -26,7 +26,8 @@ Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio.
 
 ## Paid pack (Gumroad)
 
-- [Shopify & AI Search Conversion Pack — $19](https://starlightseolab.gumroad.com/l/shopify-ai-search-pack): The do-it-yourself version of the audit in one zip: 30 product copy frameworks with worked examples, six JSON-LD templates plus a filled example that validates, robots.txt and llms.txt templates, and a 19-point AI-search audit in CSV and Notion-ready Markdown. Instant download, 30-day refund.
+- [The 19-point AI search audit — free](https://starlightseolab.gumroad.com/l/ai-search-checklist): 19 checks (12 P1, 7 P2), the pass criteria and a one-line fix for each critical row, as a 3-page PDF plus the same rows as a CSV. About 30 minutes for one page; no account and no email required.
+- [Shopify & AI Search Conversion Pack — $19](https://starlightseolab.gumroad.com/l/shopify-ai-search-pack): The do-it-yourself version of the audit in one zip: 30 product copy frameworks with worked examples, six JSON-LD templates plus a filled example that validates, robots.txt and llms.txt templates, and the 19-point audit with every fix written out. Instant download, 30-day refund.
 
 ## Apify Actors (pay per event)
 
