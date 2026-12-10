@@ -1280,7 +1280,8 @@ textarea.code-input { min-height: 240px; line-height: 1.6; }
   font-size: clamp(2.15rem, 4.7vw, 3.45rem);
   line-height: 1.04;
   letter-spacing: -0.032em;
-  font-weight: 800;
+  font-weight: 900;
+  font-variation-settings: "opsz" 32;
   max-width: 25ch;
   text-wrap: balance;
 }
