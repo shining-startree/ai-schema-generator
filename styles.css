@@ -1185,3 +1185,60 @@ textarea.code-input { min-height: 240px; line-height: 1.6; }
   .error-art .mascot { width: 140px; }
   .error-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ============================================================
+   v12 · result → next step
+   One block that sits directly under a tool result: what the
+   result did not cover, the free checklist, the paid pack, and
+   the next tool in the lab. Additive only — the tokens above are
+   untouched, and every CTA is below a result, never above it.
+   ============================================================ */
+.next-step {
+  display: flex; flex-direction: column; gap: 10px;
+  margin-top: 16px; padding: 16px 18px;
+  border: 1px solid rgba(32, 199, 184, 0.30);
+  border-left-width: 3px;
+  border-radius: var(--rad-lg);
+  background: linear-gradient(120deg, rgba(32, 199, 184, 0.10), rgba(16, 42, 76, 0.62) 62%);
+}
+.next-step p { margin: 0; max-width: 88ch; font-size: 0.88rem; line-height: 1.58; color: var(--ink-2); }
+.next-step p strong { color: var(--ink); font-weight: 650; }
+.next-step code {
+  font-family: var(--mono); font-size: 0.82em; color: var(--ink);
+  background: rgba(6, 17, 34, 0.55); border: 1px solid var(--color-border);
+  border-radius: var(--rad-xs); padding: 1px 5px;
+}
+.next-step .ns-count {
+  display: inline-block; margin-right: 8px; padding: 2px 8px;
+  border-radius: var(--rad-pill); background: var(--teal-300); color: #04221a;
+  font-family: var(--mono); font-size: 0.68rem; font-weight: 800;
+  letter-spacing: 0.06em; text-transform: uppercase; vertical-align: 1px;
+}
+.next-step .ns-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.next-step .ns-fine { font-size: 0.76rem; color: var(--muted); }
+.next-step .ns-lab {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px;
+  border-top: 1px solid var(--line); padding-top: 10px;
+  font-size: 0.78rem; color: var(--muted);
+}
+.next-step .ns-lab a { color: var(--ink-2); text-decoration: none; border-bottom: 1px dotted var(--color-border-strong); }
+.next-step .ns-lab a:hover { color: var(--teal); border-bottom-color: var(--teal); }
+.next-step .ns-lab-label {
+  font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--teal);
+}
+@media (max-width: 620px) {
+  .next-step .btn { width: 100%; justify-content: center; }
+}
+
+/* spec line + self-check under the Gumroad band */
+.pack-spec {
+  margin: 10px 0 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted);
+}
+.pack-spec b { color: var(--ink-2); font-weight: 600; }
+.selfcheck {
+  margin: 10px 0 0; padding-left: 13px; border-left: 3px solid var(--teal-dim);
+  font-size: 0.8rem; line-height: 1.6; color: var(--muted); max-width: 88ch;
+}
+.selfcheck strong { color: var(--ink-2); font-weight: 650; }
+.selfcheck a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
