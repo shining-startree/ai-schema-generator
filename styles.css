@@ -1242,3 +1242,15 @@ textarea.code-input { min-height: 240px; line-height: 1.6; }
 }
 .selfcheck strong { color: var(--ink-2); font-weight: 650; }
 .selfcheck a { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
+
+/* v12 · the 8-gate table on the quality-gate section: share the column width
+   instead of letting the nowrap headers squeeze the middle column */
+#quality-gate .prose table { table-layout: fixed; }
+#quality-gate .prose th { white-space: normal; }
+#quality-gate .prose th:first-child,
+#quality-gate .prose td:first-child { width: 21%; }
+#quality-gate .prose th:nth-child(2) { width: 40%; }
+#quality-gate .prose th:nth-child(3) { width: 39%; }
+@media (max-width: 640px) {
+  #quality-gate .prose table { display: block; }
+}
