@@ -533,6 +533,7 @@
       checks.push(checkItem('ok', pairs.length + (pairs.length === 1 ? ' ready pair.' : ' ready pairs.')));
     }
     checks.push(checkItem('info', 'Google requires this markup to match FAQ content visible on the page. Do not mark up questions you do not show.'));
+    checks.push(checkItem('info', 'FAQ rich results were retired on 2026-05-07: this markup no longer produces a FAQ snippet in search. It still helps an AI answer engine read and quote the page, which is what this tab is for now.'));
 
     var json = pairs.length
       ? JSON.stringify({
@@ -752,7 +753,7 @@
       'Open items:',
       gaps.length ? gaps.map(function (g) { return '- ' + g; }).join('\n') : '- none',
       '',
-      'Checked with the AI Search & JSON-LD Schema Generator, Starlight SEO Lab'
+      'Checked with the AI Search & JSON-LD Schema Generator, Starlight Web Lab'
     ].join('\n');
   }
 

@@ -1,0 +1,124 @@
+{
+  "checks": [
+    {
+      "name": "fifteen types are offered",
+      "pass": true,
+      "detail": "['Article', 'NewsArticle', 'BlogPosting', 'Breadcrumb', 'Event', 'FAQ', 'HowTo', 'JobPosting', 'LocalBusiness', 'Organization', 'Person', 'Product', 'Recipe', 'VideoObject', 'WebSite']"
+    },
+    {
+      "name": "the Merkle set is covered",
+      "pass": true,
+      "detail": "['Article', 'NewsArticle', 'BlogPosting', 'Breadcrumb', 'Event', 'FAQ', 'HowTo', 'JobPosting', 'LocalBusiness', 'Organization', 'Person', 'Product', 'Recipe', 'VideoObject', 'WebSite']"
+    },
+    {
+      "name": "Article type is set",
+      "pass": true,
+      "detail": "Article"
+    },
+    {
+      "name": "author is a nested Person",
+      "pass": true,
+      "detail": "{'name': 'Chanbyeol Son', '@type': 'Person'}"
+    },
+    {
+      "name": "publisher is a nested Organization",
+      "pass": true,
+      "detail": "{'name': 'Starlight Web Lab', '@type': 'Organization'}"
+    },
+    {
+      "name": "the missing image is flagged, not silently dropped",
+      "pass": true,
+      "detail": "All required fields for Article are filled. Recommended and still empty: Image URL, Publisher logo URL."
+    },
+    {
+      "name": "breadcrumb items become ListItems",
+      "pass": true,
+      "detail": "[{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://example.com/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Shoes', 'item': 'https://example.com/shoes/'}]"
+    },
+    {
+      "name": "breadcrumb positions count from 1",
+      "pass": true,
+      "detail": "[1, 2, 3]"
+    },
+    {
+      "name": "HowTo steps become HowToStep",
+      "pass": true,
+      "detail": "[{'@type': 'HowToStep', 'text': 'Read the chapter notes'}]"
+    },
+    {
+      "name": "Recipe ingredients stay a list",
+      "pass": true,
+      "detail": "['2 cups rice', '1 cup kimchi']"
+    },
+    {
+      "name": "offer price is a string with a currency",
+      "pass": true,
+      "detail": "{'price': '29', 'priceCurrency': 'USD', '@type': 'Offer'}"
+    },
+    {
+      "name": "offer type is added",
+      "pass": true,
+      "detail": "Offer"
+    },
+    {
+      "name": "a good page scores well",
+      "pass": true,
+      "detail": "100"
+    },
+    {
+      "name": "the Product type is recognised",
+      "pass": true,
+      "detail": "['Product']"
+    },
+    {
+      "name": "the measured title is quoted",
+      "pass": true,
+      "detail": "Merino Wool Beanie \u2014 warm, 48 g, one size | North Trail Good"
+    },
+    {
+      "name": "canonical passes",
+      "pass": true,
+      "detail": "{'title': 'pass', 'desc': 'pass', 'canonical': 'pass', 'lang': 'pass', 'h1': 'pass', 'h2': 'pass', 'alt': 'pass', 'jsonld': 'pass', 'jsonld-Product': 'pass', 'robots': 'pass', 'og': 'pass', 'viewport': 'pass', 'words': 'pass', 'links': 'pass'}"
+    },
+    {
+      "name": "alt text passes",
+      "pass": true,
+      "detail": "{'title': 'pass', 'desc': 'pass', 'canonical': 'pass', 'lang': 'pass', 'h1': 'pass', 'h2': 'pass', 'alt': 'pass', 'jsonld': 'pass', 'jsonld-Product': 'pass', 'robots': 'pass', 'og': 'pass', 'viewport': 'pass', 'words': 'pass', 'links': 'pass'}"
+    },
+    {
+      "name": "a noindex page with broken JSON-LD scores low",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "name": "noindex is a hard fail",
+      "pass": true,
+      "detail": "{'title': 'fail', 'desc': 'fail', 'canonical': 'fail', 'lang': 'warn', 'h1': 'warn', 'h2': 'warn', 'alt': 'fail', 'jsonld-parse': 'fail', 'robots': 'fail', 'og': 'warn', 'viewport': 'fail', 'words': 'fail', 'links': 'fail'}"
+    },
+    {
+      "name": "a JSON-LD syntax error is a hard fail",
+      "pass": true,
+      "detail": "{'title': 'fail', 'desc': 'fail', 'canonical': 'fail', 'lang': 'warn', 'h1': 'warn', 'h2': 'warn', 'alt': 'fail', 'jsonld-parse': 'fail', 'robots': 'fail', 'og': 'warn', 'viewport': 'fail', 'words': 'fail', 'links': 'fail'}"
+    },
+    {
+      "name": "two H1s is a warning",
+      "pass": true,
+      "detail": "{'title': 'fail', 'desc': 'fail', 'canonical': 'fail', 'lang': 'warn', 'h1': 'warn', 'h2': 'warn', 'alt': 'fail', 'jsonld-parse': 'fail', 'robots': 'fail', 'og': 'warn', 'viewport': 'fail', 'words': 'fail', 'links': 'fail'}"
+    },
+    {
+      "name": "missing canonical fails",
+      "pass": true,
+      "detail": "{'title': 'fail', 'desc': 'fail', 'canonical': 'fail', 'lang': 'warn', 'h1': 'warn', 'h2': 'warn', 'alt': 'fail', 'jsonld-parse': 'fail', 'robots': 'fail', 'og': 'warn', 'viewport': 'fail', 'words': 'fail', 'links': 'fail'}"
+    },
+    {
+      "name": "the FAQ note says rich results were retired",
+      "pass": true,
+      "detail": "FAQPage markup is present. FAQ rich results were retired in May 2026, so the markup still helps an AI answer quote the page but will not produce a FAQ snippet in search."
+    },
+    {
+      "name": "no JavaScript errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ]
+}

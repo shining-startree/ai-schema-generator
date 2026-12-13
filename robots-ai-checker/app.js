@@ -1,5 +1,5 @@
 /* ============================================================
-   AI Crawler robots.txt Generator & Checker — Starlight SEO Lab
+   AI Crawler robots.txt Generator & Checker — Starlight Web Lab
    Static, client-side only. No network calls.
    ============================================================ */
 (function () {
@@ -583,7 +583,7 @@
     var root = siteRoot(els.site ? els.site.value : state.site);
     var preset = PRESETS[state.preset];
 
-    lines.push('# robots.txt — Starlight SEO Lab AI crawler builder');
+    lines.push('# robots.txt — Starlight Web Lab AI crawler builder');
     if (root) lines.push('# Site: ' + root + '/');
     lines.push('# Policy: ' + (preset ? preset.label : 'Custom mix'));
     lines.push('# A crawler that matches a named group reads only that group (RFC 9309),');

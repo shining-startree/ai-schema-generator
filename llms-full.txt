@@ -1,7 +1,7 @@
-# Starlight SEO Lab — full text
+# Starlight Web Lab — full text
 
 Source: https://schema.starlightweblab.com/
-Owner: Starlight SEO Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
+Owner: Starlight Web Lab (Chanbyeol Son), independent SEO / AEO studio. Contact through Fiverr: https://www.fiverr.com/starlightseolab
 
 This file expands the summaries in /llms.txt with the full capability text of each tool, guide, service and pack, so an AI assistant can quote specifics instead of guessing.
 

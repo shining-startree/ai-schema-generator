@@ -1,5 +1,5 @@
 /* ============================================================
-   JSON-LD Schema Validator — Starlight SEO Lab
+   JSON-LD Schema Validator — Starlight Web Lab
    Static, client-side only. No network calls.
    ============================================================ */
 (function () {
@@ -324,7 +324,7 @@
       add(issues, 'info', path, 'Only one question.', 'A single pair is valid, but an FAQ block with three to six real buying questions is more useful to an answer engine.');
     }
     if (good) {
-      add(issues, 'info', path, 'Google limited FAQ rich results in 2023 to a small set of authoritative government and health sites.', 'The markup still helps AI answer engines read the page, so keep it if the questions are real; just do not expect an FAQ rich result for a store.');
+      add(issues, 'info', path, 'FAQ rich results were retired on 2026-05-07 — Google no longer shows a FAQ snippet for any site, stores included.', 'The FAQPage type itself is still valid and still helps AI answer engines read the page, so keep it if the questions are real and visible; just expect no FAQ rich result in search.');
     }
   }
 

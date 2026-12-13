@@ -1,4 +1,4 @@
-# Starlight SEO Lab — free SEO & AI-search tools
+# Starlight Web Lab — free SEO & AI-search tools
 # https://schema.starlightweblab.com/
 
 User-agent: *

@@ -1,5 +1,5 @@
 /* ============================================================
-   Starlight SEO Lab — site.js (v1)
+   Starlight Web Lab — site.js (v1)
    Shared, dependency-free interaction layer. ~10 KB unminified.
    Nothing here talks to a network; it only decorates the page.
    Every effect checks prefers-reduced-motion before it starts.

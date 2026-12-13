@@ -1,6 +1,6 @@
 # AI Search & JSON-LD Schema Generator
 
-Five free, static tools and four guides by **Starlight SEO Lab** for online stores, all client-side.
+Five free, static tools and four guides by **Starlight Web Lab** for online stores, all client-side.
 
 | Page | Live URL | What it does |
 | --- | --- | --- |
@@ -77,5 +77,5 @@ title or description entirely.
 
 ---
 
-Built by [Starlight SEO Lab](https://www.fiverr.com/starlightseolab) — 17-point store SEO and AI
+Built by [Starlight Web Lab](https://www.fiverr.com/starlightseolab) — 17-point store SEO and AI
 visibility audits.

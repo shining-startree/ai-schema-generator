@@ -1,8 +1,8 @@
-# Starlight SEO Lab — AI Search & JSON-LD Tools
+# Starlight Web Lab — AI Search & JSON-LD Tools
 
-> Starlight SEO Lab makes free, browser-only tools that help online stores be read and quoted by AI answer engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews), and runs paid audits and copy rewrites for the same problem. Everything on this site runs client-side: no signup, no upload, nothing stored.
+> Starlight Web Lab makes free, browser-only tools that help online stores be read and quoted by AI answer engines (ChatGPT Search, Perplexity, Claude, Google AI Overviews), and runs paid audits and copy rewrites for the same problem. Everything on this site runs client-side: no signup, no upload, nothing stored.
 
-Starlight SEO Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts five free tools, five guides, two Fiverr services, two Apify Actors and a $19 Gumroad pack. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
+Starlight Web Lab is an independent SEO/AEO (answer engine optimization) studio. The site hosts five free tools, five guides, two Fiverr services, two Apify Actors and a $19 Gumroad pack. All of them answer one question: can a machine — a search engine or an AI assistant — read what a store sells, and does it have the plain-text facts and structured data to quote it?
 
 ## Free tools
 

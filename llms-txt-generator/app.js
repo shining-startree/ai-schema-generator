@@ -1,5 +1,5 @@
 /* ============================================================
-   llms.txt Generator & Validator — Starlight SEO Lab
+   llms.txt Generator & Validator — Starlight Web Lab
    Static, client-side only. No network calls, no storage beyond
    this browser's localStorage.
    ============================================================ */

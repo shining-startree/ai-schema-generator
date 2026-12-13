@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free AI Search &amp; JSON-LD Schema Generator | Starlight SEO Lab</title>
+<title>Free AI Search &amp; JSON-LD Schema Generator | Starlight Web Lab</title>
 <meta name="description" content="Generate Product, Offer and FAQPage JSON-LD in seconds, then score your page against 10 AI search readiness signals. Free, no signup, runs entirely in your browser.">
 <link rel="canonical" href="https://schema.starlightweblab.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#0B1E3A">
-<meta name="author" content="Starlight SEO Lab">
+<meta name="author" content="Starlight Web Lab">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Starlight SEO Lab">
+<meta property="og:site_name" content="Starlight Web Lab">
 <meta property="og:title" content="AI Search &amp; JSON-LD Schema Generator">
 <meta property="og:description" content="Build Product + Offer and FAQPage JSON-LD that AI search engines can read, and check your page against 10 AI readiness signals. Free, browser-only.">
 <meta property="og:url" content="https://schema.starlightweblab.com/">
 <meta property="og:image" content="https://schema.starlightweblab.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AI Search and JSON-LD Schema Generator by Starlight SEO Lab">
+<meta property="og:image:alt" content="AI Search and JSON-LD Schema Generator by Starlight Web Lab">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Search &amp; JSON-LD Schema Generator">
 <meta name="twitter:description" content="Product + Offer and FAQPage JSON-LD, generated live in your browser. Free.">
@@ -27,7 +27,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 
 <script type="application/ld+json">
 {
@@ -56,7 +56,7 @@
   ],
   "publisher": {
     "@type": "Organization",
-    "name": "Starlight SEO Lab",
+    "name": "Starlight Web Lab",
     "url": "https://www.fiverr.com/starlightseolab"
   }
 }
@@ -130,7 +130,7 @@
         <path d="M20 24l-6 8 6 8M44 24l6 8-6 8M37 19l-10 26" fill="none" stroke="#20C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       <span class="brand-text">
-        <strong>Starlight SEO Lab</strong>
+        <strong>Starlight Web Lab</strong>
         <small>SEO &amp; AI visibility for online stores</small>
       </span>
     </a>
@@ -214,8 +214,14 @@
         <button class="tab" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" tabindex="-1" data-tab="faq">
           <span class="tab-num">2</span> FAQPage
         </button>
+        <button class="tab" role="tab" id="tab-anytype" aria-controls="panel-anytype" aria-selected="false" tabindex="-1" data-tab="anytype">
+          <span class="tab-num">3</span> 15 types
+        </button>
+        <button class="tab" role="tab" id="tab-audit" aria-controls="panel-audit" aria-selected="false" tabindex="-1" data-tab="audit">
+          <span class="tab-num">4</span> HTML audit
+        </button>
         <button class="tab" role="tab" id="tab-check" aria-controls="panel-check" aria-selected="false" tabindex="-1" data-tab="check">
-          <span class="tab-num">3</span> AI readiness check
+          <span class="tab-num">5</span> AI readiness check
         </button>
       </div>
 
@@ -350,7 +356,7 @@
       <div class="panel" role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" tabindex="0" hidden>
         <div class="panel-head">
           <h2>FAQPage JSON-LD</h2>
-          <p>Ask the questions your customers actually send you, and answer them in one plain sentence each. This is the format AI answer engines quote most readily.</p>
+          <p>Ask the questions your customers actually send you, and answer them in one plain sentence each. This is the format AI answer engines quote most readily. One correction to an old promise: Google retired FAQ rich results on 2026-05-07, so this markup no longer earns a FAQ snippet in search — it is for readers and answer engines now.</p>
         </div>
 
         <div class="split">
@@ -400,7 +406,95 @@
         </div>
       </div>
 
-      <!-- ============================ PANEL 3 ============================ -->
+      <!-- ============================ PANEL 3 · any type ============================ -->
+      <div class="panel" role="tabpanel" id="panel-anytype" aria-labelledby="tab-anytype" tabindex="0" hidden>
+        <div class="panel-head">
+          <h2>Fifteen schema types, one form</h2>
+          <p>Article, Breadcrumb, Event, FAQ, HowTo, JobPosting, LocalBusiness, Organization, Person, Product, Recipe, VideoObject, WebSite and the two article variants. Pick a type and the form changes to the fields schema.org and Google ask for.</p>
+        </div>
+
+        <div class="split">
+          <div class="card form" id="at-form"></div>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>Output</h3>
+              <div class="output-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="at-copy-script">Copy script tag</button>
+                <button type="button" class="btn btn-primary btn-sm" id="at-copy-json">Copy JSON</button>
+              </div>
+            </div>
+            <pre class="code" id="at-out" aria-live="polite"><code>Your JSON-LD appears here as you type.</code></pre>
+            <p class="status" id="at-status" role="status" aria-live="polite"></p>
+
+            <div class="checks">
+              <h4>Required fields for this type</h4>
+              <ul class="check-list" id="at-checks" role="list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="next-step">
+          <p><span class="ns-count">what this adds</span>
+            <strong>Every type here is generated from the same field data the form is built from</strong>, so a
+            required field that is empty is called out before you paste it. What the markup cannot do is make the
+            visible page agree with it: the audit tab checks that, and Google will compare the two.</p>
+          <p class="ns-lab"><span class="ns-lab-label">Next in the lab</span>
+            <a href="schema-validator/">Validate what you just generated</a>
+            <a href="#audit">Measure the page it goes on</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- ============================ PANEL 4 · HTML audit ============================ -->
+      <div class="panel" role="tabpanel" id="panel-audit" aria-labelledby="tab-audit" tabindex="0" hidden>
+        <div class="panel-head">
+          <h2>Audit the real page, not your memory of it</h2>
+          <p>Open the page, press <kbd>Ctrl</kbd>+<kbd>U</kbd> (⌘+Option+U on a Mac), select all and copy, then paste it here.
+            The source is parsed in this tab: title, description, canonical, language, headings, every image's alt, every
+            JSON-LD block, robots and the social tags are all measured, and the score is the measurement — not a checklist.</p>
+        </div>
+
+        <div class="split">
+          <div class="card form">
+            <div class="field">
+              <label for="aud-html">Page source (HTML)</label>
+              <textarea id="aud-html" rows="14" placeholder="&lt;!doctype html&gt;&#10;&lt;html lang=&quot;en&quot;&gt;&#10;&lt;head&gt;&lt;title&gt;…&lt;/title&gt;…" spellcheck="false"></textarea>
+              <p class="help">Nothing is uploaded: the paste stays in this tab. A URL box would need a server or CORS permission, which is what the Chrome extension is for.</p>
+            </div>
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="aud-run">Measure this page</button>
+              <button type="button" class="btn btn-ghost" id="aud-clear">Clear</button>
+            </div>
+            <p class="status" id="aud-status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="card output-card">
+            <div class="output-head">
+              <h3>Measurement</h3>
+              <span class="aud-score" id="aud-score">—</span>
+            </div>
+            <p class="aud-verdict" id="aud-verdict"></p>
+            <p class="aud-meta" id="aud-meta"></p>
+            <p class="aud-summary" id="aud-summary"></p>
+            <ul class="aud-list" id="aud-results"></ul>
+          </div>
+        </div>
+
+        <div class="next-step">
+          <p><span class="ns-count">why paste</span>
+            <strong>A browser will not let a page read another site's HTML</strong> — that is the same-origin rule, and it is
+            why most “SEO score” widgets ask you to trust them. A paste has no such limit: this is the page's own markup,
+            measured here.</p>
+          <p class="ns-lab"><span class="ns-lab-label">Next in the lab</span>
+            <a href="schema-validator/">Validate a JSON-LD block</a>
+            <a href="robots-ai-checker/">Check crawler access</a>
+            <a href="meta-previewer/">Preview the snippet</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- ============================ PANEL 5 ============================ -->
       <div class="panel" role="tabpanel" id="panel-check" aria-labelledby="tab-check" tabindex="0" hidden>
         <div class="panel-head">
           <h2>AI search readiness quick check</h2>
@@ -798,7 +892,7 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p><strong>Starlight SEO Lab</strong> — SEO and AI search audits for online stores.
+    <p><strong>Starlight Web Lab</strong> — SEO and AI search audits for online stores.
       <span class="fine">Free static tools. No account, no tracking, no upload: your inputs stay in this browser. Updated 9 December 2026.</span></p>
     <nav class="footer-links" aria-label="Site links">
       <a href="./">Schema Generator</a>
@@ -816,7 +910,10 @@
   </div>
 </footer>
 
-<script src="app.js?v=3"></script>
+<script src="schema-types.js?v=1"></script>
+<script src="anytype.js?v=1"></script>
+<script src="audit.js?v=1"></script>
+<script src="app.js?v=4"></script>
 <script src="site.js?v=1"></script>
 </body>
 </html>
