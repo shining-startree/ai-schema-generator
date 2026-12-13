@@ -82,7 +82,7 @@ Typical use: cleaning up a product or FAQ block before running Google's Rich Res
 
 - Service page: [Store SEO & AI-search visibility audit](https://www.fiverr.com/starlightseolab/audit-your-store-seo-and-ai-search-visibility-with-copy-rewrites)
 - Category: Digital Marketing > SEO > Technical SEO
-Packages: Basic $45 (launch price; regular $115) — 2-day delivery, 1 revision; Standard $115; Premium $195.
+Packages: Basic $45 — 2-day delivery, 1 revision; Standard $115; Premium $195.
 Basic deliverables: all 17 checks with the measured value for each, a 10-line summary that can be forwarded to a developer, a prioritised fix list ordered by impact, and one rewritten hero section. Delivered as a PDF report plus a plain-text file.
 The audit covers: duplicate or missing Product markup, specifications that exist only inside images, meta descriptions cut mid-word, missing price/currency in structured data, FAQ markup that does not match the visible answers, and the robots.txt rules that decide whether GPTBot, ClaudeBot, PerplexityBot and OAI-SearchBot may read the store at all.
 

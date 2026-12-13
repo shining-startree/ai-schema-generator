@@ -742,7 +742,7 @@
     }
 
     lastReport = [
-      'AI Search Readiness: ' + score + ' / 100',
+      'AI Search Readiness (self-check, half of it your own ticks): ' + score + ' / 100',
       '',
       'Page title (' + titleLen + ' chars): ' + (trim(C.title.value) || '(empty)'),
       'Meta description (' + descLen + ' chars): ' + (trim(C.desc.value) || '(empty)'),
