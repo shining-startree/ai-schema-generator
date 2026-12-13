@@ -574,6 +574,12 @@
      ========================================================== */
 
   var ICONS = { err: '✕', warn: '!', ok: '✓', info: 'i' };
+  /* Anything that came out of the pasted JSON goes back into the page only escaped. */
+  function escHtml(value) {
+    return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
 
   function tally(issues) {
     var c = { err: 0, warn: 0, ok: 0, info: 0 };
@@ -632,7 +638,7 @@
     var keys = Object.keys(types);
     if (!keys.length) { host.innerHTML = '<span>No types detected yet.</span>'; return; }
     host.innerHTML = '<span><b>Detected</b></span>' + keys.map(function (k) {
-      return '<span>' + k + ' × <b>' + types[k] + '</b></span>';
+      return '<span>' + escHtml(k) + ' × <b>' + escHtml(types[k]) + '</b></span>';
     }).join('');
   }
 
